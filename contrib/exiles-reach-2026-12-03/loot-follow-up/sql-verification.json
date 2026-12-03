@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "upstream": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "pristineTdb": "1210.26091",
+  "currentMasterUpdates": 104,
+  "productionTouched": false,
+  "sqlSha256": {
+    "coins": "6583611cd669343acb1bfa9491a5753f7c3c71ec8dfed5c35e0134e13b5ae7b5",
+    "boar": "9ae8d12b3baf703c1f500d5e41023f7021bd17bfc90851bb8d484c1b4475d3ab"
+  },
+  "coinRows": [
+    {
+      "entry": 150229,
+      "difficulty": 0,
+      "before": 2,
+      "after": 1,
+      "GoldMax": 13
+    },
+    {
+      "entry": 150229,
+      "difficulty": 1,
+      "before": 2,
+      "after": 1,
+      "GoldMax": 13
+    },
+    {
+      "entry": 150237,
+      "difficulty": 0,
+      "before": 4,
+      "after": 3,
+      "GoldMax": 20
+    },
+    {
+      "entry": 150237,
+      "difficulty": 1,
+      "before": 4,
+      "after": 3,
+      "GoldMax": 20
+    },
+    {
+      "entry": 150238,
+      "difficulty": 0,
+      "before": 4,
+      "after": 2,
+      "GoldMax": 20
+    },
+    {
+      "entry": 150238,
+      "difficulty": 1,
+      "before": 4,
+      "after": 2,
+      "GoldMax": 20
+    }
+  ],
+  "boarRows": [
+    {
+      "entry": 156716,
+      "difficulty": 0,
+      "before": 0,
+      "after": 164826
+    },
+    {
+      "entry": 156716,
+      "difficulty": 1,
+      "before": 0,
+      "after": 164826
+    }
+  ],
+  "existingLootTableRows": [
+    {
+      "Item": 771,
+      "Entry": 164826,
+      "Chance": 55.0,
+      "Comment": "Wandering Boar - Chipped Boar Tusk",
+      "GroupId": 1,
+      "ItemType": 0,
+      "LootMode": 1,
+      "MaxCount": 1,
+      "MinCount": 1,
+      "QuestRequired": 0
+    },
+    {
+      "Item": 2295,
+      "Entry": 164826,
+      "Chance": 45.0,
+      "Comment": "Wandering Boar - Large Boar Tusk",
+      "GroupId": 1,
+      "ItemType": 0,
+      "LootMode": 1,
+      "MaxCount": 1,
+      "MinCount": 1,
+      "QuestRequired": 0
+    }
+  ],
+  "onlyIntendedColumnsChanged": true,
+  "GoldMaxUnchanged": true,
+  "existingLootItemsAndChancesUnchanged": true,
+  "doeAndStagUnchanged": true,
+  "repeatApplicationIdentical": true,
+  "rollbackRestoresBaseline": true,
+  "newGameplayTest": false
+}

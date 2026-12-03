@@ -1,0 +1,206 @@
+{
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "captureBuild": 71240,
+  "captureSha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b",
+  "rawCaptureHashVerified": true,
+  "primaryPayloadsFullyReDecoded": true,
+  "observations": [
+    {
+      "entry": 150229,
+      "coinsBeforeDistribution": 1,
+      "moneyNotifyMoney": 1,
+      "moneyNotifyMod": 0,
+      "soleLooterBit": true,
+      "exactKilledOwnerGuidMatch": true,
+      "coinRemovalMatchesLootObject": true,
+      "killPacket": {
+        "number": 12326,
+        "record_offset": 1158577,
+        "payload_offset": 1158601,
+        "elapsed_ms": 153451,
+        "direction": "SMSG",
+        "opcode": "0x470208",
+        "payload_bytes": 23,
+        "payload_sha256": "0ba170c6f203abf99cade7311d2bd7eb187fd0035af2bde7460146202c902c19"
+      },
+      "lootResponsePacket": {
+        "number": 12384,
+        "record_offset": 1164841,
+        "payload_offset": 1164865,
+        "elapsed_ms": 156645,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 68,
+        "payload_sha256": "46680f85b565795a54ad046b0c188eff0f9ca4e66c123b53262bf5a7b3ad2953"
+      },
+      "coinRemovalPacket": {
+        "number": 12396,
+        "record_offset": 1165812,
+        "payload_offset": 1165836,
+        "elapsed_ms": 157445,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "d5614b633a473bf75fc0ae3bbda6de740fa64f041e5499ffcea4a8719ed45095"
+      },
+      "moneyNotifyPacket": {
+        "number": 12398,
+        "record_offset": 1165921,
+        "payload_offset": 1165945,
+        "elapsed_ms": 157445,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "d10f7a0a6ed04078219cf9ac74d27e0aec4181676c3a07eb5221055aad8fb5a5"
+      }
+    },
+    {
+      "entry": 150237,
+      "coinsBeforeDistribution": 3,
+      "moneyNotifyMoney": 3,
+      "moneyNotifyMod": 0,
+      "soleLooterBit": true,
+      "exactKilledOwnerGuidMatch": true,
+      "coinRemovalMatchesLootObject": true,
+      "killPacket": {
+        "number": 21648,
+        "record_offset": 3733158,
+        "payload_offset": 3733182,
+        "elapsed_ms": 477140,
+        "direction": "SMSG",
+        "opcode": "0x470208",
+        "payload_bytes": 23,
+        "payload_sha256": "2250606e3b462cb65e4787c3fa1e63248ddc6a5d81f80f207a06c5eadad1d419"
+      },
+      "lootResponsePacket": {
+        "number": 21715,
+        "record_offset": 3738785,
+        "payload_offset": 3738809,
+        "elapsed_ms": 479036,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 42,
+        "payload_sha256": "e167854fe461da57fd20e2277bced4afe918a4a143ffc4080048931a3afef483"
+      },
+      "coinRemovalPacket": {
+        "number": 21721,
+        "record_offset": 3739408,
+        "payload_offset": 3739432,
+        "elapsed_ms": 479802,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "eb492f3818072240fd45b73edb7598ed96bd1ba25ca69e538023b31eefe4dce5"
+      },
+      "moneyNotifyPacket": {
+        "number": 21723,
+        "record_offset": 3739517,
+        "payload_offset": 3739541,
+        "elapsed_ms": 479802,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "bd2ae3f0df862f2cee7c24b4beae3aedc4b9c52cf75d9577402964b870310d18"
+      }
+    },
+    {
+      "entry": 150238,
+      "coinsBeforeDistribution": 2,
+      "moneyNotifyMoney": 2,
+      "moneyNotifyMod": 0,
+      "soleLooterBit": true,
+      "exactKilledOwnerGuidMatch": true,
+      "coinRemovalMatchesLootObject": true,
+      "killPacket": {
+        "number": 21447,
+        "record_offset": 3714539,
+        "payload_offset": 3714563,
+        "elapsed_ms": 471166,
+        "direction": "SMSG",
+        "opcode": "0x470208",
+        "payload_bytes": 23,
+        "payload_sha256": "8735fe1c5c0214a81035aef1cffe2dba8a16b6de3c622a17b5a89babcd457dca"
+      },
+      "lootResponsePacket": {
+        "number": 21509,
+        "record_offset": 3719612,
+        "payload_offset": 3719636,
+        "elapsed_ms": 473018,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 74,
+        "payload_sha256": "960f7c61fe4511d41fd4a261c3e6dfd58f38efd4294ec58e099fdb73d613943c"
+      },
+      "coinRemovalPacket": {
+        "number": 21525,
+        "record_offset": 3721150,
+        "payload_offset": 3721174,
+        "elapsed_ms": 473791,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "a2c5f94d03ec93116761873501bb619c5f4b9827dd44328b6bf5a1657e82ee2b"
+      },
+      "moneyNotifyPacket": {
+        "number": 21527,
+        "record_offset": 3721259,
+        "payload_offset": 3721283,
+        "elapsed_ms": 473791,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "0ff52a24315b1d237ac07e2734838cc821f541b9db517d306d3de512c177a884"
+      }
+    }
+  ],
+  "originalPreLocalFixSnapshot": [
+    {
+      "Entry": 150229,
+      "DifficultyID": 0,
+      "LootID": 150228,
+      "GoldMin": 2,
+      "GoldMax": 13
+    },
+    {
+      "Entry": 150229,
+      "DifficultyID": 1,
+      "LootID": 150228,
+      "GoldMin": 2,
+      "GoldMax": 13
+    },
+    {
+      "Entry": 150237,
+      "DifficultyID": 0,
+      "LootID": 150237,
+      "GoldMin": 4,
+      "GoldMax": 20
+    },
+    {
+      "Entry": 150237,
+      "DifficultyID": 1,
+      "LootID": 150237,
+      "GoldMin": 4,
+      "GoldMax": 20
+    },
+    {
+      "Entry": 150238,
+      "DifficultyID": 0,
+      "LootID": 150237,
+      "GoldMin": 4,
+      "GoldMax": 20
+    },
+    {
+      "Entry": 150238,
+      "DifficultyID": 1,
+      "LootID": 150237,
+      "GoldMin": 4,
+      "GoldMax": 20
+    }
+  ],
+  "snapshotLimitation": "Original pre-local-fix snapshot; root will separately validate the current pristine review database.",
+  "coreGeneration": "Difficulty GoldMin/GoldMax and RATE_DROP_MONEY only; no player-level or faction input.",
+  "groupDistribution": "Corpse money may be divided during collection, but the selected LOOT_RESPONSE already contains the same 1/3/2 coins; each selected MONEY_NOTIFY has zero modifier and SoleLooter=true.",
+  "scope": "Admit observed lower amounts, without claiming complete Retail distribution, true minima, upper bounds or level-scaling rules.",
+  "privateGuidValuesPublished": false,
+  "productionModified": false
+}
