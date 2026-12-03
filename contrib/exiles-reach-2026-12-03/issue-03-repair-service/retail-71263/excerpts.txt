@@ -1,0 +1,31 @@
+Decoded Retail 12.1.7.71263 NPC repair-bit excerpts
+All offsets are zero-based; packet numbers are one-based.
+Only DisplayID/NpcFlags/NpcFlags2 raw bytes are included. GUIDs and all other payload bytes are omitted.
+
+capture-1: entry 167213, packet 9413, opcode 0x5e0000
+Record offset 763810; payload offset 763834; payload length 22051
+Payload SHA256 af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc
+UnitData prefix offset in capture 778583: 6c7801008012000000000000
+DisplayID=96364; NpcFlags=4736 (0x1280); NpcFlags2=0; repair 0x1000 present
+Enclosing packet fully consumed: 55 blocks, 2 removals; opaque field tail 598 bytes
+
+capture-1: entry 156800, packet 19711, opcode 0x5e0000
+Record offset 1792051; payload offset 1792075; payload length 25106
+Payload SHA256 d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f
+UnitData prefix offset in capture 1794324: 0e5f01008012000000000000
+DisplayID=89870; NpcFlags=4736 (0x1280); NpcFlags2=0; repair 0x1000 present
+Enclosing packet fully consumed: 43 blocks, 1 removals; opaque field tail 598 bytes
+
+capture-2: entry 156800, packet 9159, opcode 0x5e0000
+Record offset 619642; payload offset 619666; payload length 25023
+Payload SHA256 fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064
+UnitData prefix offset in capture 621831: 0e5f01008012000000000000
+DisplayID=89870; NpcFlags=4736 (0x1280); NpcFlags2=0; repair 0x1000 present
+Enclosing packet fully consumed: 43 blocks, 1 removals; opaque field tail 598 bytes
+
+capture-2: entry 156800, packet 12318, opcode 0x5e0000
+Record offset 1337226; payload offset 1337250; payload length 8854
+Payload SHA256 5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2
+UnitData prefix offset in capture 1337515: 0e5f01008012000000000000
+DisplayID=89870; NpcFlags=4736 (0x1280); NpcFlags2=0; repair 0x1000 present
+Enclosing packet fully consumed: 13 blocks, 2 removals; opaque field tail 598 bytes

@@ -1,0 +1,29 @@
+{
+  "WPP_revision": "62422dd148baffa340725acc952f136c3a8078a8",
+  "core_revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "sourceFiles": [
+    {
+      "path": "WowPacketParserModule.V12_0_0_65390/Parsers/UpdateHandler.cs",
+      "sha256": "c5d35163350393fba07265e4b8800da8a81bc4f720dc72a6d0dcc5bc06d986ef"
+    },
+    {
+      "path": "WowPacketParserModule.V12_0_0_65390/Parsers/UpdateFieldsHandler1215.cs",
+      "sha256": "cbbf3579920fb75eabbf50e4458e5edcabaee36b7c9294261e55f99032dc5bc9"
+    },
+    {
+      "path": "WowPacketParserModule.V8_0_1_27101/Parsers/MovementHandler.cs",
+      "sha256": "15ed391474abdd2b976e8605e4028cd4e75bf649c9ca66d37d90e40fd3a2b179"
+    },
+    {
+      "path": "src/server/game/Entities/Object/Updates/UpdateFields.cpp",
+      "sha256": "b00fa5605a603e2d7cae20cabc0b0678fed78eab4ce4ce1c3eb257d6e22bb62b"
+    }
+  ],
+  "buildOpcodeValidation": "PKT header71263 read directly; every SMSG checked independently for structural envelope. 0x5e0000 repeatedly has nonzero multi-object create/value blocks and correct declared update size and complete framing. Older WPP70340 map0x5c0000 not assigned to new capture by offset. Degenerate header-shaped0x470046 payloads are not used as target evidence.",
+  "layoutScope": "Existing WPP1210+ movement/create envelope and WPP1215 early UnitData order are independently checked against target map2175, creature type5/GUIDkind8, mover identity, ObjectData.EntryID==GUID entry, Scale1, stable DisplayID, fragment list[3,18,204], all declared lengths and complete enclosing packet consumption. No schema claim for tail598bytes.",
+  "activeSplineExtension": "WPP UpdateHandler.cs lines639..725: flags,face,elapsed,duration,modifiers; face-dependent target; special-time,points,filterkeys and optional spell/jump/turn/tier blocks. SpellVisualData remains unsupported rather than guessed.",
+  "parserFile": "prefix_parser.py",
+  "parserSha256": "461630137e82f225e59695e48e2fab1f487ac8f693ae60a9f058f6ed348daa14",
+  "parserScope": "Self-contained standard-library Python 3 CLI; no local module dependency. Exact prefix length/SHA and build are checked before parsing.",
+  "privacy": "No raw capture or original identity data are emitted."
+}

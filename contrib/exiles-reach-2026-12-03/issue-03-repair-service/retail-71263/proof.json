@@ -1,0 +1,285 @@
+{
+  "method": "Build71263 from PKT header; classify all SMSG by checked envelope/length and complete block framing, not old opcode assignment; verify CGObject/ObjectData/early UnitData only.",
+  "activeSplineDecodingStats": {
+    "activeSplineMovesDecoded": 60,
+    "pointsDecoded": 572
+  },
+  "captures": [
+    {
+      "capture": "capture-1",
+      "build": 71263,
+      "locale": "ruRU",
+      "packetCount": 20558,
+      "completeCaptureRecordFraming": true,
+      "opcodeDiscovery": {
+        "allSmsGScanned": true,
+        "headerAndDeclaredSizeMatches": {
+          "0x5e0000": 174,
+          "0x470046": 2
+        },
+        "completeUpdateFramingMatches": {
+          "0x5e0000": 172,
+          "0x470046": 2
+        },
+        "unsupportedOrRejectedEnvelopes": {
+          "0x5e0000": {
+            "bounds": 2
+          }
+        }
+      },
+      "acceptedCreates": [
+        {
+          "capture": "capture-1",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "payloadOffset": 763834,
+          "opcode": "0x5e0000",
+          "elapsedMs": 32513,
+          "payloadBytes": 22051,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "entry": 167213,
+          "map": 2175,
+          "blockIndex": 18,
+          "blockStart": 14527,
+          "blockType": 1,
+          "objectType": 5,
+          "movementStart": 14543,
+          "movementBytes": 184,
+          "movementFlags": [
+            "positionFragment",
+            "living"
+          ],
+          "fieldsStart": 14731,
+          "fieldsBytes": 652,
+          "visibility": 4,
+          "fragments": [
+            3,
+            18,
+            204
+          ],
+          "objectEntry": 167213,
+          "objectDynamicFlags": 0,
+          "objectScale": 1.0,
+          "displayId": 96364,
+          "npcFlags": 4736,
+          "npcFlagsHex": "0x1280",
+          "npcFlags2": 0,
+          "npcFlags2Hex": "0x0",
+          "repairBit0x1000": true,
+          "unitPrefixOffsetInFields": 18,
+          "unitPrefixFirst12BytesHex": "6c7801008012000000000000",
+          "decodedInitialBytes": 54,
+          "opaqueTailBytes": 598,
+          "completePacketFramingConsumed": true,
+          "enclosingBlocks": 55,
+          "enclosingRemovedObjects": 2,
+          "enclosingDeclaredDataBytes": 22006,
+          "headerFlags": "0x40",
+          "packetRemainingBytes": 0,
+          "unitPrefixOffsetInPayload": 14749,
+          "unitPrefixOffsetInCapture": 778583
+        },
+        {
+          "capture": "capture-1",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "payloadOffset": 1792075,
+          "opcode": "0x5e0000",
+          "elapsedMs": 100995,
+          "payloadBytes": 25106,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "entry": 156800,
+          "map": 2175,
+          "blockIndex": 2,
+          "blockStart": 2029,
+          "blockType": 1,
+          "objectType": 5,
+          "movementStart": 2044,
+          "movementBytes": 183,
+          "movementFlags": [
+            "positionFragment",
+            "living"
+          ],
+          "fieldsStart": 2231,
+          "fieldsBytes": 652,
+          "visibility": 4,
+          "fragments": [
+            3,
+            18,
+            204
+          ],
+          "objectEntry": 156800,
+          "objectDynamicFlags": 0,
+          "objectScale": 1.0,
+          "displayId": 89870,
+          "npcFlags": 4736,
+          "npcFlagsHex": "0x1280",
+          "npcFlags2": 0,
+          "npcFlags2Hex": "0x0",
+          "repairBit0x1000": true,
+          "unitPrefixOffsetInFields": 18,
+          "unitPrefixFirst12BytesHex": "0e5f01008012000000000000",
+          "decodedInitialBytes": 54,
+          "opaqueTailBytes": 598,
+          "completePacketFramingConsumed": true,
+          "enclosingBlocks": 43,
+          "enclosingRemovedObjects": 1,
+          "enclosingDeclaredDataBytes": 25075,
+          "headerFlags": "0x40",
+          "packetRemainingBytes": 0,
+          "unitPrefixOffsetInPayload": 2249,
+          "unitPrefixOffsetInCapture": 1794324
+        }
+      ],
+      "analyzedPrefixSha256": "2c2a08255c83e811759a9e6ba480951d50e6db4be3201ddc1d78d034a5dc64f5",
+      "analyzedPrefixBytes": 1934977,
+      "prefixScope": "Exact complete-record prefix; the original recording may contain later bytes."
+    },
+    {
+      "capture": "capture-2",
+      "build": 71263,
+      "locale": "ruRU",
+      "packetCount": 15171,
+      "completeCaptureRecordFraming": true,
+      "opcodeDiscovery": {
+        "allSmsGScanned": true,
+        "headerAndDeclaredSizeMatches": {
+          "0x5e0000": 622,
+          "0x470046": 1
+        },
+        "completeUpdateFramingMatches": {
+          "0x5e0000": 618,
+          "0x470046": 1
+        },
+        "unsupportedOrRejectedEnvelopes": {
+          "0x5e0000": {
+            "bounds": 4
+          }
+        }
+      },
+      "acceptedCreates": [
+        {
+          "capture": "capture-2",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "payloadOffset": 619666,
+          "opcode": "0x5e0000",
+          "elapsedMs": 13258,
+          "payloadBytes": 25023,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "entry": 156800,
+          "map": 2175,
+          "blockIndex": 2,
+          "blockStart": 1945,
+          "blockType": 1,
+          "objectType": 5,
+          "movementStart": 1960,
+          "movementBytes": 183,
+          "movementFlags": [
+            "positionFragment",
+            "living"
+          ],
+          "fieldsStart": 2147,
+          "fieldsBytes": 652,
+          "visibility": 4,
+          "fragments": [
+            3,
+            18,
+            204
+          ],
+          "objectEntry": 156800,
+          "objectDynamicFlags": 0,
+          "objectScale": 1.0,
+          "displayId": 89870,
+          "npcFlags": 4736,
+          "npcFlagsHex": "0x1280",
+          "npcFlags2": 0,
+          "npcFlags2Hex": "0x0",
+          "repairBit0x1000": true,
+          "unitPrefixOffsetInFields": 18,
+          "unitPrefixFirst12BytesHex": "0e5f01008012000000000000",
+          "decodedInitialBytes": 54,
+          "opaqueTailBytes": 598,
+          "completePacketFramingConsumed": true,
+          "enclosingBlocks": 43,
+          "enclosingRemovedObjects": 1,
+          "enclosingDeclaredDataBytes": 24992,
+          "headerFlags": "0x40",
+          "packetRemainingBytes": 0,
+          "unitPrefixOffsetInPayload": 2165,
+          "unitPrefixOffsetInCapture": 621831
+        },
+        {
+          "capture": "capture-2",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "payloadOffset": 1337250,
+          "opcode": "0x5e0000",
+          "elapsedMs": 95206,
+          "payloadBytes": 8854,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "entry": 156800,
+          "map": 2175,
+          "blockIndex": 0,
+          "blockStart": 45,
+          "blockType": 1,
+          "objectType": 5,
+          "movementStart": 60,
+          "movementBytes": 183,
+          "movementFlags": [
+            "positionFragment",
+            "living"
+          ],
+          "fieldsStart": 247,
+          "fieldsBytes": 652,
+          "visibility": 4,
+          "fragments": [
+            3,
+            18,
+            204
+          ],
+          "objectEntry": 156800,
+          "objectDynamicFlags": 0,
+          "objectScale": 1.0,
+          "displayId": 89870,
+          "npcFlags": 4736,
+          "npcFlagsHex": "0x1280",
+          "npcFlags2": 0,
+          "npcFlags2Hex": "0x0",
+          "repairBit0x1000": true,
+          "unitPrefixOffsetInFields": 18,
+          "unitPrefixFirst12BytesHex": "0e5f01008012000000000000",
+          "decodedInitialBytes": 54,
+          "opaqueTailBytes": 598,
+          "completePacketFramingConsumed": true,
+          "enclosingBlocks": 13,
+          "enclosingRemovedObjects": 2,
+          "enclosingDeclaredDataBytes": 8809,
+          "headerFlags": "0xc0",
+          "packetRemainingBytes": 0,
+          "unitPrefixOffsetInPayload": 265,
+          "unitPrefixOffsetInCapture": 1337515
+        }
+      ],
+      "analyzedPrefixSha256": "8a32c77d9f1e00a561ad4143dda9985b2bd952407536be9928b66177b9bb944a",
+      "analyzedPrefixBytes": 1800621,
+      "prefixScope": "Exact complete-record prefix; the original recording may contain later bytes."
+    }
+  ],
+  "format": 1,
+  "scope": "Direct Retail NPC repair-bit CREATE-snapshot evidence for Alliance and Horde",
+  "independentChecks": [
+    "Both analyzed-prefix hashes, complete PKT framing, all four payload hashes and twelve-byte UnitData slices were reread independently.",
+    "NPC GUID entry matches ObjectData.EntryID; raw GUIDs are omitted."
+  ],
+  "limitations": [
+    "No complete 71263 UnitData tail layout is claimed.",
+    "Only creates in completely framed enclosing packets are accepted.",
+    "No raw GUID, player/account data, or opaque fields are exported.",
+    "No direct repair-action or successful durability-restoration claim is made.",
+    "No reconstruction of later VALUES updates is claimed.",
+    "Six other update-shaped packets fail the supported movement/framing decoder and are excluded; all four cited enclosing packets are completely consumed."
+  ],
+  "sqlInterpretation": "NpcFlags 0x1280 includes UNIT_NPC_FLAG_REPAIR 0x1000. Keep the existing additive SQL npcflag=npcflag|4096; do not overwrite template flags with a viewer-dependent captured value. Richter baseline641 becomes4737 because its existing gossip bit is preserved.",
+  "privacy": "No raw capture, GUID, player/account name, machine path, full payload, or opaque tail bytes are included."
+}
