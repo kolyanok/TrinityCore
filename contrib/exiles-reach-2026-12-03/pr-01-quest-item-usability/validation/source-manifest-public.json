@@ -1,0 +1,27 @@
+{
+  "QuestPackets.h": {
+    "path": "src/server/game/Server/Packets/QuestPackets.h",
+    "sha256": "06233b1c04b4422c890251e04fe3d5d501c64981a223d9e26d46bd336725b5b7"
+  },
+  "QuestPackets.cpp": {
+    "path": "src/server/game/Server/Packets/QuestPackets.cpp",
+    "sha256": "899c396c27399eab5fab45d732fb198794859b20cda650146c34bdac731686ce"
+  },
+  "Packet.cpp": {
+    "path": "src/server/game/Server/Packet.cpp",
+    "sha256": "f7f24ca5fcb02cf96c6879d7fad668d49e0c4c36f41c51444388b77e570f7bd7"
+  },
+  "PacketUtilities.cpp": {
+    "path": "src/server/game/Server/Packets/PacketUtilities.cpp",
+    "sha256": "5d27ad911b9d1df163c7692e8b287796afbedd5479455502aa3d82621183c878"
+  },
+  "ByteBuffer.cpp": {
+    "path": "src/server/shared/Packets/ByteBuffer.cpp",
+    "sha256": "00cf7f16c6133fe8bccdf7fcd5059650c8f20b229c169175a2efb10eee106f71"
+  },
+  "guid_codec.cpp": {
+    "path": "src/server/game/Entities/Object/ObjectGuid.cpp",
+    "extraction": "two verbatim production operators",
+    "sha256": "d89445cb3035d94958b4c3ff42520d64781f872359d74ab603b4322d5ae97575"
+  }
+}

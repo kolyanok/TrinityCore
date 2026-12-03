@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "realProtocolStructures": 133,
+  "syntheticPacking": 9,
+  "malformedOrTruncated": 21,
+  "realGuidIdentitiesReplaced": 33,
+  "originalGuidsRetained": 0,
+  "packedZeroMasksPreserved": true,
+  "arrayCountsAndOrderPreserved": true,
+  "usabilityBitsPreserved": true,
+  "payloadLengthsPreserved": true,
+  "pythonSyntax": "passed",
+  "privatePathAndCredentialScan": "passed",
+  "fixtureSha256": "19d3c1ad233f5dd37fa46142c55df4e339d25ecee6beb593d01a51b63d2264b4",
+  "codecCompilationOnPreparedBranch": "passed: production reader/writer and GUID operators, 133 captured single-item golden pairs +9 synthetic packing +21 malformed/truncated rejected",
+  "sourceManifest": "source-manifest-public.json; repository-relative source paths only"
+}

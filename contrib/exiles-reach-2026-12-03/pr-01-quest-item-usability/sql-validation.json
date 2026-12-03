@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "databaseKind": "isolated pristine TDB + current master updates + locale candidate",
+  "source17BaselineRows": 0,
+  "firstApplicationExactRows": 8,
+  "secondApplicationExactRows": 8,
+  "idempotent": true,
+  "conditionType": 51,
+  "typeIdUnit": 5,
+  "targetIndex": 1,
+  "legacyType31Rows": 0,
+  "rollbackBaselineRows": 0,
+  "productionTouched": false,
+  "candidateSha256": "b9f6f8099216892bb65979ebf1df1ee98129850efa924260d22c55fb9797f04a"
+}

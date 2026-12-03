@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "productionTouched": false,
+  "sqlSha256": "67b00164f65f45a96cded202177f46dbdb6eabb33d37b756996fb9abe3498398",
+  "baseline": {
+    "spawnCount": 0,
+    "ruRULocaleCount": 0,
+    "allocatedGuidPreviouslyFree": true
+  },
+  "after": {
+    "spawnCount": 1,
+    "ruRULocaleCount": 1,
+    "positionQuaternionReadback": [
+      "11800005",
+      "329918",
+      "2175",
+      "97.059",
+      "-2497.27",
+      "95.8364",
+      "2.08936",
+      "-0.104234",
+      "-0.070569",
+      "0.861007",
+      "0.49277"
+    ],
+    "exactUtf8HexReadback": true,
+    "positionQuaternionReadbackFloat32": [
+      97.05902862548828,
+      -2497.2744140625,
+      95.8364028930664,
+      2.089355945587158,
+      -0.10423421859741211,
+      -0.07056903839111328,
+      0.8610067367553711,
+      0.49277037382125854
+    ],
+    "exactFloat32Readback": true
+  },
+  "repeatApply": "identical target rows and table row counts",
+  "respawnInterval": "7200s zone data convention; not measured",
+  "rewardBehavior": "separate research; not fixed by this SQL"
+}

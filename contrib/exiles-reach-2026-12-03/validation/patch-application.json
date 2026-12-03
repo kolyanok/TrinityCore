@@ -1,0 +1,25 @@
+{
+  "base": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "allPatchesApply": true,
+  "scriptPatchesCommute": true,
+  "tests": [
+    {
+      "order": [
+        "questitems",
+        "resizer",
+        "boar-lifecycle"
+      ],
+      "tree": "67e2432026e42885bd423248e726a006067a5687",
+      "passed": true
+    },
+    {
+      "order": [
+        "boar-lifecycle",
+        "resizer",
+        "questitems"
+      ],
+      "tree": "67e2432026e42885bd423248e726a006067a5687",
+      "passed": true
+    }
+  ]
+}

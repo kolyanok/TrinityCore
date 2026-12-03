@@ -1,0 +1,346 @@
+{
+  "base_revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "prepared_at_client_date": "2026-12-03",
+  "current_master_check": {
+    "revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "date": "2026-12-03",
+    "source": "parent verified GitHub master plus clean checkout",
+    "individual_patch_apply_checks": "passed",
+    "remote_world_update_overlap": "no4693/4694orrelatedbindings in checked sql/updates/world/master snapshot;TDBbaseline separately reproduced missingrows",
+    "fresh_checkout_mutations": 0,
+    "sequential_combined_apply_check": "passed in disposable scratch checkout; exact match to combined-zone.cpp",
+    "whitespace_check": "git diff --check passed",
+    "independent_builds": {
+      "resizer": "passed",
+      "alliance_boar_lifecycle": "passed",
+      "target": "worldserver",
+      "platform": "Linux aarch64",
+      "scope": "cached builder compilation/link against checked2ce3ec2; not a claim of a fresh dependency build or gameplay replay"
+    }
+  },
+  "contribution_routing": {
+    "cpp": "one branch per independent fix",
+    "sql_only": "issue per CONTRIBUTING.md",
+    "sql_naming_if_attached_to_cpp": "impossible-date filename in sql/updates/world/master/"
+  },
+  "candidates": [
+    {
+      "patch": "01-resizer-explosion.patch",
+      "title": "Scripts/ExilesReach: preserve the Resizer’s second-hit explosion target",
+      "affected_quests": [
+        56034,
+        59941
+      ],
+      "scope": "two shared second-hit branches and a creature-owned helper",
+      "capture_sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b",
+      "observations": [
+        {
+          "packet": 34256,
+          "offset": 6819600,
+          "elapsed_ms": 890600,
+          "event": "disable gravity"
+        },
+        {
+          "packet": 34259,
+          "offset": 6819797,
+          "elapsed_ms": 890600,
+          "event": "root"
+        },
+        {
+          "packet": 34263,
+          "offset": 6819965,
+          "elapsed_ms": 890600,
+          "event": "ObjectData.EntryID=155371"
+        },
+        {
+          "packet": 34327,
+          "offset": 6828423,
+          "elapsed_ms": 896631,
+          "event": "restore gravity"
+        },
+        {
+          "packet": 34328,
+          "offset": 6828460,
+          "elapsed_ms": 896631,
+          "event": "unroot"
+        },
+        {
+          "packet": 34335,
+          "offset": 6828887,
+          "elapsed_ms": 897032,
+          "event": "destroy target"
+        }
+      ],
+      "evidence_boundaries": [
+        "Later 71240 UnitData scalars are not treated as proven against the 70961 generated schema.",
+        "No explicit visual-kit packet proves action-set ID833633 to be a playable visual kit.",
+        "The obsolete two-second lifetime-only patch is superseded."
+      ],
+      "validation": {
+        "independent_build": "worldserver compiled and linked successfully, Linux aarch64 cached builder based on2ce3ec2",
+        "build_log": "work/upstream-prep/build/resizer.log",
+        "patch_apply_and_whitespace": "passed",
+        "minimized_candidate_gameplay": "not rerun",
+        "historical_local_gameplay": "broader local implementation was played; not counted as gameplay validation of the minimized candidate"
+      },
+      "first_hit_audit": {
+        "spell": 305724,
+        "branches": [
+          "spell_re_sizing_aura_q56034 case0",
+          "spell_re_sizing_aura_q59941 case0"
+        ],
+        "clean_master_behavior": "DespawnOrUnsummon(2s) in both branches",
+        "candidate_behavior": "unchanged",
+        "upstream_change_required": false,
+        "capture_first_shrink_hit": {
+          "packet": 34116,
+          "offset": 6804280,
+          "elapsed_ms": 881907
+        },
+        "capture_target_destroy": {
+          "packet": 34153,
+          "offset": 6808948,
+          "elapsed_ms": 884173
+        },
+        "observed_ms_after_hit": 2266,
+        "historical_patch_scope": "resizer-target-lifetime.patch only changed case1/the second hit in both faction scripts"
+      }
+    },
+    {
+      "patch": "02-alliance-boar-lifecycle.patch",
+      "title": "Scripts/ExilesReach: finish the Alliance Giant Boar handoff and cleanup",
+      "affected_quests": [
+        56034,
+        55879
+      ],
+      "capture_sha256": "5de9a83ca13ec0b378b536495b4dfba7cf4cc38f2acda037c0f5944ec79778a9",
+      "observations": [
+        {
+          "packet": 38093,
+          "offset": 5579319,
+          "elapsed_ms": 720094,
+          "event": "player aura305742 effect3,duration15000ms",
+          "fully_consumed_bytes": 81
+        },
+        {
+          "packet": 38150,
+          "offset": 5588640,
+          "elapsed_ms": 722210,
+          "event": "growth actor156736 casts129310"
+        },
+        {
+          "packet": 38181,
+          "offset": 5592152,
+          "elapsed_ms": 725062,
+          "event": "move to116.146,-2430.480,90.499",
+          "fully_consumed_bytes": 145
+        },
+        {
+          "packet": 39090,
+          "offset": 6243122,
+          "elapsed_ms": 732276,
+          "event": "arrive and face0.785398",
+          "fully_consumed_bytes": 61
+        },
+        {
+          "packet": 39153,
+          "offset": 6251482,
+          "elapsed_ms": 735078,
+          "event": "player aura305742 removed",
+          "fully_consumed_bytes": 17
+        },
+        {
+          "packet": 39157,
+          "elapsed_ms": 735583,
+          "event": "waiting spawn156595 first visible"
+        },
+        {
+          "packet": 39226,
+          "offset": 6281902,
+          "elapsed_ms": 736221,
+          "event": "growth actor destroyed"
+        },
+        {
+          "packet": 39518,
+          "offset": 6362601,
+          "elapsed_ms": 742100,
+          "event": "173426 boards vehicle156267"
+        },
+        {
+          "packet": 40204,
+          "offset": 6503744,
+          "elapsed_ms": 789584,
+          "event": "vehicle173426 removed; eject"
+        },
+        {
+          "elapsed_ms": 793370,
+          "event": "vehicle destroy after eject"
+        }
+      ],
+      "evidence_boundaries": [
+        "Coarse script timings2s/5s/16s approximate recorded2.116s/4.968s/16.127s.",
+        "Retail has638ms overlap; no zero-overlap policy is claimed as Retail behavior.",
+        "Early-dismount cleanup and duplicate-finishing guard are defensive lifecycle fixes, not separately timed Retail observations.",
+        "The source tree already contains the scene2338/package2712 binding and canonical waiting spawn; do not add duplicate static boars."
+      ],
+      "validation": {
+        "independent_build": "worldserver compiled and linked successfully, Linux aarch64 cached builder based on2ce3ec2",
+        "build_log": "work/upstream-prep/build/boar.log",
+        "patch_apply_and_whitespace": "passed",
+        "minimized_candidate_gameplay": "not rerun",
+        "historical_local_gameplay": "broader local implementation completed quest55879; not counted as gameplay validation of the minimized timing variant"
+      }
+    },
+    {
+      "sql": "03-vehicle-boarding.sql",
+      "title": "DB/ExilesReach: configure explicit ride spells for the scout and Giant Boar summons",
+      "properties": [
+        4693,
+        4694
+      ],
+      "effect_value_type": 4,
+      "ride_spell": 173426,
+      "summon_effects": [
+        {
+          "spell": 305523,
+          "entry": 156526,
+          "properties": 4693,
+          "base_points": 173426
+        },
+        {
+          "spell": 326624,
+          "entry": 167905,
+          "properties": 4693,
+          "base_points": 173426
+        },
+        {
+          "spell": 305069,
+          "entry": 156267,
+          "properties": 4694,
+          "base_points": 173426
+        }
+      ],
+      "routing": "SQL-only issue per CONTRIBUTING.md; ready ticket package03-vehicle-boarding-ticket/",
+      "validation": "DB2/gameplay evidence; freshTDBscratch checked absent, applied exact two rows, repeat application idempotent",
+      "scratchValidation": {
+        "passed": true,
+        "container": "tc-pr-review-20261203",
+        "database": "world",
+        "productionTouched": false,
+        "baseline": "pristine world database plus current master updates; locale candidate already applied by parent",
+        "sqlSha256": "d1114fdf68006052e27ea34344962b259c7f83756da6e8f4451409ddaa649fcf",
+        "before": [],
+        "after": [
+          {
+            "SummonPropertiesId": 4693,
+            "EffectValueType": 4
+          },
+          {
+            "SummonPropertiesId": 4694,
+            "EffectValueType": 4
+          }
+        ],
+        "repeatApply": "identical rows and total table row count",
+        "onlyTwoRowsAdded": true
+      }
+    }
+  ],
+  "not_carried_into_upstream_candidates": [
+    {
+      "change": "local two-second second-hit target delay",
+      "reason": "superseded by precise capture-backed sequence"
+    },
+    {
+      "change": "global Alliance OnLogin reconciliation and generic ride-aura cleanup",
+      "reason": "local workaround broader than affected quest context; requires redesign and dedicated recovery tests"
+    },
+    {
+      "change": "hardcoded grid load and1000yd captain scans/teleport",
+      "reason": "local recovery policy, not packet-backed Retail behavior"
+    },
+    {
+      "change": "zero-overlap dynamic-to-static boar handoff",
+      "reason": "intentionally differs from captured Retail overlap"
+    },
+    {
+      "change": "source13condition305069 nearest156595",
+      "reason": "local placement workaround; insufficient independently decoded destination evidence to assert a necessary upstream condition"
+    },
+    {
+      "change": "guard305068newSpellScript",
+      "reason": "local double-click prevention can be reconsidered after nativeRideSpell fix; not required by minimal lifecycle candidate"
+    },
+    {
+      "change": "reinsert173426scriptbinding",
+      "reason": "binding already exists in reproduced database; avoid redundant SQL"
+    },
+    {
+      "change": "delete extra static giant spawns",
+      "reason": "reproduced DB has one canonical waiting spawn and no static demo/vehicle duplicates"
+    },
+    {
+      "change": "chest XP/loot/other SQL/macOS build/login compatibility",
+      "reason": "outside this boar task or local policy; handled separately"
+    }
+  ],
+  "privacy": "No raw captures, player names, full player GUIDs, account details, or authentication payloads are included.",
+  "files": [
+    {
+      "name": "01-pr-body.md",
+      "sha256": "1341606c3d52b9dc5361afa860515a2cfda01aaecde3c4357c04c6b7b70e2a2f"
+    },
+    {
+      "name": "01-resizer-explosion.patch",
+      "sha256": "eb89b454c41c83de5b6aea4ff0c808933ba9d9b926f508010fc208035f9cce44"
+    },
+    {
+      "name": "02-alliance-boar-lifecycle.patch",
+      "sha256": "55579c010c560c39bc60f67dd1dfdb8bf951228d4656c44e1abd72f0af4042fd"
+    },
+    {
+      "name": "02-pr-body.md",
+      "sha256": "4ad5106211d779f1eac6bc44a7ad9297cf1911153567b81c5540a612bc74cb33"
+    },
+    {
+      "name": "03-issue-body.md",
+      "sha256": "d51cec06df9c2adbd620b28123e95e90cd6cc0c49ada2c52cfc5e99ff215ef6c"
+    },
+    {
+      "name": "03-vehicle-boarding-ticket/description.md",
+      "sha256": "d51cec06df9c2adbd620b28123e95e90cd6cc0c49ada2c52cfc5e99ff215ef6c"
+    },
+    {
+      "name": "03-vehicle-boarding-ticket/fix.sql",
+      "sha256": "d1114fdf68006052e27ea34344962b259c7f83756da6e8f4451409ddaa649fcf"
+    },
+    {
+      "name": "03-vehicle-boarding-ticket/verification.json",
+      "sha256": "ae18506c65f236f03839c2f09cede07b1c6b63386ea8e2f1bd10c2312ef78cb4"
+    },
+    {
+      "name": "03-vehicle-boarding.sql",
+      "sha256": "d1114fdf68006052e27ea34344962b259c7f83756da6e8f4451409ddaa649fcf"
+    },
+    {
+      "name": "alliance-boar-lifecycle.cpp",
+      "sha256": "b8e3e1725ed5ac3c6be88a64a5d71430b25761080df32ffae1298078588f3369"
+    },
+    {
+      "name": "combined-zone.cpp",
+      "sha256": "09035219decf365b7b7d2b5f5af7c794c28f67180e81b1f90cea1add8ba1aa44"
+    },
+    {
+      "name": "combined.patch",
+      "sha256": "73e340fe5ac8f6e4ec1a4c8c77543c858bc2bcf067c809eca74b21d65880e0d9"
+    },
+    {
+      "name": "resizer-explosion.cpp",
+      "sha256": "e2aa5052cc4e6c6a84750ff3925d9a2ec903652795753b49f5dec75fd998b82b"
+    },
+    {
+      "name": "validate_vehicle_scratch.py",
+      "sha256": "b6de75e2f26bd1af0bbb638b272556db07083ba07349463724629c6664dc943c"
+    }
+  ],
+  "latestReporterGameplay": "../latest-gameplay.json; combined local run, not a blanket claim of standalone-variant gameplay"
+}

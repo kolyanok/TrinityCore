@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "container": "tc-pr-review-20261203",
+  "database": "world",
+  "productionTouched": false,
+  "baseline": "pristine world database plus current master updates; locale candidate already applied by parent",
+  "sqlSha256": "d1114fdf68006052e27ea34344962b259c7f83756da6e8f4451409ddaa649fcf",
+  "before": [],
+  "after": [
+    {
+      "SummonPropertiesId": 4693,
+      "EffectValueType": 4
+    },
+    {
+      "SummonPropertiesId": 4694,
+      "EffectValueType": 4
+    }
+  ],
+  "repeatApply": "identical rows and total table row count",
+  "onlyTwoRowsAdded": true
+}

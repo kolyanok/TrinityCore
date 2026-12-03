@@ -1,0 +1,904 @@
+{
+  "format": 1,
+  "scope": "ruRU locale data only",
+  "build": 71240,
+  "original_trinitycore_revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "upstream_master_overlap_check": {
+    "revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "worktree_clean": true,
+    "schema": {
+      "quest_offer_reward_locale": {
+        "columns": [
+          "ID",
+          "locale",
+          "RewardText",
+          "VerifiedBuild"
+        ],
+        "definition_sha256": "96c6a3493fc616f625d35e93c8a151859e571aa5004a7dfe9c48344b469cf931"
+      },
+      "quest_request_items_locale": {
+        "columns": [
+          "ID",
+          "locale",
+          "CompletionText",
+          "VerifiedBuild"
+        ],
+        "definition_sha256": "1c9375515b1d8244b23fa1b6c879f60cd4ce9b9425dfeddf02a85619105b60e3"
+      },
+      "creature_text_locale": {
+        "columns": [
+          "CreatureID",
+          "GroupID",
+          "ID",
+          "Locale",
+          "Text"
+        ],
+        "definition_sha256": "b921803ddffaf977a327d1868bc99e070d9c5d08d1c3641561e692c7575a6f1b"
+      }
+    },
+    "pending_world_update_files_scanned": 105,
+    "updates_referencing_any_affected_locale_table": [],
+    "baseline_locale_rows": {
+      "all_31_target_keys_absent": true,
+      "source": "mysql-first-pass.json"
+    },
+    "contributing_sql_only_ticket_line": 50,
+    "contributing_sha256": "1992e21f1adf6566187128299b5f43a967411a8a6f1b831928c31a1ccca7f29d"
+  },
+  "counts": {
+    "strings": 31,
+    "table_rows": {
+      "quest_offer_reward_locale": 27,
+      "quest_request_items_locale": 2,
+      "creature_text_locale": 2
+    },
+    "strict_selected_quest_packets": 125,
+    "query_request_response_correlations": 27,
+    "torgok_chat_packets_used": 2
+  },
+  "captures": [
+    {
+      "id": "retail-71240-ruRU-1",
+      "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b",
+      "bytes": 8148515,
+      "build": 71240,
+      "locale": "ruRU",
+      "strict_selected_packets": 53,
+      "rejected_packets": 0,
+      "query_request_response_correlations": 11
+    },
+    {
+      "id": "retail-71240-ruRU-2",
+      "sha256": "bb4cdc6035543eece269b4ac2165314bda9b45bbb2c69d60994ea08834dcff11",
+      "bytes": 2474653,
+      "build": 71240,
+      "locale": "ruRU",
+      "strict_selected_packets": 6,
+      "rejected_packets": 0,
+      "query_request_response_correlations": 1
+    },
+    {
+      "id": "retail-71240-ruRU-3",
+      "sha256": "5de9a83ca13ec0b378b536495b4dfba7cf4cc38f2acda037c0f5944ec79778a9",
+      "bytes": 7211088,
+      "build": 71240,
+      "locale": "ruRU",
+      "strict_selected_packets": 66,
+      "rejected_packets": 0,
+      "query_request_response_correlations": 15
+    }
+  ],
+  "normalization": "CRLF to LF only; no translation or client-token substitution",
+  "validation": {
+    "capture_hashes_match": true,
+    "candidate_sql_literal_roundtrip": true,
+    "all_29_quest_strings_redecoded_from_original_payloads": true,
+    "duplicate_locale_keys": 0,
+    "all_2_torgok_payloads_fully_consumed": true,
+    "production_database_modified": false,
+    "mysql_execution_of_candidate": {
+      "isolated_database": true,
+      "pristine_tdb": "1210.26091",
+      "upstream_revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "master_updates_applied": 104,
+      "baseline_absent_locale_keys": 31,
+      "all_31_strings_exact_utf8_hex_match": true,
+      "readback_errors": [],
+      "idempotence": {
+        "sql_errors": 0,
+        "all_31_ruru_strings_exact_utf8_hex_match": true,
+        "affected_rows_all_locales_before_after_identical": true,
+        "all_3_table_counts_before_after_identical": true,
+        "only_locale_candidate_applied": true
+      },
+      "mysql_version": "8.0.46",
+      "second_pass_report_sha256": "5061fd40883bb1b096e8c4ec8972f6b3fb9137a0a62671ecf3e4b5a710200b01"
+    }
+  },
+  "contribution_routing": {
+    "sql_only": true,
+    "contributing_guidance": "SQL-only fixes should be submitted as a ticket; SQL accompanying C++ fixes uses impossible-date filenames"
+  },
+  "rows": [
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Хорошо. Ты тренируешься с тех пор, как мы отчалили.\n\nМне нужно исследовать этот шторм. За ним стоит какая-то противоестественная сила.\n\nСразись с Трогом. Он оценит твои навыки и решит, чем ты будешь заниматься, когда мы окажемся на суше.",
+      "text_utf8_sha256": "97aaaafc986a1ac25551eb0eebcad875d455491b98afd56a19b50c1c38f0b688",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 1100,
+          "record_offset": 249124,
+          "payload_offset": 249148,
+          "elapsed_ms": 51558,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 852,
+          "payload_sha256": "d3bf3211c3303e036ce0aec58e5603bbb5754b11999347803a6b2f39235c5606"
+        }
+      ],
+      "ID": 59926,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "У тебя большой потенциал, |3-6($c). Ты тоже можешь найти славу на этом острове!",
+      "text_utf8_sha256": "e7dfe5fc4d5df221c80182ae2486d1e6babb09c6ab0b8e5496a5b9966470685a",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 1850,
+          "record_offset": 333470,
+          "payload_offset": 333494,
+          "elapsed_ms": 79910,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 557,
+          "payload_sha256": "80a27213905c6663f4f75eb9640862aa89ef8c3b046f3d628ecb08b72325e7af"
+        }
+      ],
+      "ID": 59927,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": [
+        "|3-6($c)"
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Этим штормом управляет какая-то неведомая сила!\n\nДержись меня в момент крушения. Я буду оберегать тебя.",
+      "text_utf8_sha256": "4c6c9e13184013218eed341a88376a364986654fe37af75a033243b8beed1b16",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 2467,
+          "record_offset": 536526,
+          "payload_offset": 536550,
+          "elapsed_ms": 99717,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 622,
+          "payload_sha256": "cd8212f26857d8bc0206de6a75fda372c1a3867411c87b5c6bfdafcf5bb77013"
+        }
+      ],
+      "ID": 59928,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Замечательно. Теперь давай поможем выжившим.",
+      "text_utf8_sha256": "aba10075ce7ca154daca90c5998a2ed6d925b63bcfb5b4e1cdbbd46fa038ac8d",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 14203,
+          "record_offset": 2062012,
+          "payload_offset": 2062036,
+          "elapsed_ms": 199467,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 595,
+          "payload_sha256": "4423cf33f58e9f90b99aaa2da9374cd7cb862682b56dd5a46557a875e1982ffe"
+        }
+      ],
+      "ID": 59929,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_request_items_locale",
+      "locale": "ruRU",
+      "field": "CompletionText",
+      "text": "Наши аптечки растащили мурлоки. Убей их и верни аптечки мне.",
+      "text_utf8_sha256": "597ef086d235837dd19de47e2f551ab569493bba5db2c4d2fe6d291cdade8351",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 14194,
+          "record_offset": 2061201,
+          "payload_offset": 2061225,
+          "elapsed_ms": 198103,
+          "opcode": "0x670013",
+          "name": "QUEST_GIVER_REQUEST_ITEMS",
+          "payload_bytes": 227,
+          "payload_sha256": "3db30ee02b94456683d4a67ba2d20a943ae89edbd964b4771110b2907e9288d7"
+        }
+      ],
+      "ID": 59929,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Всем уже лучше. Выдвигаемся. Пропавшая экспедиция где-то на этом острове.",
+      "text_utf8_sha256": "79c349155fef3e09b6dc19b37a1bf58188697b6d3f82e8e5e8be7a9fe3ac4c3a",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 15052,
+          "record_offset": 2313234,
+          "payload_offset": 2313258,
+          "elapsed_ms": 225450,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 583,
+          "payload_sha256": "436e6c222fd642a3828e57a91ac0b86c63958fd406e285859060f9d6de047b9d"
+        }
+      ],
+      "ID": 59930,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Я позабочусь о ранах Вон'сы, но ей нужно поесть, не то она протянет ноги от истощения.",
+      "text_utf8_sha256": "ac2ed4d03147d77320ac1df81b8f75524e041a2eef643fcb2bc889ce2c03e5b4",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 15699,
+          "record_offset": 2440850,
+          "payload_offset": 2440874,
+          "elapsed_ms": 260508,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 595,
+          "payload_sha256": "8e0b2f55349823b509e966812f14b786d61bc3428f112a8ab4873defd53588e3"
+        }
+      ],
+      "ID": 59931,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "У меня есть хорошие новости... и весьма печальные.",
+      "text_utf8_sha256": "67ab6e5bd4c5a552fd910f504856d9eed8fe95dae9170ea00bdb2e78ecfdfc64",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 18296,
+          "record_offset": 3040200,
+          "payload_offset": 3040224,
+          "elapsed_ms": 370555,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 494,
+          "payload_sha256": "f5422f9c7d6c3a526a11276165fab9084ec2951300db67a29518e80a5559efd6"
+        }
+      ],
+      "ID": 59935,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Отлично. Уроки непревзойденного Мифдрана Искателя Рассвета запомнятся тебе на всю жизнь.\n\nТеперь вернемся к нашим врагам-свинобразам...",
+      "text_utf8_sha256": "bd6b88c6df2c0d44240dd41f879290cd86563448ee4c0a66b38e37146b5df340",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 19289,
+          "record_offset": 3286994,
+          "payload_offset": 3287018,
+          "elapsed_ms": 414451,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 672,
+          "payload_sha256": "06a02793a9c94c4e0276694344f98998c7ca1eff57f71730990a90eb83a57ffe"
+        }
+      ],
+      "ID": 59937,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Ты не робкого десятка, отдаю должное. Я-то думал, это будет обычная экспедиция, где я смогу немного подзаработать.\n\nА тут темная магия и все эти безумные огры... Возможно, заработать удастся весьма даже много!",
+      "text_utf8_sha256": "b5fca27a78bf007c1f3a8b30a07cd5fdf2659917e8c20f54889708bf31323a25",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 25185,
+          "record_offset": 4719239,
+          "payload_offset": 4719263,
+          "elapsed_ms": 591351,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 983,
+          "payload_sha256": "1d5ae482544fa903fc2bd8c8873f25549d4743ddea166a2ac3575c65e473865e"
+        }
+      ],
+      "ID": 59938,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Молодец. Свинобразы больше к нам не суются. Они усвоили урок.",
+      "text_utf8_sha256": "d42d2268720c6d18b170e891ced0ddf73c65a927474e4da44a9511550768abd3",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 24997,
+          "record_offset": 4704262,
+          "payload_offset": 4704286,
+          "elapsed_ms": 587993,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 572,
+          "payload_sha256": "25ce277d38328961d74d386e6125f1d63a18c03aa4d6960cb4d4d2955f60ba25"
+        }
+      ],
+      "ID": 59939,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Ну что, поиграем с физикой и увеличим вепря!",
+      "text_utf8_sha256": "bbe7a88e047bab3abd2311717656ce29f99ff941648770ef8e4e747c440c901f",
+      "capture": "retail-71240-ruRU-1",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 33210,
+          "record_offset": 6532216,
+          "payload_offset": 6532240,
+          "elapsed_ms": 854327,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 505,
+          "payload_sha256": "ecff99fcde4fe7229b9dce061ae5eff7f8953ec5774b48ea50fc37d10a585487"
+        }
+      ],
+      "ID": 59940,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Корк сделал из простого увеличителя оружие огромной разрушительной мощи?\n\nОргриммарские гоблины ему за это наверняка премию дадут.",
+      "text_utf8_sha256": "82875de10b7584bdb18ccccdaf018d58f922971f3281bddb03eee8a7e0c75218",
+      "capture": "retail-71240-ruRU-2",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 11131,
+          "record_offset": 1386406,
+          "payload_offset": 1386430,
+          "elapsed_ms": 78916,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 678,
+          "payload_sha256": "c33ac09a968080d2542bc3ae70eb350c62747af8d7cfcf6ee650bdfa762b8bfe"
+        }
+      ],
+      "ID": 59941,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Гм, ты очень вовремя. Думаю, тебе понадобится моя помощь, чтобы разобраться в том, что тут творится.",
+      "text_utf8_sha256": "8ba93e4a6b6803c5e14f0513c01d8de766e410a096cb8e5c6e4fd8e693a2452b",
+      "capture": "retail-71240-ruRU-2",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 13500,
+          "record_offset": 2144007,
+          "payload_offset": 2144031,
+          "elapsed_ms": 213076,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 596,
+          "payload_sha256": "71cb95567a44a1cf2784b1b2ea8177d765636da6d2472270754e01c31c029153"
+        }
+      ],
+      "ID": 59942,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Нам пора идти. Надо найти пропавшую экспедицию.",
+      "text_utf8_sha256": "9f4c6caed22ea2f1772290b8096c3eaf27eabdd21d0d49fc60429ba69cb34ea7",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 25273,
+          "record_offset": 2601729,
+          "payload_offset": 2601753,
+          "elapsed_ms": 257257,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 537,
+          "payload_sha256": "ce6716dcf496784b86236088ce24369ab915b9b6f98a7724e82f33ec15feea54"
+        }
+      ],
+      "ID": 54951,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Алария была участницей пропавшей экспедиции. Я перевязала ее раны, но она умрет от истощения, если мы не достанем ей хоть немного еды.",
+      "text_utf8_sha256": "d7bdcc2939af6d3570a48feb1d10a9aaa9f48da22498606616f664cf67c9c9ac",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 26242,
+          "record_offset": 2769016,
+          "payload_offset": 2769040,
+          "elapsed_ms": 301154,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 686,
+          "payload_sha256": "d91860c7e7b539cbbf6aa8297b2329b18576bd3a9846434df9c0b341a1f2e922"
+        }
+      ],
+      "ID": 54952,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Замечательно. Теперь давай поможем выжившим.",
+      "text_utf8_sha256": "aba10075ce7ca154daca90c5998a2ed6d925b63bcfb5b4e1cdbbd46fa038ac8d",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 24198,
+          "record_offset": 2343872,
+          "payload_offset": 2343896,
+          "elapsed_ms": 229339,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 596,
+          "payload_sha256": "15aca679e3aa2da638e96ce688ec7b2f3eca30a4ce031a5b419e45136efad0a7"
+        }
+      ],
+      "ID": 55122,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_request_items_locale",
+      "locale": "ruRU",
+      "field": "CompletionText",
+      "text": "Тебе удалось добыть аптечки? Не стоит недооценивать мурлоков.",
+      "text_utf8_sha256": "ec395b760e84d5387c43915d48d96bb3a325f64b5b0babdb521f3e6d4bb9bf4d",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 24175,
+          "record_offset": 2341831,
+          "payload_offset": 2341855,
+          "elapsed_ms": 228157,
+          "opcode": "0x670013",
+          "name": "QUEST_GIVER_REQUEST_ITEMS",
+          "payload_bytes": 232,
+          "payload_sha256": "f32cb33579aa875a235ea1c77f83e51963d72193b1d39d391f46955a43189677"
+        }
+      ],
+      "ID": 55122,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "У меня есть хорошие... и очень, очень плохие новости.",
+      "text_utf8_sha256": "67ebf60349cd7fb5939b88641bf2b4e1fe263ccad551bda195eeba33986bdaa8",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 29747,
+          "record_offset": 3449486,
+          "payload_offset": 3449510,
+          "elapsed_ms": 419098,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 500,
+          "payload_sha256": "51363404aa38729b64da0f4a52a3bd998952a86aaee377ee0796a48ffb7e72db"
+        }
+      ],
+      "ID": 55173,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Отличная работа. Темная магия зачастую несет опасность даже для подготовленных чародеев.",
+      "text_utf8_sha256": "70dfca6bc3b67fc26860847b202c481049239b63b7331d0bb36e921002f5d88b",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 34811,
+          "record_offset": 4486827,
+          "payload_offset": 4486851,
+          "elapsed_ms": 592206,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 609,
+          "payload_sha256": "89b75972599e774b4af85649ccc9e4ab7240c447bf04a1a431ecd5d56ba8c63e"
+        }
+      ],
+      "ID": 55184,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Спасибо, что $gспас:спасла; меня. Заурядный поход, говорили они. Рядовая экспедиция!\n\nКонечно!!! И это так здорово!",
+      "text_utf8_sha256": "0c392f0ee9bc3e23176354bea6b011a737752a81db1a4c86de9b852d0f03916e",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 35003,
+          "record_offset": 4503617,
+          "payload_offset": 4503641,
+          "elapsed_ms": 594561,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 803,
+          "payload_sha256": "11c676f3792afa13694450b12d9598126e9079090e091b0dbfaeed629a9e11a0"
+        }
+      ],
+      "ID": 55186,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": [
+        "$g"
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Увеличение решит любые проблемы! Давай найдем того, кто сможет растоптать нежить в лепешку!",
+      "text_utf8_sha256": "c94d7c9de26d11435369dde2ce3b8b9c4ca5bf9a3578e7c74f39575d5af61b5f",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 37201,
+          "record_offset": 5433521,
+          "payload_offset": 5433545,
+          "elapsed_ms": 688252,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 591,
+          "payload_sha256": "da2fea9cedc8cff1d37334da1fca39b87c9611c42dbb2d344a0a831c00cb3fda"
+        }
+      ],
+      "ID": 55193,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Все $gкупил:купила;? Отлично.\n\nВот эту сумку рядовой Коул и интендант Рихтер нашли в руинах неподалеку. Они решили, что она может тебе пригодиться.",
+      "text_utf8_sha256": "898ce34d3324fdcda742169f342977886e31378e99e9e6a6a5f9a871ffa82e65",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 42578,
+          "record_offset": 7117420,
+          "payload_offset": 7117444,
+          "elapsed_ms": 879879,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 701,
+          "payload_sha256": "c53810c1c3e53143ad0c4aa145a630b4ce6b7c7395cb09424970d8bde68d2925"
+        }
+      ],
+      "ID": 55194,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": [
+        "$g"
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Ты очень вовремя!\n\nЯ уж было решил, что придется как-то спасаться самому.",
+      "text_utf8_sha256": "33615e0543749c1fca10109d5dc25086086753c890d67141996a27ab4f35e26c",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 41198,
+          "record_offset": 6745630,
+          "payload_offset": 6745654,
+          "elapsed_ms": 834277,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 622,
+          "payload_sha256": "fc0049e4198b553a7df7b7070cab737ca791324429402af796e493eb586543b7"
+        }
+      ],
+      "ID": 55879,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Кто бы мог подумать, что взгляд в упор на громадного кабана с улучшенными характеристиками принесет мне такое облегчение.",
+      "text_utf8_sha256": "599c5e5b89cd8a15151af7060dffa90614d6c1e55e5c52aeb756b597c78f357b",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 39137,
+          "record_offset": 6249185,
+          "payload_offset": 6249209,
+          "elapsed_ms": 734401,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 658,
+          "payload_sha256": "8fff4d9e2f0b37bbecaf7e4a87852c2eb6c92903d2421c21512088a6161a8603"
+        }
+      ],
+      "ID": 56034,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Отлично, |3-6($c). Вижу, ты в пути времени зря не $gтерял:теряла;.\n\nЧто-то погода внезапно поменялась, не нравится мне это. Попроси рядового Коула с тобой потренироваться, пока я поразмыслю над текущей ситуацией.",
+      "text_utf8_sha256": "45d564a723396d73b12875673322d2ccdc6bf19b33e4499449e496db7b034233",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 11430,
+          "record_offset": 1068085,
+          "payload_offset": 1068109,
+          "elapsed_ms": 89575,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 789,
+          "payload_sha256": "7d4914f00d5239f7c5fead658aa7e850c110b7aac65af301a09559a117248c2c"
+        }
+      ],
+      "ID": 56775,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": [
+        "|3-6($c)",
+        "$g"
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "У меня никак не получается рассеять бурю.\n\nДержись рядом со мной. Я позабочусь о том, чтобы мы добрались до острова.",
+      "text_utf8_sha256": "609d96e42c505e25834f4616a59d19a09e2783f32b83f57597bb00232d86d432",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 12805,
+          "record_offset": 1427018,
+          "payload_offset": 1427042,
+          "elapsed_ms": 135944,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 643,
+          "payload_sha256": "177060bf17eeea2f667f2b17a4b39c9d77bf021cae735a28c24f0066e5496fad"
+        }
+      ],
+      "ID": 58208,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "У тебя хорошая подготовка для |3-1($c)-новобранца. Думаю, ты $gзаслужил:заслужила; место в основной команде.",
+      "text_utf8_sha256": "736d6e595f7d8f4f8ea1d8c23aabae56cb19a349e3313ec5dc7ebf017b4e99a3",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 12040,
+          "record_offset": 1127063,
+          "payload_offset": 1127087,
+          "elapsed_ms": 116798,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 609,
+          "payload_sha256": "2899270c95679e74f079d78d5787ad9b9a5dfd2585d303fcb420337bad9b3358"
+        }
+      ],
+      "ID": 58209,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": [
+        "|3-1($c)",
+        "$g"
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Теперь у тебя есть верный спутник. Заботься о нем, и он позаботится о тебе.",
+      "text_utf8_sha256": "235c2572cab2c8efb6a6a5c4142b532afaf5cd045a698bce8e5c6e55d905295b",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 30866,
+          "record_offset": 3729142,
+          "payload_offset": 3729166,
+          "elapsed_ms": 473823,
+          "opcode": "0x670014",
+          "name": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payload_bytes": 558,
+          "payload_sha256": "f0c42821c8463f1583b3886c839426abf98d470196010a569be08c21c4b3ed42"
+        }
+      ],
+      "ID": 59342,
+      "quest_payload_redecoded_full_consumption": true,
+      "client_tokens": []
+    },
+    {
+      "table": "creature_text_locale",
+      "locale": "ruRU",
+      "field": "Text",
+      "text": "Мы забрать душу для ритуала, твоя не мешать!",
+      "text_utf8_sha256": "36118678eff42d25bba65264d4d8a43b016a6273b9f4086fafc8eb1fb86d987a",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 40697,
+          "record_offset": 6697298,
+          "payload_offset": 6697322,
+          "elapsed_ms": 800710,
+          "opcode": "0x4c0001",
+          "payload_bytes": 154,
+          "payload_sha256": "4e9e91b8e3bd13056a6c3589fd0881b430951d262e10a44a8ff3c51084be861d"
+        }
+      ],
+      "CreatureID": 162817,
+      "GroupID": 0,
+      "ID": 0,
+      "base_row_identity": {
+        "Type": 12,
+        "Language": 0,
+        "BroadcastTextId": 0
+      },
+      "npc_chat_full_payload_consumed": true,
+      "client_tokens": []
+    },
+    {
+      "table": "creature_text_locale",
+      "locale": "ruRU",
+      "field": "Text",
+      "text": "Моя никогда не... увидеть... ритуал...",
+      "text_utf8_sha256": "982b772356bec817466498445d33a2b8733b5aa3cc69a02bd38b92ba17f55674",
+      "capture": "retail-71240-ruRU-3",
+      "original_baseline_value": null,
+      "packets": [
+        {
+          "number": 40880,
+          "record_offset": 6718409,
+          "payload_offset": 6718433,
+          "elapsed_ms": 805263,
+          "opcode": "0x4c0001",
+          "payload_bytes": 138,
+          "payload_sha256": "61a8719a111da2830f7f99daa0afc559bf6507299b0a0d73149737098b89fb54"
+        }
+      ],
+      "CreatureID": 162817,
+      "GroupID": 1,
+      "ID": 0,
+      "base_row_identity": {
+        "Type": 12,
+        "Language": 0,
+        "BroadcastTextId": 0
+      },
+      "npc_chat_full_payload_consumed": true,
+      "client_tokens": []
+    }
+  ],
+  "excluded": [
+    "raw captures",
+    "player names",
+    "raw player GUIDs",
+    "machine paths",
+    "database credentials",
+    "other locales",
+    "gameplay rules",
+    "client binaries",
+    "loot probabilities"
+  ],
+  "candidate_sha256": "33736ecfc3978f78397403a44faa3c49da510bd1de531d64bf6748a0700d74df"
+}

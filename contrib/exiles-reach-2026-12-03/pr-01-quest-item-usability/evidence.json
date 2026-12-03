@@ -1,0 +1,248 @@
+{
+  "status": "prepared_current_master_candidate; independent_build_codec_and_sql_validation_passed",
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "protocolEvidence": {
+    "build": 71240,
+    "locale": "ruRU",
+    "captures": [
+      {
+        "name": "20261203-001754-8826-2e464b46",
+        "sha256": "bb4cdc6035543eece269b4ac2165314bda9b45bbb2c69d60994ea08834dcff11"
+      },
+      {
+        "name": "20261202-225821-3715-19ba0075",
+        "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b"
+      }
+    ],
+    "queryOpcode": "0x3e0023",
+    "responseOpcode": "0x670002",
+    "pairs": 133,
+    "allObservedResponsesHaveOneItem": true,
+    "targetEntryPairCounts": {
+      "167915": 10,
+      "167021": 5,
+      "167020": 4,
+      "167909": 6,
+      "167911": 13,
+      "167913": 9,
+      "167912": 7,
+      "156716": 25,
+      "167910": 2,
+      "166782": 5,
+      "166784": 1,
+      "166796": 7,
+      "166800": 8,
+      "161224": 4,
+      "166797": 3,
+      "166791": 5,
+      "166792": 3,
+      "166786": 4,
+      "165711": 5,
+      "165757": 7
+    },
+    "selectedPacketProvenanceFile": "validation/fixtures.json",
+    "sanitizedFixtureSha256": "19d3c1ad233f5dd37fa46142c55df4e339d25ecee6beb593d01a51b63d2264b4"
+  },
+  "validationHistorical": {
+    "coreBuild": "passed",
+    "goldenPairs": 133,
+    "syntheticCases": 9,
+    "malformedOrTruncatedRejected": 21,
+    "source": "previous build-tests.json and codec result.log",
+    "clientClick": "user confirmed on local 70961 client; no claim of current-upstream client compatibility"
+  },
+  "targetData": {
+    "conditionType": 51,
+    "currentTypeIdUnit": 5,
+    "sourceType": 17,
+    "spell297415": [
+      156609,
+      156610,
+      156612,
+      166786,
+      166791,
+      166796
+    ],
+    "spell305716": [
+      156716
+    ],
+    "spell325346": [
+      156716
+    ],
+    "auraExclusions": [
+      "305716 excludes target aura 305716",
+      "325346 excludes target aura 325345"
+    ],
+    "evidenceDistinction": "Horde spell/targets observed directly in captures; Alliance First Aid target set also follows existing NPC AI and DB2; local user later confirmed Alliance progression"
+  },
+  "reviewLimits": [
+    "PR31803 was closed unmerged; compare implementation and explain differences in the PR.",
+    "All captured responses have one item; multi-item packing has synthetic coverage only.",
+    "The bound128 is defensive, not an observed protocol maximum.",
+    "Conservative predicate rejects references/scripted conditions; does not infer script-only or Source13-only targets.",
+    "Positive DB2 target-creature type/aura states or Source17 object/aura constraints are only the first eligibility approximation.",
+    "Source17 recognition does not include StringId/Label/CreatureType proof.",
+    "Prepared-branch worldserver link and production codec harness passed; no new live gameplay eligibility check performed.",
+    "Standalone packet harness is a validation attachment, not native upstream test-framework integration."
+  ],
+  "publicationData": {
+    "rawSniffs": false,
+    "originalGuids": false,
+    "playerNames": false,
+    "absolutePrivatePaths": false,
+    "machineSpecificContainerOrImageNames": false,
+    "privateAbsolutePathsInSourceManifest": false
+  },
+  "candidateFiles": [
+    {
+      "name": "PR-body.md",
+      "bytes": 3794,
+      "sha256": "5b4b77874709739fd86ea2db916cb0120ebf9b147a8319e1219d25eb4b9675de"
+    },
+    {
+      "name": "review-notes.md",
+      "bytes": 4000,
+      "sha256": "38e1234a089f018859fd194bf6b72d172c1774668d4d991eb9f11278e1c8dd2f"
+    },
+    {
+      "name": "candidate-core.patch",
+      "bytes": 12637,
+      "sha256": "d8b3cd8d6223c9ab0407416216c3380715365b5cae8f241144c2761129f85820"
+    },
+    {
+      "name": "candidate-targets.sql",
+      "bytes": 1283,
+      "sha256": "b9f6f8099216892bb65979ebf1df1ee98129850efa924260d22c55fb9797f04a"
+    },
+    {
+      "name": "build-validation.json",
+      "bytes": 464,
+      "sha256": "f96099c92767979ee298b923f337fdbe46afb9db06f7eb415e1d456701082a9c"
+    },
+    {
+      "name": "sql-validation.json",
+      "bytes": 463,
+      "sha256": "dc422e5488cd2127a9c30c9c2ec5a3c024a857fe50bb0558641b91326e4d646e"
+    },
+    {
+      "name": "validate_targets_sql.py",
+      "bytes": 4360,
+      "sha256": "abb99566159da2ad68d7de0bd18e8667c493864115d42fd8112d6556923730da"
+    },
+    {
+      "name": "validation/.gitignore",
+      "bytes": 56,
+      "sha256": "f50c4e2bfd3daf226ee11f09f5284622ee78f2c355259847cc9586a866f597e4"
+    },
+    {
+      "name": "validation/README.md",
+      "bytes": 2866,
+      "sha256": "b1da3a7b7ccf0da4212017fd0d2bd052082e5b312ade8b0e44cbfe91c783a3d6"
+    },
+    {
+      "name": "validation/compile_harness.py",
+      "bytes": 1787,
+      "sha256": "55f5e7264bbe830292ef0f919cd5c65168484568856204c1cc753a265e2a4906"
+    },
+    {
+      "name": "validation/fixtures-sanitized.bin",
+      "bytes": 15620,
+      "sha256": "19d3c1ad233f5dd37fa46142c55df4e339d25ecee6beb593d01a51b63d2264b4"
+    },
+    {
+      "name": "validation/fixtures.json",
+      "bytes": 63895,
+      "sha256": "0e3fb025714e7085ed40764fd805a566a71e4a168c19fe7eaf890aa91e8fc166"
+    },
+    {
+      "name": "validation/harness.cpp",
+      "bytes": 4194,
+      "sha256": "e51a1697665317ae05d7da7c3b8537cf36f031c1688aefe28d4955012568ae96"
+    },
+    {
+      "name": "validation/privacy-verification.json",
+      "bytes": 755,
+      "sha256": "759eb102b1b392791ac40ab518ae2d6705cc421fd22cdf58583f23bdb917e926"
+    },
+    {
+      "name": "validation/run_validation.py",
+      "bytes": 1142,
+      "sha256": "adfe118dbdd30e4a75ebbc0f88070c9e4bee6dbe30cf644050d840302246392d"
+    },
+    {
+      "name": "validation/stage_sources.py",
+      "bytes": 2121,
+      "sha256": "1e588e6d568192e480a5ec5599fb72731600614e6c1f4306b35863b172c29037"
+    },
+    {
+      "name": "validation/source-manifest-public.json",
+      "bytes": 1066,
+      "sha256": "93f917b7f00869e01a8e4901376a1fafd2ed3deab712b7548a0a0f7ad711feb7"
+    },
+    {
+      "name": "validation/codec-validation-result.txt",
+      "bytes": 1759,
+      "sha256": "aa94cb7b82ddc14238a92de80916a88a1400f7b3e990e16bc7a05619a9e84336"
+    }
+  ],
+  "upstreamMasterChecked": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "relatedPR": {
+    "number": 31803,
+    "closedAt": "2026-04-28",
+    "merged": false,
+    "verifiedBy": "parent GitHub lookup",
+    "url": "https://github.com/TrinityCore/TrinityCore/pull/31803"
+  },
+  "sqlStaticValidation": {
+    "passed": true,
+    "rows": 8,
+    "type": 51,
+    "typeIdUnit": 5,
+    "legacyType31Rows": 0,
+    "runtimeResult": "sql-validation.json"
+  },
+  "fixturePrivacyVerification": "validation/privacy-verification.json",
+  "preparedCommit": "96b35da8e16da5a5c6b909de2c76ad97b1b7aa40",
+  "validationPreparation": {
+    "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "isolatedFeatureBuild": {
+      "passed": true,
+      "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "scope": "quest-item feature isolated from other candidate changes; seven changed game files and stock Exiles Reach script",
+      "buildMethod": "existing configured TrinityCore compiler image; dependent game/scripts rebuild; worldserver link completed",
+      "buildSteps": 1220,
+      "worldserverLinked": true,
+      "fullCleanToolchainBuild": false,
+      "noProductionServiceRestarted": true
+    },
+    "productionCodecHarness": {
+      "passed": true,
+      "capturedSingleItemGoldenPairs": 133,
+      "syntheticPackingCases": 9,
+      "malformedOrTruncatedRejected": 21,
+      "allCapturedResponsesHaveOneItem": true,
+      "multiItemObserved": false,
+      "fixtureFile": "validation/fixtures-sanitized.bin",
+      "sourceManifest": "validation/source-manifest-public.json",
+      "result": "validation/codec-validation-result.txt",
+      "usesProductionPacketReaderWriterAndGuidOperators": true
+    },
+    "targetSql": {
+      "passed": true,
+      "databaseKind": "isolated pristine TDB + current master updates + locale candidate",
+      "source17BaselineRows": 0,
+      "firstApplicationExactRows": 8,
+      "secondApplicationExactRows": 8,
+      "idempotent": true,
+      "conditionType": 51,
+      "typeIdUnit": 5,
+      "targetIndex": 1,
+      "legacyType31Rows": 0,
+      "rollbackBaselineRows": 0,
+      "productionTouched": false,
+      "candidateSha256": "b9f6f8099216892bb65979ebf1df1ee98129850efa924260d22c55fb9797f04a"
+    },
+    "liveGameplayEligibilityTestOnPreparedBranch": "not performed; previous local client test is recorded separately"
+  },
+  "latestReporterGameplay": "../latest-gameplay.json; combined local run, not a blanket claim of standalone-variant gameplay"
+}

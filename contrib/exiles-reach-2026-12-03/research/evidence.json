@@ -1,0 +1,1721 @@
+{
+  "format": 1,
+  "scope": "Evidence-only research; no gameplay SQL or exact odds proposed",
+  "upstream_revision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "build": 71240,
+  "captures": [
+    {
+      "id": "retail-71240-ruRU-1",
+      "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b",
+      "bytes": 8148515
+    },
+    {
+      "id": "retail-71240-ruRU-3",
+      "sha256": "5de9a83ca13ec0b378b536495b4dfba7cf4cc38f2acda037c0f5944ec79778a9",
+      "bytes": 7211088
+    }
+  ],
+  "previous_strict_ledger_counts": {
+    "responses": 63,
+    "removed": 61,
+    "coin_removed": 27,
+    "money_notify": 27,
+    "item_push": 66,
+    "party_kill_log": 72,
+    "awards_matched_to_push": 61,
+    "creature_loot_responses_linked_to_exact_kill_guid": 61,
+    "gameobject_loot_responses": 2
+  },
+  "creature_loot_observations": [
+    {
+      "entry": 156716,
+      "capture": "retail-71240-ruRU-1",
+      "loot_responses": 21,
+      "observed_counts_not_probabilities": [
+        {
+          "item": 771,
+          "quantity": 1,
+          "responses_with_item": 12
+        },
+        {
+          "item": 2295,
+          "quantity": 1,
+          "responses_with_item": 9
+        }
+      ],
+      "responses": [
+        {
+          "response_packet": {
+            "number": 25954,
+            "record_offset": 4866104,
+            "payload_offset": 4866128,
+            "elapsed_ms": 620836,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "98e2cac3e3a634845b4dc3f0e59e0f61b5e3178c4acfe9aeee435945bb0cac44"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 25972,
+                "record_offset": 4873160,
+                "payload_offset": 4873184,
+                "elapsed_ms": 621643,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "5bf5831043a0b613073b84fce2223b8a9359dbdffa984fdfe9b068c4bcc943dc"
+              },
+              "item_push_packet": {
+                "number": 25979,
+                "record_offset": 4873636,
+                "payload_offset": 4873660,
+                "elapsed_ms": 621703,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 70,
+                "payload_sha256": "3c85482122f90dc4649474a935c1ce24cd196491d101649305ae1daf4c790f6a"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 26140,
+            "record_offset": 4891223,
+            "payload_offset": 4891247,
+            "elapsed_ms": 626196,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "f07eb6f3cae98bd93b734aee20d020d6475fd9d3e769711159002191042fad21"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 26160,
+                "record_offset": 4893138,
+                "payload_offset": 4893162,
+                "elapsed_ms": 626976,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "2c60bf1f1b1948cdba94eccf7b59eac8225f3b2cfe530e9d4da18af2a152baff"
+              },
+              "item_push_packet": {
+                "number": 26161,
+                "record_offset": 4893188,
+                "payload_offset": 4893212,
+                "elapsed_ms": 626976,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "4d93969b8ba47125494e786ef8131c68cd57af37b1ee84e3dd6ebd72ede116a5"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 26360,
+            "record_offset": 4914134,
+            "payload_offset": 4914158,
+            "elapsed_ms": 632477,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "8ad3b8a665ee9182c2eb29659067bb240811b6cf6a7f20ca32be7591b7b0022a"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 26388,
+                "record_offset": 4917017,
+                "payload_offset": 4917041,
+                "elapsed_ms": 633202,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "815c10d19432d0f7819bc03db92317cb062a693d8870870335cef56edf613931"
+              },
+              "item_push_packet": {
+                "number": 26389,
+                "record_offset": 4917066,
+                "payload_offset": 4917090,
+                "elapsed_ms": 633202,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "2155c52042dd27f9aacbc51dd28515dbb558e9f47be5cb1abd8e5d4a262e0799"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 26807,
+            "record_offset": 5100626,
+            "payload_offset": 5100650,
+            "elapsed_ms": 639169,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "6a4cedcf2ab05025ffe041257eaa152ebcc66d22b5b321cf30780e96488edaef"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 26912,
+                "record_offset": 5108002,
+                "payload_offset": 5108026,
+                "elapsed_ms": 639820,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "c73093a17b323ef5d5f91c19010a6e97a230bc8e9e4a2efabdfd0e5bab34a7d5"
+              },
+              "item_push_packet": {
+                "number": 26913,
+                "record_offset": 5108051,
+                "payload_offset": 5108075,
+                "elapsed_ms": 639820,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "781d8f8dc41c4ffded741b63627b9d4c22660e56f7f0a5ca7041311525d794d1"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 27118,
+            "record_offset": 5128879,
+            "payload_offset": 5128903,
+            "elapsed_ms": 646105,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "b8a3c5204ecc7f3863356a7216f7ad4d2435137209cc1b8c78548f52d05f4cbc"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 27143,
+                "record_offset": 5147719,
+                "payload_offset": 5147743,
+                "elapsed_ms": 646855,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "13147d1d733ee5c49864a79be898316354e4ae9f2b701f6835f3168ff3a0a8a0"
+              },
+              "item_push_packet": {
+                "number": 27144,
+                "record_offset": 5147768,
+                "payload_offset": 5147792,
+                "elapsed_ms": 646855,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "86dfae7a8ab22031c042873bbb56e61eed893b42775ec11908c8ebfca08c5005"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 27781,
+            "record_offset": 5245059,
+            "payload_offset": 5245083,
+            "elapsed_ms": 667509,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "f6667595dc6655e3d23fad5db44d33cbac4591fa8d4e5646dba006d1715db861"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 27798,
+                "record_offset": 5246871,
+                "payload_offset": 5246895,
+                "elapsed_ms": 668304,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "6c334aa690875001a13d5283167ce7fffe6ef44b7f10527d0d0c9372204e308c"
+              },
+              "item_push_packet": {
+                "number": 27799,
+                "record_offset": 5246920,
+                "payload_offset": 5246944,
+                "elapsed_ms": 668304,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "a1e6b4ef46a95ba40ca26c25a4367f4c1dfb01a9cbea0a906464bf3e62785c04"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 34607,
+            "record_offset": 6859761,
+            "payload_offset": 6859785,
+            "elapsed_ms": 910915,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "a955d936b6fa9b0718393073c876d9ea57e587401087034ec52b5c44f64ce951"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 34620,
+                "record_offset": 6861140,
+                "payload_offset": 6861164,
+                "elapsed_ms": 911667,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "13039e3c81499e9a01b40844882e38988b05e5ab789cd5bd8e9876a09d6e20bb"
+              },
+              "item_push_packet": {
+                "number": 34621,
+                "record_offset": 6861189,
+                "payload_offset": 6861213,
+                "elapsed_ms": 911667,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "2f6354b92a4d4dd3dfe78aeafb1e82b784699d5fe68b5d360956f6d89825083e"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 34816,
+            "record_offset": 6909322,
+            "payload_offset": 6909346,
+            "elapsed_ms": 918625,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "825092a794f5ec2e4f30c4ccc1899b5659c2e7449bbd12e8a591915e6ecfb9da"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 34825,
+                "record_offset": 6910412,
+                "payload_offset": 6910436,
+                "elapsed_ms": 919318,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "dcb34555e55625c12955ae26f999d4d7c7481d1e651251c89df4b2a37ce264ec"
+              },
+              "item_push_packet": {
+                "number": 34826,
+                "record_offset": 6910461,
+                "payload_offset": 6910485,
+                "elapsed_ms": 919318,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "2b9653478895308f22564e428361a40038243638b9e58e72076bd8fac86d0c54"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 35070,
+            "record_offset": 6975323,
+            "payload_offset": 6975347,
+            "elapsed_ms": 932212,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "92e37b0dbb0e2ca0695f337981b463903be9ac67522a54129b0b9e57a33b226d"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 35085,
+                "record_offset": 6978916,
+                "payload_offset": 6978940,
+                "elapsed_ms": 932940,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "e9ac0c97e1f66d1a7900f5f38858b435fd2ced3781be488a0d56556800b4248c"
+              },
+              "item_push_packet": {
+                "number": 35086,
+                "record_offset": 6978965,
+                "payload_offset": 6978989,
+                "elapsed_ms": 932940,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "26262bbd21fe5ed47fd67e1b100420efa72d459911042ddbaa4aa52f93e25298"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 35534,
+            "record_offset": 7156799,
+            "payload_offset": 7156823,
+            "elapsed_ms": 939215,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "73c1301653593a99136c4bb8c99075d82b5b11b1ac72e7814290e4ca9baccc1e"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 35542,
+                "record_offset": 7157592,
+                "payload_offset": 7157616,
+                "elapsed_ms": 940002,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "cfe6150a3429095638a583750453c4123a08d6a6008d4d087b31b64ea659818f"
+              },
+              "item_push_packet": {
+                "number": 35543,
+                "record_offset": 7157641,
+                "payload_offset": 7157665,
+                "elapsed_ms": 940002,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "86a57e7e70282e3cfbc1ce72a3622388d3b7b6142de5173c734606810e318347"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 36395,
+            "record_offset": 7387993,
+            "payload_offset": 7388017,
+            "elapsed_ms": 987316,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "e22ce75ec68fa124b3edc30e646cb33c0e07ebbb36f8408bfa491d330ed0d7d2"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 36407,
+                "record_offset": 7390489,
+                "payload_offset": 7390513,
+                "elapsed_ms": 988120,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "b9f12b30e3de968b36d9bc92080b2cbab88d52cec77b32f86e34b07873844c04"
+              },
+              "item_push_packet": {
+                "number": 36408,
+                "record_offset": 7390538,
+                "payload_offset": 7390562,
+                "elapsed_ms": 988120,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "0ac799c3f8caaa24f9f9001b673c5f4f008ee4831a5bcdd17c464c2e4799cd87"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 36450,
+            "record_offset": 7394636,
+            "payload_offset": 7394660,
+            "elapsed_ms": 990923,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "81fcc57f8d603b03b12106d72f47029234dd71f80205a862c7b838af94dce686"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 36457,
+                "record_offset": 7406493,
+                "payload_offset": 7406517,
+                "elapsed_ms": 991654,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "7584855a9a8ea34ec98e6380be7110b74b73986bc1ff31e61e3294ffb78ef3e0"
+              },
+              "item_push_packet": {
+                "number": 36458,
+                "record_offset": 7406542,
+                "payload_offset": 7406566,
+                "elapsed_ms": 991654,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "b0faf50e00da68912de7f2083adfc776d23155affe95ce685a676430ab6c54f1"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 36618,
+            "record_offset": 7423112,
+            "payload_offset": 7423136,
+            "elapsed_ms": 996669,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "898018aa86e9a1037c86987111220ab6c17871e99d907061d8fe072d5beece87"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 36635,
+                "record_offset": 7425269,
+                "payload_offset": 7425293,
+                "elapsed_ms": 997320,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "9c5b21c5e13ceac56c1d4c7de4177f7780e64d3ef3b900294537896d47941aa9"
+              },
+              "item_push_packet": {
+                "number": 36636,
+                "record_offset": 7425318,
+                "payload_offset": 7425342,
+                "elapsed_ms": 997320,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "3ef3bddb15d7a951f903d725d2dffac85a0e37e54f460a316a5f2bdbda5847c8"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37080,
+            "record_offset": 7608942,
+            "payload_offset": 7608966,
+            "elapsed_ms": 1004466,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "d3ed3de0a8a6682d6ceabc0975352473cbfe4fdc8adabadc6f0eaf23d50e35b9"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37091,
+                "record_offset": 7614540,
+                "payload_offset": 7614564,
+                "elapsed_ms": 1005137,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "a91340ae3ca4ff4029c3502c811c387461712b9a67c354016d191a493690aee1"
+              },
+              "item_push_packet": {
+                "number": 37092,
+                "record_offset": 7614589,
+                "payload_offset": 7614613,
+                "elapsed_ms": 1005137,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "b3e6744da4a0f91c5c354bea1aae10ddc61acdcfe0b675ff5534816d9f0eace8"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37366,
+            "record_offset": 7679195,
+            "payload_offset": 7679219,
+            "elapsed_ms": 1017774,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "11853842d74434699d60a99f89ea2eada3285eeb4c73b50bf7aa19e33f5b4024"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37380,
+                "record_offset": 7680763,
+                "payload_offset": 7680787,
+                "elapsed_ms": 1018528,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "fa7b1ada93526d1f5169bf73dbffc2dab498048f4f4feba8b0050b3f6c68c803"
+              },
+              "item_push_packet": {
+                "number": 37381,
+                "record_offset": 7680813,
+                "payload_offset": 7680837,
+                "elapsed_ms": 1018528,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "b95a50fe0c07e3e07843eaa8d6b39c06cefebb825b759edfc4dd037632ff7fd2"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37532,
+            "record_offset": 7708172,
+            "payload_offset": 7708196,
+            "elapsed_ms": 1024934,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "6be2f6396172345cc3d8be90b1c5fa51af1cd1b43decafcce23c278a9f6259ae"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37540,
+                "record_offset": 7708954,
+                "payload_offset": 7708978,
+                "elapsed_ms": 1025553,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "34857e2780afb5a21853374429eb20f06a76895b8f6cf7a5c4082710e7695cad"
+              },
+              "item_push_packet": {
+                "number": 37541,
+                "record_offset": 7709003,
+                "payload_offset": 7709027,
+                "elapsed_ms": 1025553,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "4e05e5973c47c8b4caf48d08879c9bc8f018be73b9cc282a729f80b1e3fb7ccd"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37687,
+            "record_offset": 7728592,
+            "payload_offset": 7728616,
+            "elapsed_ms": 1031392,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "890b8b0eb15ea8254e442d2478e0d9df06e5a7ba08f9104f951fb549d6143805"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37694,
+                "record_offset": 7730617,
+                "payload_offset": 7730641,
+                "elapsed_ms": 1032163,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "e5f5cca35bcdd6551927ed59bd57b57521ccdb08519dca14e85b748cb93eb43d"
+              },
+              "item_push_packet": {
+                "number": 37695,
+                "record_offset": 7730666,
+                "payload_offset": 7730690,
+                "elapsed_ms": 1032163,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "07538ccd481a4fe556612b442c9522eff617a09f413dec418c35cb80d1525feb"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37868,
+            "record_offset": 7750508,
+            "payload_offset": 7750532,
+            "elapsed_ms": 1040457,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "53b8459a9e0b837a6ca901e2286dd2b545bbebad66fad35cd04dc6d06b87b318"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37881,
+                "record_offset": 7751619,
+                "payload_offset": 7751643,
+                "elapsed_ms": 1041354,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "d705ecf5d2069734711d039cfc09311aed0cb9f4d62e5cc96e0f5ccc30341903"
+              },
+              "item_push_packet": {
+                "number": 37882,
+                "record_offset": 7751668,
+                "payload_offset": 7751692,
+                "elapsed_ms": 1041354,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "3cc01e5c4547631f2584ec8225920d79d1c46ee16c3728d65b7d3b8e6f1e9f81"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 38098,
+            "record_offset": 7818393,
+            "payload_offset": 7818417,
+            "elapsed_ms": 1051322,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "15409dc2db868aaa9085be06ac17d9ac0ed01e9b3bac5fdce959c8e26eb5e6cc"
+          },
+          "items": [
+            {
+              "id": 771,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 771,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 38109,
+                "record_offset": 7819440,
+                "payload_offset": 7819464,
+                "elapsed_ms": 1052188,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "038be47ad5888b709c6f4fee2edc712adfa05411cfdd0cb352a083d07fcde813"
+              },
+              "item_push_packet": {
+                "number": 38110,
+                "record_offset": 7819490,
+                "payload_offset": 7819514,
+                "elapsed_ms": 1052188,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "1b30b1905a3170da427dd2054b643397543c1e91e52180c76b492ffdee48137d"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 38666,
+            "record_offset": 8097725,
+            "payload_offset": 8097749,
+            "elapsed_ms": 1059803,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "a9e74b8e4783f77b33132f78a389d78c0deb800d1d86df09e7ed8e715d92397b"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 38672,
+                "record_offset": 8100145,
+                "payload_offset": 8100169,
+                "elapsed_ms": 1060564,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "48f315234552c4bca9aa9b21160ffe403816401bcce18c800322347dc64cf324"
+              },
+              "item_push_packet": {
+                "number": 38673,
+                "record_offset": 8100194,
+                "payload_offset": 8100218,
+                "elapsed_ms": 1060564,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "4498cc50fc0e1ea5931b273f5cd89784f2416b9f7708175ed09ab2d60f8b2cea"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 38808,
+            "record_offset": 8118203,
+            "payload_offset": 8118227,
+            "elapsed_ms": 1066748,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 54,
+            "payload_sha256": "1b6d8101eb8e5a6eff10fae0d073666be3ea9edc0a3b7ef4fe4726382323cac8"
+          },
+          "items": [
+            {
+              "id": 2295,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 2295,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 38816,
+                "record_offset": 8118997,
+                "payload_offset": 8119021,
+                "elapsed_ms": 1067466,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 25,
+                "payload_sha256": "8fdafff60e60fc4e650b3855a7e866c83540ffc582c015db23c31e63d74340dd"
+              },
+              "item_push_packet": {
+                "number": 38817,
+                "record_offset": 8119046,
+                "payload_offset": 8119070,
+                "elapsed_ms": 1067466,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "f8f6edc5b3c54fdb53a064e2b5897d58a8582bd10fef80f0ad31b52dfb90b1f4"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 165727,
+      "capture": "retail-71240-ruRU-1",
+      "loot_responses": 5,
+      "observed_counts_not_probabilities": [
+        {
+          "item": 5118,
+          "quantity": 1,
+          "responses_with_item": 5
+        }
+      ],
+      "responses": [
+        {
+          "response_packet": {
+            "number": 27539,
+            "record_offset": 5218759,
+            "payload_offset": 5218783,
+            "elapsed_ms": 660440,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "c3e7fa92456744fc8fba84168d058c45448e46a56a42db4f0678cbd39fb719b6"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 27559,
+                "record_offset": 5221085,
+                "payload_offset": 5221109,
+                "elapsed_ms": 661150,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "844bff19104de714ef182a6285f5d2a704b642389592a2d7f608260c90a3d7ad"
+              },
+              "item_push_packet": {
+                "number": 27560,
+                "record_offset": 5221135,
+                "payload_offset": 5221159,
+                "elapsed_ms": 661150,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "568d94245df23f4093aa531588522ead02c14c15c15a03a608b5f64b902bcae2"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 29214,
+            "record_offset": 5591307,
+            "payload_offset": 5591331,
+            "elapsed_ms": 700894,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "49fcc6156e660ed97e4ecf9d4160c16128f858386d4861c20fc2b846b7604814"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 29242,
+                "record_offset": 5594459,
+                "payload_offset": 5594483,
+                "elapsed_ms": 701677,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "067ba70bd3258160fb970d92ec8d3f5f82001be97ead3ffdbe097780a3b151e6"
+              },
+              "item_push_packet": {
+                "number": 29243,
+                "record_offset": 5594509,
+                "payload_offset": 5594533,
+                "elapsed_ms": 701677,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "7bb26addcce03d0d6072117426ebaa72aa9a714df08830547dc0595e7d65ba4b"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 29708,
+            "record_offset": 5646433,
+            "payload_offset": 5646457,
+            "elapsed_ms": 715150,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "2abcfedd60169d42cd34756175fbee81b1126c1893769d349a3abb4e1ac2e466"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 29724,
+                "record_offset": 5648258,
+                "payload_offset": 5648282,
+                "elapsed_ms": 716014,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "cf3c142656f51cdc26efb5467d99137eb3fb652cdc44ad9425ac063d4110ff8e"
+              },
+              "item_push_packet": {
+                "number": 29725,
+                "record_offset": 5648308,
+                "payload_offset": 5648332,
+                "elapsed_ms": 716014,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "946cf0641f58311e29652d2f24746c9d47a3b903a27d87fcf25c52eadba02f48"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 29782,
+            "record_offset": 5653357,
+            "payload_offset": 5653381,
+            "elapsed_ms": 718114,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "25a363d2a7bc548457631194f3d923910eb9618b94fff11b4dcf63ccd8aa8387"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 29792,
+                "record_offset": 5654347,
+                "payload_offset": 5654371,
+                "elapsed_ms": 718785,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "c4fec2959da4dea76266f4c84a1286bde57be1dd0f5f163442782e456326fb85"
+              },
+              "item_push_packet": {
+                "number": 29793,
+                "record_offset": 5654397,
+                "payload_offset": 5654421,
+                "elapsed_ms": 718785,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "cad8ac8d417b4b08e4bfd0ed95247dc0c623ba5c22e8efcc0d7e11dcdffba10a"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 29829,
+            "record_offset": 5658106,
+            "payload_offset": 5658130,
+            "elapsed_ms": 721025,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 56,
+            "payload_sha256": "fb9966f4551f0dc4de93c27739ebfdf05c56844518e7e901e0b41a50d7f346d3"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 29839,
+                "record_offset": 5659401,
+                "payload_offset": 5659425,
+                "elapsed_ms": 721779,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 27,
+                "payload_sha256": "8bde949dbd41d51a51fbc4457cd3d30028a21dced634ea76a7b114873b9d556e"
+              },
+              "item_push_packet": {
+                "number": 29840,
+                "record_offset": 5659452,
+                "payload_offset": 5659476,
+                "elapsed_ms": 721779,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "2934ee6426e04525ab2be76c005e09d3a64d5ebdcb77f23cb413230ae19ac09f"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "entry": 165730,
+      "capture": "retail-71240-ruRU-1",
+      "loot_responses": 3,
+      "observed_counts_not_probabilities": [
+        {
+          "item": 5118,
+          "quantity": 1,
+          "responses_with_item": 2
+        },
+        {
+          "item": 5566,
+          "quantity": 1,
+          "responses_with_item": 1
+        }
+      ],
+      "responses": [
+        {
+          "response_packet": {
+            "number": 27313,
+            "record_offset": 5169901,
+            "payload_offset": 5169925,
+            "elapsed_ms": 653172,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "5f842ee4bb0c46a6cd99c7bbce9f39dc5b9a1c24da9d0c1194d7b0b74e7ca2de"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 27324,
+                "record_offset": 5198260,
+                "payload_offset": 5198284,
+                "elapsed_ms": 653845,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "b701b607bd583cc7c81509635f061561e76b97acea5392a760f003c99d470c61"
+              },
+              "item_push_packet": {
+                "number": 27325,
+                "record_offset": 5198310,
+                "payload_offset": 5198334,
+                "elapsed_ms": 653845,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "003e61412096b940d7f29cb56590702f05e9350cb6fdf544a93e0ceed2f9f758"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 29679,
+            "record_offset": 5641336,
+            "payload_offset": 5641360,
+            "elapsed_ms": 713768,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "814cf3113670c4df5d4c0157a91fa222c69c2178658e60ed6ac558b08ccbf2f3"
+          },
+          "items": [
+            {
+              "id": 5118,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5118,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 29691,
+                "record_offset": 5645023,
+                "payload_offset": 5645047,
+                "elapsed_ms": 714546,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "69a028c6f67d9e0ff718bd36e899a652060e54e345e137e20d57f3f16820e5a2"
+              },
+              "item_push_packet": {
+                "number": 29692,
+                "record_offset": 5645073,
+                "payload_offset": 5645097,
+                "elapsed_ms": 714546,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 61,
+                "payload_sha256": "6fd5f6fc614d9245e22085fbc012faf5766114e458b1170a6de477256f5e20f5"
+              }
+            }
+          ]
+        },
+        {
+          "response_packet": {
+            "number": 37216,
+            "record_offset": 7626414,
+            "payload_offset": 7626438,
+            "elapsed_ms": 1010668,
+            "direction": "SMSG",
+            "opcode": "0x4700c1",
+            "payload_bytes": 55,
+            "payload_sha256": "3bf050607375fddbb6ab04800f8d67ff37497c808fe07a3dc097754491fc5973"
+          },
+          "items": [
+            {
+              "id": 5566,
+              "quantity": 1
+            }
+          ],
+          "award_correlations": [
+            {
+              "item": 5566,
+              "quantity": 1,
+              "removed_packet": {
+                "number": 37229,
+                "record_offset": 7659998,
+                "payload_offset": 7660022,
+                "elapsed_ms": 1011291,
+                "direction": "SMSG",
+                "opcode": "0x4700c2",
+                "payload_bytes": 26,
+                "payload_sha256": "7271c060f1be9dc5feb2e893165fb3a18d772412bf43a6f332c67adc40661b81"
+              },
+              "item_push_packet": {
+                "number": 37230,
+                "record_offset": 7660048,
+                "payload_offset": 7660072,
+                "elapsed_ms": 1011291,
+                "direction": "SMSG",
+                "opcode": "0x4700cf",
+                "payload_bytes": 70,
+                "payload_sha256": "bea72031dba2a5bc36bd228779771477ca9fc649882d44ca3152c2a2c9b3889d"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "coin_lower_bound_conflicts": [
+    {
+      "entry": 150229,
+      "capture": "retail-71240-ruRU-1",
+      "observed_coins_copper": [
+        1,
+        2
+      ],
+      "observed_minimum_copper": 1,
+      "original_local_baseline_GoldMin": 2,
+      "response_packet": {
+        "number": 12384,
+        "record_offset": 1164841,
+        "payload_offset": 1164865,
+        "elapsed_ms": 156645,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 68,
+        "payload_sha256": "46680f85b565795a54ad046b0c188eff0f9ca4e66c123b53262bf5a7b3ad2953"
+      },
+      "coin_removed_packet": {
+        "number": 12396,
+        "record_offset": 1165812,
+        "payload_offset": 1165836,
+        "elapsed_ms": 157445,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "d5614b633a473bf75fc0ae3bbda6de740fa64f041e5499ffcea4a8719ed45095"
+      },
+      "money_notify_packet": {
+        "number": 12398,
+        "record_offset": 1165921,
+        "payload_offset": 1165945,
+        "elapsed_ms": 157445,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "d10f7a0a6ed04078219cf9ac74d27e0aec4181676c3a07eb5221055aad8fb5a5"
+      },
+      "conclusion": "At unit money rate the configured minimum cannot exceed this observed payout; the sample does not establish the true minimum or maximum."
+    },
+    {
+      "entry": 150237,
+      "capture": "retail-71240-ruRU-1",
+      "observed_coins_copper": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "observed_minimum_copper": 3,
+      "original_local_baseline_GoldMin": 4,
+      "response_packet": {
+        "number": 21715,
+        "record_offset": 3738785,
+        "payload_offset": 3738809,
+        "elapsed_ms": 479036,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 42,
+        "payload_sha256": "e167854fe461da57fd20e2277bced4afe918a4a143ffc4080048931a3afef483"
+      },
+      "coin_removed_packet": {
+        "number": 21721,
+        "record_offset": 3739408,
+        "payload_offset": 3739432,
+        "elapsed_ms": 479802,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "eb492f3818072240fd45b73edb7598ed96bd1ba25ca69e538023b31eefe4dce5"
+      },
+      "money_notify_packet": {
+        "number": 21723,
+        "record_offset": 3739517,
+        "payload_offset": 3739541,
+        "elapsed_ms": 479802,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "bd2ae3f0df862f2cee7c24b4beae3aedc4b9c52cf75d9577402964b870310d18"
+      },
+      "conclusion": "At unit money rate the configured minimum cannot exceed this observed payout; the sample does not establish the true minimum or maximum."
+    },
+    {
+      "entry": 150238,
+      "capture": "retail-71240-ruRU-1",
+      "observed_coins_copper": [
+        2,
+        3,
+        4,
+        5,
+        7
+      ],
+      "observed_minimum_copper": 2,
+      "original_local_baseline_GoldMin": 4,
+      "response_packet": {
+        "number": 21509,
+        "record_offset": 3719612,
+        "payload_offset": 3719636,
+        "elapsed_ms": 473018,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 74,
+        "payload_sha256": "960f7c61fe4511d41fd4a261c3e6dfd58f38efd4294ec58e099fdb73d613943c"
+      },
+      "coin_removed_packet": {
+        "number": 21525,
+        "record_offset": 3721150,
+        "payload_offset": 3721174,
+        "elapsed_ms": 473791,
+        "direction": "SMSG",
+        "opcode": "0x4700c3",
+        "payload_bytes": 11,
+        "payload_sha256": "a2c5f94d03ec93116761873501bb619c5f4b9827dd44328b6bf5a1657e82ee2b"
+      },
+      "money_notify_packet": {
+        "number": 21527,
+        "record_offset": 3721259,
+        "payload_offset": 3721283,
+        "elapsed_ms": 473791,
+        "direction": "SMSG",
+        "opcode": "0x4700c8",
+        "payload_bytes": 17,
+        "payload_sha256": "0ff52a24315b1d237ac07e2734838cc821f541b9db517d306d3de512c177a884"
+      },
+      "conclusion": "At unit money rate the configured minimum cannot exceed this observed payout; the sample does not establish the true minimum or maximum."
+    }
+  ],
+  "chest_observations": [
+    {
+      "capture": "retail-71240-ruRU-1",
+      "entry": 329918,
+      "loot_packet": {
+        "number": 35800,
+        "record_offset": 7187318,
+        "payload_offset": 7187342,
+        "elapsed_ms": 959957,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 87,
+        "payload_sha256": "966e0b37d5b687c6fbf9bbbdb4080f2a1286f11d4e41f3d2ad64d9c2a9de46b9"
+      },
+      "coins": 0,
+      "items": [
+        {
+          "id": 169819,
+          "quantity": 1,
+          "modifications": []
+        },
+        {
+          "id": 174805,
+          "quantity": 1,
+          "modifications": [
+            {
+              "type": 28,
+              "value": 683
+            },
+            {
+              "type": 9,
+              "value": 6
+            }
+          ],
+          "context": 0,
+          "bonuses": [
+            6499
+          ]
+        }
+      ],
+      "xp_packet": {
+        "number": 35798,
+        "record_offset": 7187242,
+        "payload_offset": 7187266,
+        "elapsed_ms": 959957,
+        "direction": "SMSG",
+        "opcode": "0x470193",
+        "payload_bytes": 15,
+        "payload_sha256": "c9ab47af16c49c07917d82bae50a9cb4cdc1a210db764143b4a8ce2e2e2143d6"
+      },
+      "xp": {
+        "Original": 480,
+        "Reason": 10,
+        "Amount": 0,
+        "GroupBonus": 1.0
+      },
+      "xp_parse_status": "full_payload_consumed",
+      "attribution_limit": "The XP notification has a zero source GUID; attribution to opening the chest is temporal, not an explicit source entry in the XP payload."
+    },
+    {
+      "capture": "retail-71240-ruRU-3",
+      "entry": 329918,
+      "loot_packet": {
+        "number": 34259,
+        "record_offset": 4404835,
+        "payload_offset": 4404859,
+        "elapsed_ms": 575110,
+        "direction": "SMSG",
+        "opcode": "0x4700c1",
+        "payload_bytes": 89,
+        "payload_sha256": "3813ced200547b661c22d661eefe21744a02aec06a71dfadf1503c951200f06b"
+      },
+      "coins": 0,
+      "items": [
+        {
+          "id": 169819,
+          "quantity": 1,
+          "modifications": []
+        },
+        {
+          "id": 174805,
+          "quantity": 1,
+          "modifications": [
+            {
+              "type": 28,
+              "value": 683
+            },
+            {
+              "type": 9,
+              "value": 4
+            }
+          ],
+          "context": 0,
+          "bonuses": [
+            6499
+          ]
+        }
+      ],
+      "xp_packet": {
+        "number": 34195,
+        "record_offset": 4400075,
+        "payload_offset": 4400099,
+        "elapsed_ms": 575110,
+        "direction": "SMSG",
+        "opcode": "0x470193",
+        "payload_bytes": 15,
+        "payload_sha256": "96c9d1ac76f8a05f74dcd119244e4caaf9666f0cddf369c80a1cd247edcc26a5"
+      },
+      "xp": {
+        "Original": 332,
+        "Reason": 10,
+        "Amount": 0,
+        "GroupBonus": 1.0
+      },
+      "xp_parse_status": "full_payload_consumed",
+      "attribution_limit": "The XP notification has a zero source GUID; attribution to opening the chest is temporal, not an explicit source entry in the XP payload."
+    }
+  ],
+  "active_anniversary_aura_at_chest_xp": [
+    {
+      "capture": "retail-71240-ruRU-1",
+      "spell": 455020,
+      "active_effect_mask": 15,
+      "effect_points": [
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "last_reported_application_before_xp": {
+        "number": 2637,
+        "record_offset": 716558,
+        "payload_offset": 716582,
+        "elapsed_ms": 104883,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 924,
+        "payload_sha256": "fec972f72394f81dbce8f891db245bb20dabc1ac0e1cd2f0b4906ca437d4eb4d"
+      },
+      "source_report_complete_payload": true
+    },
+    {
+      "capture": "retail-71240-ruRU-3",
+      "spell": 455020,
+      "active_effect_mask": 15,
+      "effect_points": [
+        10.0,
+        10.0,
+        10.0,
+        10.0
+      ],
+      "last_reported_application_before_xp": {
+        "number": 31591,
+        "record_offset": 3945846,
+        "payload_offset": 3945870,
+        "elapsed_ms": 494430,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 969,
+        "payload_sha256": "842c13c446c3caaea5b57557c5d1e2729443ad9670d20eab67199d4db0f1a537"
+      },
+      "source_report_complete_payload": true
+    }
+  ],
+  "cache_template": {
+    "artifact": "gameobjectcache.wdb",
+    "sha256": "6a139b399825769d6a2cfa3b5c9df3db9ac43f38a74482a16fcc4fafc96ea48b",
+    "build": 71240,
+    "record_offset": 241,
+    "record_payload_bytes": 229,
+    "decode_status": "full_cached_template_payload_consumed",
+    "entry": 329918,
+    "Type": 3,
+    "DisplayID": 48275,
+    "Data29_vignette": 3752,
+    "Data30_personal_loot": 97512,
+    "Size": 1.5
+  },
+  "client_db2_export": {
+    "artifact": "client-db2-export-71240",
+    "sha256": "275dfd4ab5842312121790fd2a30d5b8cf22b5960fa738e3849daa76fcb524fa",
+    "selected_rows": [
+      {
+        "line": 67,
+        "text": "SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=6 EffectAmplitude=0 EffectAttributes=0 EffectAura=200 EffectAuraPeriod=0 EffectBasePoints=10 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=0 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=0 GroupSizeBasePointsCoefficient=1 ID=1158106 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=455020 TargetNodeGraph=0 Variance=0"
+      },
+      {
+        "line": 69,
+        "text": "SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=6 EffectAmplitude=0 EffectAttributes=0 EffectAura=291 EffectAuraPeriod=0 EffectBasePoints=10 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=2 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=0 GroupSizeBasePointsCoefficient=1 ID=1158108 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=455020 TargetNodeGraph=0 Variance=0"
+      },
+      {
+        "line": 103,
+        "text": "Vignette Flags=0 ID=3752 MaxHeight=30 MinHeight=-30 Name=\"Сокровища свинобразов\" ObjectiveType=0 PlayerConditionID=0 QuestFeedbackEffectID=88 RewardQuestID=0 UiMapPinInfoID=0 UiWidgetSetID=0 VignetteType=0 VisibleTrackingQuestID=56579"
+      },
+      {
+        "line": 108,
+        "text": "QuestXP Difficulty1=0 Difficulty10=0 Difficulty2=75 Difficulty3=150 Difficulty4=305 Difficulty5=455 Difficulty6=605 Difficulty7=755 Difficulty8=910 Difficulty9=1210 ID=4"
+      },
+      {
+        "line": 110,
+        "text": "QuestXP Difficulty1=0 Difficulty10=0 Difficulty2=110 Difficulty3=220 Difficulty4=440 Difficulty5=655 Difficulty6=875 Difficulty7=1095 Difficulty8=1315 Difficulty9=1750 ID=6"
+      }
+    ]
+  },
+  "unresolved": [
+    "Observed frequencies are counts, not Retail drop probabilities; unobserved items remain possible.",
+    "The two chest observations both show items 169819 and 174805 x1; other armor variants and their class conditions were local DB2-based inference.",
+    "The fitted XP rule floor(floor(QuestXP[level].Difficulty[5] / 2) * 1.1) matches 332 and 480 but does not establish the complete Retail formula.",
+    "Anniversary spell 455020 has both general XP aura 200 and quest XP aura 291 at +10%; these captures cannot distinguish which modifier the treasure uses.",
+    "Tracking quest 56579 is inferred from Vignette 3752 VisibleTrackingQuestID in client DB2, not directly observed Retail quest reward state.",
+    "Reopen, restart, account sharing, other classes, and additional levels require independent evidence."
+  ],
+  "validation": {
+    "both_capture_hashes_verified": true,
+    "all_29_sampled_creature_loot_responses_redecoded": true,
+    "sampled_creature_awards_rechecked_against_removal_and_push": true,
+    "both_chest_loot_and_xp_payloads_fully_redecoded": true,
+    "minimum_coin_payouts_rechecked_against_money_notify": true,
+    "gameplay_sql_generated": false,
+    "production_database_modified": false
+  },
+  "excluded": [
+    "raw captures",
+    "raw GUIDs",
+    "actor hashes",
+    "player names",
+    "machine paths",
+    "exact drop probabilities",
+    "ready-to-apply gameplay SQL"
+  ]
+}

@@ -1,0 +1,33 @@
+Staged production packet/ByteBuffer sources and verbatim GUID operators.
+Compiling harness.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Compiling QuestPackets.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Compiling Packet.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Compiling PacketUtilities.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Compiling ByteBuffer.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Compiling guid_codec.cpp
+/build/src/server/game/CMakeFiles/game.dir/cmake_pch.hxx:3:15: warning: #pragma system_header ignored in main file [-Wpragma-system-header-outside-header]
+    3 | #pragma clang system_header
+      |               ^
+1 warning generated.
+Linking production codec harness
+PASS Retail golden pairs=133 synthetic packing cases=9 rejected malformed/truncated=21

@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "formattedPatchesApplyIndependentlyAndTogether": true,
+  "scriptPatchOrderIndependent": true,
+  "combinedScriptMatchesReviewedVariant": true,
+  "compiledSourceFilesByteEqualToCommittedFiles": true,
+  "allThreeWorktreesClean": true,
+  "textFilesScanned": 49,
+  "privatePathCredentialPatternMatches": 0,
+  "rawCaptureFilesIncluded": 0,
+  "fixturePrivacy": "33 observed GUID identities replaced; see feature privacy-verification.json",
+  "limits": "pattern scan is supplementary; package assembled from explicit allowlists"
+}

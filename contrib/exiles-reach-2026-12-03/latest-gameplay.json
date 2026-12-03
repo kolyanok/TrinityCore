@@ -1,0 +1,12 @@
+{
+  "clientDate": "2026-12-03",
+  "captureBuild": 71240,
+  "gameplayClientBuild": 70961,
+  "sourceBase": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "testedServerImage": "wow-midnight-local:70961-2ce3ec2-sniff3-r2",
+  "reporterConfirmation": "The reporter repeated gameplay after the two Alliance resizing/ride quests were reset and confirmed that the checked behavior worked.",
+  "questItemCore": "all seven changed game source files are byte-identical to the prepared quest-item branch",
+  "resizer": "shared helper is a mechanical extraction of the tested inline sequence",
+  "boar": "local combined version includes additional companion/login recovery and aura-based growth cleanup; fixed 16-second standalone variant has not been separately replayed",
+  "limits": "No separate claim of Horde gameplay, early dismount, repeated finishing signals, or all predicate edge cases follows from this general confirmation."
+}

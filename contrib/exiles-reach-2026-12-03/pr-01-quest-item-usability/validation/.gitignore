@@ -1,0 +1,5 @@
+__pycache__/
+production/
+source-manifest.json
+*.o
+*.log

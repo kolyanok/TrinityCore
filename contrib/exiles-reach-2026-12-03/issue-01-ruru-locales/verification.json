@@ -1,0 +1,27 @@
+{
+  "isolated_review_database": true,
+  "production_database_modified": false,
+  "mysql_version": "8.0.46",
+  "candidate_sha256": "33736ecfc3978f78397403a44faa3c49da510bd1de531d64bf6748a0700d74df",
+  "first_application": {
+    "baselineAbsent": 31,
+    "readbackErrors": []
+  },
+  "second_application": {
+    "sql_errors": 0,
+    "all_31_ruru_strings_exact_utf8_hex_match": true,
+    "affected_rows_all_locales_before_after_identical": true,
+    "all_3_table_counts_before_after_identical": true,
+    "only_locale_candidate_applied": true
+  },
+  "table_counts": {
+    "quest_offer_reward_locale": 39972,
+    "quest_request_items_locale": 28131,
+    "creature_text_locale": 19
+  },
+  "affected_rows_snapshot_sha256": {
+    "quest_offer_reward_locale": "47382a3c6ea4a8ec2635eb507e226796d69d5565a60a30e7c135f142ec74481b",
+    "quest_request_items_locale": "1e60047dd6e05ff0c44d2f0c6bac22618eda524de6e3fe7cf70c188ebcc71f91",
+    "creature_text_locale": "c19685b7c0a8660a3989f13b449a096b274271f60d97fc831f75fe931170970b"
+  }
+}

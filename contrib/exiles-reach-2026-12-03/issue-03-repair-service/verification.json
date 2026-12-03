@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "database": "isolated MySQL8 world; pristine TDB+104 master updates+other independent candidates",
+  "productionTouched": false,
+  "sqlSha256": "dcd2ed8d3dc4176e16d0fac83f92928d3635e7dd3b697496272f80aad8ee2a31",
+  "before": {
+    "156800": 641,
+    "167213": 640
+  },
+  "after": {
+    "156800": 4737,
+    "167213": 4736
+  },
+  "unchangedOtherFlagBits": true,
+  "repeatApply": "identical values and row count",
+  "clientValidation": {
+    "Alliance": "player confirmed repair controls",
+    "Horde": "database only; replay pending"
+  }
+}

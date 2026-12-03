@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "scope": "quest-item feature isolated from other candidate changes; seven changed game files and stock Exiles Reach script",
+  "buildMethod": "existing configured TrinityCore compiler image; dependent game/scripts rebuild; worldserver link completed",
+  "buildSteps": 1220,
+  "worldserverLinked": true,
+  "fullCleanToolchainBuild": false,
+  "noProductionServiceRestarted": true
+}

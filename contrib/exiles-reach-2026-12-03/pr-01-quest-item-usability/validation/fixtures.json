@@ -1,0 +1,2727 @@
+{
+  "captures": [
+    {
+      "name": "20261203-001754-8826-2e464b46",
+      "sha256": "bb4cdc6035543eece269b4ac2165314bda9b45bbb2c69d60994ea08834dcff11"
+    },
+    {
+      "name": "20261202-225821-3715-19ba0075",
+      "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b"
+    }
+  ],
+  "retailPairs": 133,
+  "recordCount": 163,
+  "records": [
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9854,
+      "responsePacket": 9873,
+      "queryOffset": 1113360,
+      "responseOffset": 1115704,
+      "queryMs": 32282,
+      "responseMs": 32430,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9874,
+      "responsePacket": 9878,
+      "queryOffset": 1115762,
+      "responseOffset": 1116004,
+      "queryMs": 32455,
+      "responseMs": 32716,
+      "targetEntry": 167021
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9875,
+      "responsePacket": 9879,
+      "queryOffset": 1115815,
+      "responseOffset": 1116062,
+      "queryMs": 32555,
+      "responseMs": 32716,
+      "targetEntry": 167021
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9877,
+      "responsePacket": 9882,
+      "queryOffset": 1115951,
+      "responseOffset": 1116293,
+      "queryMs": 32655,
+      "responseMs": 32831,
+      "targetEntry": 167021
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9880,
+      "responsePacket": 9884,
+      "queryOffset": 1116120,
+      "responseOffset": 1116403,
+      "queryMs": 32755,
+      "responseMs": 32933,
+      "targetEntry": 167020
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9883,
+      "responsePacket": 9887,
+      "queryOffset": 1116351,
+      "responseOffset": 1116731,
+      "queryMs": 32863,
+      "responseMs": 33035,
+      "targetEntry": 167020
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9886,
+      "responsePacket": 9890,
+      "queryOffset": 1116678,
+      "responseOffset": 1116924,
+      "queryMs": 32963,
+      "responseMs": 33139,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9889,
+      "responsePacket": 9892,
+      "queryOffset": 1116871,
+      "responseOffset": 1117035,
+      "queryMs": 33063,
+      "responseMs": 33242,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9891,
+      "responsePacket": 9898,
+      "queryOffset": 1116982,
+      "responseOffset": 1117481,
+      "queryMs": 33163,
+      "responseMs": 33415,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9896,
+      "responsePacket": 9899,
+      "queryOffset": 1117375,
+      "responseOffset": 1117539,
+      "queryMs": 33263,
+      "responseMs": 33415,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9897,
+      "responsePacket": 9902,
+      "queryOffset": 1117428,
+      "responseOffset": 1117869,
+      "queryMs": 33363,
+      "responseMs": 33540,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9901,
+      "responsePacket": 9905,
+      "queryOffset": 1117816,
+      "responseOffset": 1118063,
+      "queryMs": 33463,
+      "responseMs": 33644,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9904,
+      "responsePacket": 9919,
+      "queryOffset": 1118010,
+      "responseOffset": 1119495,
+      "queryMs": 33572,
+      "responseMs": 33765,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9917,
+      "responsePacket": 9925,
+      "queryOffset": 1119411,
+      "responseOffset": 1119932,
+      "queryMs": 33680,
+      "responseMs": 33940,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9920,
+      "responsePacket": 9926,
+      "queryOffset": 1119553,
+      "responseOffset": 1119989,
+      "queryMs": 33780,
+      "responseMs": 33940,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9923,
+      "responsePacket": 9931,
+      "queryOffset": 1119661,
+      "responseOffset": 1120341,
+      "queryMs": 33880,
+      "responseMs": 34045,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9927,
+      "responsePacket": 9934,
+      "queryOffset": 1120046,
+      "responseOffset": 1120534,
+      "queryMs": 33980,
+      "responseMs": 34158,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9933,
+      "responsePacket": 9936,
+      "queryOffset": 1120482,
+      "responseOffset": 1120643,
+      "queryMs": 34088,
+      "responseMs": 34284,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9935,
+      "responsePacket": 9939,
+      "queryOffset": 1120591,
+      "responseOffset": 1120835,
+      "queryMs": 34188,
+      "responseMs": 34363,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 9937,
+      "responsePacket": 9944,
+      "queryOffset": 1120700,
+      "responseOffset": 1121406,
+      "queryMs": 34288,
+      "responseMs": 34467,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10036,
+      "responsePacket": 10039,
+      "queryOffset": 1132193,
+      "responseOffset": 1132330,
+      "queryMs": 39105,
+      "responseMs": 39245,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10037,
+      "responsePacket": 10043,
+      "queryOffset": 1132245,
+      "responseOffset": 1132695,
+      "queryMs": 39205,
+      "responseMs": 39388,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10086,
+      "responsePacket": 10089,
+      "queryOffset": 1137521,
+      "responseOffset": 1137723,
+      "queryMs": 41238,
+      "responseMs": 41415,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10088,
+      "responsePacket": 10091,
+      "queryOffset": 1137671,
+      "responseOffset": 1137999,
+      "queryMs": 41338,
+      "responseMs": 41415,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10107,
+      "responsePacket": 10109,
+      "queryOffset": 1139359,
+      "responseOffset": 1139465,
+      "queryMs": 42155,
+      "responseMs": 42323,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10108,
+      "responsePacket": 10111,
+      "queryOffset": 1139412,
+      "responseOffset": 1139575,
+      "queryMs": 42255,
+      "responseMs": 42425,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10110,
+      "responsePacket": 10116,
+      "queryOffset": 1139523,
+      "responseOffset": 1140152,
+      "queryMs": 42363,
+      "responseMs": 42528,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10136,
+      "responsePacket": 10153,
+      "queryOffset": 1142451,
+      "responseOffset": 1144186,
+      "queryMs": 43363,
+      "responseMs": 43535,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10415,
+      "responsePacket": 10420,
+      "queryOffset": 1177829,
+      "responseOffset": 1178162,
+      "queryMs": 61676,
+      "responseMs": 61834,
+      "targetEntry": 167021
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10417,
+      "responsePacket": 10423,
+      "queryOffset": 1177915,
+      "responseOffset": 1178491,
+      "queryMs": 61776,
+      "responseMs": 61936,
+      "targetEntry": 167021
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10421,
+      "responsePacket": 10426,
+      "queryOffset": 1178220,
+      "responseOffset": 1178685,
+      "queryMs": 61876,
+      "responseMs": 62076,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10425,
+      "responsePacket": 10427,
+      "queryOffset": 1178632,
+      "responseOffset": 1178743,
+      "queryMs": 61976,
+      "responseMs": 62076,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10428,
+      "responsePacket": 10436,
+      "queryOffset": 1178801,
+      "responseOffset": 1180326,
+      "queryMs": 62077,
+      "responseMs": 62237,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10430,
+      "responsePacket": 10439,
+      "queryOffset": 1178937,
+      "responseOffset": 1180519,
+      "queryMs": 62176,
+      "responseMs": 62349,
+      "targetEntry": 167020
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10437,
+      "responsePacket": 10442,
+      "queryOffset": 1180384,
+      "responseOffset": 1180848,
+      "queryMs": 62285,
+      "responseMs": 62462,
+      "targetEntry": 167020
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10441,
+      "responsePacket": 10443,
+      "queryOffset": 1180795,
+      "responseOffset": 1180905,
+      "queryMs": 62386,
+      "responseMs": 62462,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10444,
+      "responsePacket": 10449,
+      "queryOffset": 1180963,
+      "responseOffset": 1181341,
+      "queryMs": 62485,
+      "responseMs": 62639,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10445,
+      "responsePacket": 10451,
+      "queryOffset": 1181016,
+      "responseOffset": 1181452,
+      "queryMs": 62585,
+      "responseMs": 62760,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10450,
+      "responsePacket": 10454,
+      "queryOffset": 1181399,
+      "responseOffset": 1181646,
+      "queryMs": 62693,
+      "responseMs": 62864,
+      "targetEntry": 167910
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10452,
+      "responsePacket": 10457,
+      "queryOffset": 1181510,
+      "responseOffset": 1181975,
+      "queryMs": 62793,
+      "responseMs": 62969,
+      "targetEntry": 167910
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10456,
+      "responsePacket": 10461,
+      "queryOffset": 1181922,
+      "responseOffset": 1182205,
+      "queryMs": 62893,
+      "responseMs": 63125,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10459,
+      "responsePacket": 10462,
+      "queryOffset": 1182099,
+      "responseOffset": 1182263,
+      "queryMs": 62993,
+      "responseMs": 63125,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10460,
+      "responsePacket": 10465,
+      "queryOffset": 1182152,
+      "responseOffset": 1182425,
+      "queryMs": 63093,
+      "responseMs": 63299,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10463,
+      "responsePacket": 10466,
+      "queryOffset": 1182321,
+      "responseOffset": 1182483,
+      "queryMs": 63193,
+      "responseMs": 63299,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10464,
+      "responsePacket": 10473,
+      "queryOffset": 1182373,
+      "responseOffset": 1183369,
+      "queryMs": 63293,
+      "responseMs": 63433,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10494,
+      "responsePacket": 10499,
+      "queryOffset": 1185343,
+      "responseOffset": 1185731,
+      "queryMs": 64826,
+      "responseMs": 64942,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261203-001754-8826-2e464b46",
+      "queryPacket": 10495,
+      "responsePacket": 10511,
+      "queryOffset": 1185395,
+      "responseOffset": 1186935,
+      "queryMs": 64926,
+      "responseMs": 65056,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14378,
+      "responsePacket": 14383,
+      "queryOffset": 2085897,
+      "responseOffset": 2086568,
+      "queryMs": 201910,
+      "responseMs": 202087,
+      "targetEntry": 166782
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14382,
+      "responsePacket": 14387,
+      "queryOffset": 2086515,
+      "responseOffset": 2086894,
+      "queryMs": 202010,
+      "responseMs": 202207,
+      "targetEntry": 166782
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14385,
+      "responsePacket": 14392,
+      "queryOffset": 2086759,
+      "responseOffset": 2087546,
+      "queryMs": 202110,
+      "responseMs": 202208,
+      "targetEntry": 166784
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14418,
+      "responsePacket": 14421,
+      "queryOffset": 2089603,
+      "responseOffset": 2089790,
+      "queryMs": 203910,
+      "responseMs": 204085,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14420,
+      "responsePacket": 14423,
+      "queryOffset": 2089738,
+      "responseOffset": 2090064,
+      "queryMs": 204010,
+      "responseMs": 204189,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14428,
+      "responsePacket": 14431,
+      "queryOffset": 2090343,
+      "responseOffset": 2090530,
+      "queryMs": 204310,
+      "responseMs": 204486,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14429,
+      "responsePacket": 14432,
+      "queryOffset": 2090395,
+      "responseOffset": 2090587,
+      "queryMs": 204410,
+      "responseMs": 204486,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14454,
+      "responsePacket": 14456,
+      "queryOffset": 2093475,
+      "responseOffset": 2093610,
+      "queryMs": 206344,
+      "responseMs": 206576,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14463,
+      "responsePacket": 14469,
+      "queryOffset": 2094056,
+      "responseOffset": 2094526,
+      "queryMs": 207435,
+      "responseMs": 207616,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14477,
+      "responsePacket": 14478,
+      "queryOffset": 2094996,
+      "responseOffset": 2095048,
+      "queryMs": 208435,
+      "responseMs": 208670,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14488,
+      "responsePacket": 14490,
+      "queryOffset": 2095873,
+      "responseOffset": 2095979,
+      "queryMs": 209135,
+      "responseMs": 209316,
+      "targetEntry": 166782
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14489,
+      "responsePacket": 14491,
+      "queryOffset": 2095926,
+      "responseOffset": 2096037,
+      "queryMs": 209235,
+      "responseMs": 209316,
+      "targetEntry": 166782
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14492,
+      "responsePacket": 14496,
+      "queryOffset": 2096095,
+      "responseOffset": 2096292,
+      "queryMs": 209435,
+      "responseMs": 209609,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14509,
+      "responsePacket": 14512,
+      "queryOffset": 2098797,
+      "responseOffset": 2098984,
+      "queryMs": 210435,
+      "responseMs": 210610,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14511,
+      "responsePacket": 14521,
+      "queryOffset": 2098932,
+      "responseOffset": 2099778,
+      "queryMs": 210535,
+      "responseMs": 210763,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14518,
+      "responsePacket": 14522,
+      "queryOffset": 2099591,
+      "responseOffset": 2099835,
+      "queryMs": 210635,
+      "responseMs": 210764,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14520,
+      "responsePacket": 14526,
+      "queryOffset": 2099726,
+      "responseOffset": 2100110,
+      "queryMs": 210735,
+      "responseMs": 210909,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14524,
+      "responsePacket": 14528,
+      "queryOffset": 2099975,
+      "responseOffset": 2100219,
+      "queryMs": 210835,
+      "responseMs": 211011,
+      "targetEntry": 161224
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14527,
+      "responsePacket": 14533,
+      "queryOffset": 2100167,
+      "responseOffset": 2100613,
+      "queryMs": 210960,
+      "responseMs": 211135,
+      "targetEntry": 161224
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14539,
+      "responsePacket": 14542,
+      "queryOffset": 2101111,
+      "responseOffset": 2101338,
+      "queryMs": 211735,
+      "responseMs": 211896,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14552,
+      "responsePacket": 14554,
+      "queryOffset": 2102188,
+      "responseOffset": 2102289,
+      "queryMs": 212735,
+      "responseMs": 212860,
+      "targetEntry": 166796
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14570,
+      "responsePacket": 14573,
+      "queryOffset": 2111964,
+      "responseOffset": 2112099,
+      "queryMs": 213438,
+      "responseMs": 213617,
+      "targetEntry": 166797
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14572,
+      "responsePacket": 14575,
+      "queryOffset": 2112046,
+      "responseOffset": 2112320,
+      "queryMs": 213535,
+      "responseMs": 213618,
+      "targetEntry": 166797
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14576,
+      "responsePacket": 14579,
+      "queryOffset": 2112378,
+      "responseOffset": 2112686,
+      "queryMs": 213710,
+      "responseMs": 213909,
+      "targetEntry": 166800
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14582,
+      "responsePacket": 14589,
+      "queryOffset": 2112854,
+      "responseOffset": 2113590,
+      "queryMs": 214260,
+      "responseMs": 214434,
+      "targetEntry": 166782
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14591,
+      "responsePacket": 14596,
+      "queryOffset": 2113731,
+      "responseOffset": 2114080,
+      "queryMs": 214560,
+      "responseMs": 214791,
+      "targetEntry": 166797
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14592,
+      "responsePacket": 14601,
+      "queryOffset": 2113784,
+      "responseOffset": 2114359,
+      "queryMs": 214727,
+      "responseMs": 214954,
+      "targetEntry": 166791
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14598,
+      "responsePacket": 14602,
+      "queryOffset": 2114170,
+      "responseOffset": 2114417,
+      "queryMs": 214827,
+      "responseMs": 214954,
+      "targetEntry": 166791
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14599,
+      "responsePacket": 14603,
+      "queryOffset": 2114223,
+      "responseOffset": 2114475,
+      "queryMs": 214927,
+      "responseMs": 215100,
+      "targetEntry": 166791
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14619,
+      "responsePacket": 14620,
+      "queryOffset": 2115818,
+      "responseOffset": 2115871,
+      "queryMs": 215935,
+      "responseMs": 216111,
+      "targetEntry": 166791
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14623,
+      "responsePacket": 14627,
+      "queryOffset": 2116141,
+      "responseOffset": 2116369,
+      "queryMs": 216560,
+      "responseMs": 216720,
+      "targetEntry": 161224
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14625,
+      "responsePacket": 14628,
+      "queryOffset": 2116217,
+      "responseOffset": 2116426,
+      "queryMs": 216660,
+      "responseMs": 216888,
+      "targetEntry": 161224
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14630,
+      "responsePacket": 14631,
+      "queryOffset": 2116515,
+      "responseOffset": 2116568,
+      "queryMs": 216935,
+      "responseMs": 217111,
+      "targetEntry": 166791
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14649,
+      "responsePacket": 14655,
+      "queryOffset": 2124267,
+      "responseOffset": 2124549,
+      "queryMs": 217655,
+      "responseMs": 217762,
+      "targetEntry": 166792
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14652,
+      "responsePacket": 14660,
+      "queryOffset": 2124431,
+      "responseOffset": 2125043,
+      "queryMs": 217760,
+      "responseMs": 217940,
+      "targetEntry": 166792
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14862,
+      "responsePacket": 14863,
+      "queryOffset": 2292274,
+      "responseOffset": 2292326,
+      "queryMs": 218760,
+      "responseMs": 218985,
+      "targetEntry": 166792
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14968,
+      "responsePacket": 14974,
+      "queryOffset": 2299036,
+      "responseOffset": 2299489,
+      "queryMs": 220227,
+      "responseMs": 220344,
+      "targetEntry": 166786
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14970,
+      "responsePacket": 14975,
+      "queryOffset": 2299172,
+      "responseOffset": 2299547,
+      "queryMs": 220327,
+      "responseMs": 220554,
+      "targetEntry": 166786
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14986,
+      "responsePacket": 14987,
+      "queryOffset": 2300466,
+      "responseOffset": 2300519,
+      "queryMs": 221327,
+      "responseMs": 221499,
+      "targetEntry": 166786
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 14990,
+      "responsePacket": 14994,
+      "queryOffset": 2300813,
+      "responseOffset": 2301257,
+      "queryMs": 222327,
+      "responseMs": 222509,
+      "targetEntry": 166786
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33608,
+      "responsePacket": 33611,
+      "queryOffset": 6622741,
+      "responseOffset": 6622900,
+      "queryMs": 869420,
+      "responseMs": 869636,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33609,
+      "responsePacket": 33616,
+      "queryOffset": 6622794,
+      "responseOffset": 6623252,
+      "queryMs": 869520,
+      "responseMs": 869636,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33610,
+      "responsePacket": 33622,
+      "queryOffset": 6622847,
+      "responseOffset": 6623779,
+      "queryMs": 869620,
+      "responseMs": 869805,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33620,
+      "responsePacket": 33623,
+      "queryOffset": 6623643,
+      "responseOffset": 6623837,
+      "queryMs": 869720,
+      "responseMs": 869805,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33624,
+      "responsePacket": 33626,
+      "queryOffset": 6623895,
+      "responseOffset": 6623999,
+      "queryMs": 869820,
+      "responseMs": 869990,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33625,
+      "responsePacket": 33634,
+      "queryOffset": 6623947,
+      "responseOffset": 6624645,
+      "queryMs": 869920,
+      "responseMs": 870156,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33631,
+      "responsePacket": 33636,
+      "queryOffset": 6624456,
+      "responseOffset": 6624785,
+      "queryMs": 870020,
+      "responseMs": 870193,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33633,
+      "responsePacket": 33641,
+      "queryOffset": 6624592,
+      "responseOffset": 6625251,
+      "queryMs": 870120,
+      "responseMs": 870328,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33638,
+      "responsePacket": 33642,
+      "queryOffset": 6625062,
+      "responseOffset": 6625309,
+      "queryMs": 870220,
+      "responseMs": 870328,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33639,
+      "responsePacket": 33647,
+      "queryOffset": 6625115,
+      "responseOffset": 6625707,
+      "queryMs": 870320,
+      "responseMs": 870441,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33643,
+      "responsePacket": 33651,
+      "queryOffset": 6625367,
+      "responseOffset": 6625956,
+      "queryMs": 870420,
+      "responseMs": 870681,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33649,
+      "responsePacket": 33653,
+      "queryOffset": 6625848,
+      "responseOffset": 6626047,
+      "queryMs": 870520,
+      "responseMs": 870701,
+      "targetEntry": 165711
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33650,
+      "responsePacket": 33662,
+      "queryOffset": 6625902,
+      "responseOffset": 6627001,
+      "queryMs": 870620,
+      "responseMs": 870845,
+      "targetEntry": 165711
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33655,
+      "responsePacket": 33663,
+      "queryOffset": 6626324,
+      "responseOffset": 6627060,
+      "queryMs": 870721,
+      "responseMs": 870845,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33656,
+      "responsePacket": 33665,
+      "queryOffset": 6626378,
+      "responseOffset": 6627173,
+      "queryMs": 870821,
+      "responseMs": 870998,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33664,
+      "responsePacket": 33666,
+      "queryOffset": 6627119,
+      "responseOffset": 6627232,
+      "queryMs": 870921,
+      "responseMs": 870998,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33670,
+      "responsePacket": 33675,
+      "queryOffset": 6627582,
+      "responseOffset": 6628151,
+      "queryMs": 871629,
+      "responseMs": 871804,
+      "targetEntry": 165711
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33681,
+      "responsePacket": 33688,
+      "queryOffset": 6628871,
+      "responseOffset": 6629344,
+      "queryMs": 872645,
+      "responseMs": 872817,
+      "targetEntry": 165711
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33703,
+      "responsePacket": 33706,
+      "queryOffset": 6631053,
+      "responseOffset": 6631396,
+      "queryMs": 873670,
+      "responseMs": 873846,
+      "targetEntry": 165711
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33710,
+      "responsePacket": 33714,
+      "queryOffset": 6631776,
+      "responseOffset": 6632131,
+      "queryMs": 874170,
+      "responseMs": 874350,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33713,
+      "responsePacket": 33718,
+      "queryOffset": 6632077,
+      "responseOffset": 6632471,
+      "queryMs": 874270,
+      "responseMs": 874463,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33720,
+      "responsePacket": 33723,
+      "queryOffset": 6632563,
+      "responseOffset": 6632889,
+      "queryMs": 874571,
+      "responseMs": 874712,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 30,
+      "responseBytes": 35,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33721,
+      "responsePacket": 33725,
+      "queryOffset": 6632617,
+      "responseOffset": 6633001,
+      "queryMs": 874671,
+      "responseMs": 874871,
+      "targetEntry": 165757
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33724,
+      "responsePacket": 33730,
+      "queryOffset": 6632948,
+      "responseOffset": 6633253,
+      "queryMs": 874771,
+      "responseMs": 874951,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33728,
+      "responsePacket": 33732,
+      "queryOffset": 6633168,
+      "responseOffset": 6633363,
+      "queryMs": 874879,
+      "responseMs": 875057,
+      "targetEntry": 167915
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33731,
+      "responsePacket": 33733,
+      "queryOffset": 6633311,
+      "responseOffset": 6633421,
+      "queryMs": 874978,
+      "responseMs": 875057,
+      "targetEntry": 167912
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33734,
+      "responsePacket": 33746,
+      "queryOffset": 6633478,
+      "responseOffset": 6634696,
+      "queryMs": 875179,
+      "responseMs": 875399,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33744,
+      "responsePacket": 33747,
+      "queryOffset": 6634590,
+      "responseOffset": 6634754,
+      "queryMs": 875279,
+      "responseMs": 875462,
+      "targetEntry": 167913
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33745,
+      "responsePacket": 33749,
+      "queryOffset": 6634643,
+      "responseOffset": 6634865,
+      "queryMs": 875379,
+      "responseMs": 875564,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33748,
+      "responsePacket": 33750,
+      "queryOffset": 6634812,
+      "responseOffset": 6634923,
+      "queryMs": 875478,
+      "responseMs": 875564,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33751,
+      "responsePacket": 33754,
+      "queryOffset": 6634981,
+      "responseOffset": 6635318,
+      "queryMs": 875579,
+      "responseMs": 875666,
+      "targetEntry": 167909
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33781,
+      "responsePacket": 33785,
+      "queryOffset": 6638320,
+      "responseOffset": 6638590,
+      "queryMs": 877828,
+      "responseMs": 878017,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 33783,
+      "responsePacket": 33896,
+      "queryOffset": 6638455,
+      "responseOffset": 6728566,
+      "queryMs": 877928,
+      "responseMs": 878104,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34126,
+      "responsePacket": 34130,
+      "queryOffset": 6805194,
+      "responseOffset": 6806276,
+      "queryMs": 882021,
+      "responseMs": 882213,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34129,
+      "responsePacket": 34132,
+      "queryOffset": 6806224,
+      "responseOffset": 6806552,
+      "queryMs": 882121,
+      "responseMs": 882297,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34160,
+      "responsePacket": 34162,
+      "queryOffset": 6809716,
+      "responseOffset": 6809820,
+      "queryMs": 884954,
+      "responseMs": 885130,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34161,
+      "responsePacket": 34164,
+      "queryOffset": 6809768,
+      "responseOffset": 6810096,
+      "queryMs": 885054,
+      "responseMs": 885130,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34193,
+      "responsePacket": 34196,
+      "queryOffset": 6812971,
+      "responseOffset": 6813294,
+      "queryMs": 887142,
+      "responseMs": 887315,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34195,
+      "responsePacket": 34201,
+      "queryOffset": 6813242,
+      "responseOffset": 6813692,
+      "queryMs": 887271,
+      "responseMs": 887454,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34200,
+      "responsePacket": 34206,
+      "queryOffset": 6813640,
+      "responseOffset": 6814010,
+      "queryMs": 887387,
+      "responseMs": 887626,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34204,
+      "responsePacket": 34218,
+      "queryOffset": 6813904,
+      "responseOffset": 6815321,
+      "queryMs": 887487,
+      "responseMs": 887626,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 29,
+      "responseBytes": 34,
+      "usableBits": [
+        0
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34205,
+      "responsePacket": 34225,
+      "queryOffset": 6813957,
+      "responseOffset": 6815804,
+      "queryMs": 887587,
+      "responseMs": 887760,
+      "targetEntry": 167911
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34286,
+      "responsePacket": 34288,
+      "queryOffset": 6823598,
+      "responseOffset": 6823702,
+      "queryMs": 892388,
+      "responseMs": 892580,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34287,
+      "responsePacket": 34290,
+      "queryOffset": 6823650,
+      "responseOffset": 6823873,
+      "queryMs": 892488,
+      "responseMs": 892580,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34338,
+      "responsePacket": 34343,
+      "queryOffset": 6829270,
+      "responseOffset": 6829658,
+      "queryMs": 897629,
+      "responseMs": 897807,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 0,
+      "description": "Retail golden pair",
+      "queryBytes": 28,
+      "responseBytes": 33,
+      "usableBits": [
+        1
+      ],
+      "capture": "20261202-225821-3715-19ba0075",
+      "queryPacket": 34342,
+      "responsePacket": 34344,
+      "queryOffset": 6829606,
+      "responseOffset": 6829715,
+      "queryMs": 897730,
+      "responseMs": 897807,
+      "targetEntry": 156716
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 12,
+      "responseBytes": 16,
+      "usableBits": [],
+      "itemCount": 0
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 18,
+      "responseBytes": 23,
+      "usableBits": [
+        1
+      ],
+      "itemCount": 1
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 25,
+      "responseBytes": 30,
+      "usableBits": [
+        1,
+        0
+      ],
+      "itemCount": 2
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 60,
+      "responseBytes": 65,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "itemCount": 7
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 67,
+      "responseBytes": 72,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "itemCount": 8
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 74,
+      "responseBytes": 80,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "itemCount": 9
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 123,
+      "responseBytes": 129,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1
+      ],
+      "itemCount": 16
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 130,
+      "responseBytes": 137,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "itemCount": 17
+    },
+    {
+      "kind": 1,
+      "description": "Synthetic multi-item boundary",
+      "queryBytes": 907,
+      "responseBytes": 927,
+      "usableBits": [
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1,
+        1,
+        0
+      ],
+      "itemCount": 128
+    },
+    {
+      "kind": 2,
+      "description": "Oversized item count",
+      "queryBytes": 12,
+      "responseBytes": 0,
+      "usableBits": [],
+      "declaredCount": 129
+    },
+    {
+      "kind": 2,
+      "description": "Oversized item count",
+      "queryBytes": 12,
+      "responseBytes": 0,
+      "usableBits": [],
+      "declaredCount": 4294967295
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 0,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 0
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 1,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 1
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 2,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 2
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 3,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 3
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 4,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 4
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 5,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 5
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 6,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 6
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 7,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 7
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 8,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 8
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 9,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 9
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 10,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 10
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 11,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 11
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 12,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 12
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 13,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 13
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 14,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 14
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 15,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 15
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 16,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 16
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 17,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 17
+    },
+    {
+      "kind": 3,
+      "description": "Truncated target/count/item GUID",
+      "queryBytes": 18,
+      "responseBytes": 0,
+      "usableBits": [],
+      "retainedBytes": 18
+    }
+  ],
+  "sanitization": {
+    "allObservedGuidsReplaced": true,
+    "preserved": [
+      "packed GUID zero-byte masks",
+      "array counts",
+      "array order",
+      "usability bits",
+      "payload lengths",
+      "packet provenance"
+    ],
+    "identitiesSyntheticAndUnrelatedToOriginalBytes": true,
+    "rawCapturesIncluded": false
+  },
+  "fixturesSha256": "19d3c1ad233f5dd37fa46142c55df4e339d25ecee6beb593d01a51b63d2264b4"
+}
