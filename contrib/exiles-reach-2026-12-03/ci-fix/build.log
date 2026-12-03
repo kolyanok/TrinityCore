@@ -1,0 +1,44 @@
+#0 building with "desktop-linux" instance using docker driver
+
+#1 [internal] load .dockerignore
+#1 transferring context: 2B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 261B done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/tc-pr-review:questitems
+#3 DONE 0.0s
+
+#4 [internal] load build context
+#4 transferring context: 43.78kB done
+#4 DONE 0.0s
+
+#5 [1/4] FROM docker.io/library/tc-pr-review:questitems
+#5 DONE 0.0s
+
+#6 [2/4] COPY QuestHandler.cpp /src/TrinityCore/src/server/game/Handlers/QuestHandler.cpp
+#6 DONE 0.0s
+
+#7 [3/4] COPY no_pch_check.py /tmp/no_pch_check.py
+#7 DONE 0.0s
+
+#8 [4/4] RUN python3 /tmp/no_pch_check.py
+#8 3.912 REPRODUCED missing Map include without PCH
+#8 3.913 Checking without PCH: Conditions/ConditionMgr.cpp
+#8 8.470 Checking without PCH: Handlers/QuestHandler.cpp
+#8 12.18 Checking without PCH: Server/Packets/QuestPackets.cpp
+#8 13.26 Checking without PCH: Server/Protocol/Opcodes.cpp
+#8 16.15 PASS all four changed translation units without PCH, warnings as errors
+#8 DONE 16.2s
+
+#9 exporting to image
+#9 exporting layers 0.0s done
+#9 writing image sha256:af5c2dd340c0397764b28106a8c7c1e12c7e9b95d38df5236c3727986b57f8ae
+#9 writing image sha256:af5c2dd340c0397764b28106a8c7c1e12c7e9b95d38df5236c3727986b57f8ae done
+#9 naming to docker.io/library/tc-pr-review:questitems-map-header done
+#9 DONE 0.0s
+
+What's Next?
+  View summary of image vulnerabilities and recommendations → docker scout quickview

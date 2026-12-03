@@ -1,0 +1,23 @@
+{
+  "pr": 32178,
+  "fixedCommit": "2579a12a81399556b63c43d443b51e76623e0e2b",
+  "previousCommit": "96b35da8e16da5a5c6b909de2c76ad97b1b7aa40",
+  "failure": "QuestHandler.cpp uses Map::GetDifficultyID without including Map.h; masked by precompiled header",
+  "fix": "explicit #include \"Map.h\"",
+  "preFixFailureReproducedWithoutPch": true,
+  "postFixTranslationUnitsWithoutPch": [
+    "Conditions/ConditionMgr.cpp",
+    "Handlers/QuestHandler.cpp",
+    "Server/Packets/QuestPackets.cpp",
+    "Server/Protocol/Opcodes.cpp"
+  ],
+  "flags": [
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fsyntax-only"
+  ],
+  "postFixAllPassed": true,
+  "platform": "Linux aarch64 configured compiler container",
+  "ciStatus": "new GitHub Actions run in progress"
+}
