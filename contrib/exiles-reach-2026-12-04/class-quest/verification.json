@@ -1,0 +1,36 @@
+{
+  "sqlOnly": true,
+  "candidateSqlSha256": "29ecba91dcb2aeae3d3dac3c853c87427098a58cddb56a06bc46653e954c6f6c",
+  "newMySQLApplicationTested": false,
+  "isolatedRelationalFixturePassed": true,
+  "fixturePreservesExistingPrerequisitesAndScript": true,
+  "fixturePreservesUnrelatedQuest": true,
+  "fixtureMissingRowDefaultsPreserved": true,
+  "repeatApplicationStable": true,
+  "actualCoreFunctionExtracted": true,
+  "actualCoreFunctionSha256": "e459df68c897b18928c10a3259a143a89e2597070ad80cdf16515aab2ddf67d4",
+  "actualCoreClassGateTestPassed": true,
+  "allowedClass": 11,
+  "allowedMask": 1024,
+  "classesTested": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "questIds": [
+    59350,
+    59951
+  ],
+  "testOutput": "actual Player::SatisfyQuestClass passed for both quest masks across classes1..13",
+  "gameplayVerified": false
+}

@@ -1,0 +1,1125 @@
+{
+  "findings": {
+    "npc": 156807,
+    "scope": "Only camp spawn after freeing Henry: retail position188.859,-2290.228,81.696, current local DB guid8000044 phase13835. Pre-Pit spawn232.161,-2292.535,80.979 has no matching aura or cast. Phase13835 attribution uses localDB plus packet phase-set correlation, since per-creature phaseID is not transmitted in create.",
+    "persistentAura": 1239042,
+    "auraVisual": 484869,
+    "auraEffectMask": 1,
+    "periodicCast": 1239043,
+    "castVisuals": [
+      484870,
+      484871
+    ],
+    "castCount": 295,
+    "intervalMedianMs": 2003,
+    "intervalMinMs": 1819,
+    "intervalMaxMs": 2168,
+    "destination": [
+      846.4895629882812,
+      -1609.8958740234375,
+      593.677001953125
+    ],
+    "stateAnim": 1902,
+    "movementFlags64": 0,
+    "channelDataZero": true,
+    "auraParserErrors": 0,
+    "castParserCorrection": "Old helper rejected SpellID>=1000000; extended local parser to10000000. Original shared helper remains unchanged."
+  },
+  "evidence": [
+    {
+      "capture": "20261203-192640-33436-144d98e0.pkt",
+      "createPacket": 19711,
+      "createMs": 100995,
+      "recordOffset": 1792051,
+      "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 19512,
+        "elapsedMs": 99241,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13833,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-192640-33436-144d98e0.pkt",
+        "packet": 19761,
+        "recordOffset": 1822487,
+        "elapsedMs": 101144,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 15,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "createPacket": 9159,
+      "createMs": 13258,
+      "recordOffset": 619642,
+      "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 8953,
+        "elapsedMs": 11721,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13833,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-193545-33436-49ad8ca3.pkt",
+        "packet": 9197,
+        "recordOffset": 649620,
+        "elapsedMs": 13340,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 72,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "createPacket": 12318,
+      "createMs": 95206,
+      "recordOffset": 1337226,
+      "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 10151,
+        "elapsedMs": 33904,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13816,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-193545-33436-49ad8ca3.pkt",
+        "packet": 12319,
+        "recordOffset": 1346104,
+        "elapsedMs": 95206,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 72,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "createPacket": 29176,
+      "createMs": 417695,
+      "recordOffset": 3697338,
+      "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 29168,
+        "elapsedMs": 417695,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13826,
+          13831,
+          13832,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-193545-33436-49ad8ca3.pkt",
+        "packet": 29178,
+        "recordOffset": 3721804,
+        "elapsedMs": 417696,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 72,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "createPacket": 9446,
+      "createMs": 32105,
+      "recordOffset": 767691,
+      "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 9179,
+        "elapsedMs": 30593,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13831,
+          13832,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-232729-50419-53c483a6.pkt",
+        "packet": 9468,
+        "recordOffset": 792430,
+        "elapsedMs": 32208,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 81,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "createPacket": 11221,
+      "createMs": 85991,
+      "recordOffset": 1187720,
+      "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 10327,
+        "elapsedMs": 47744,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13816,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-232729-50419-53c483a6.pkt",
+        "packet": 11223,
+        "recordOffset": 1199220,
+        "elapsedMs": 85991,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 81,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "createPacket": 17045,
+      "createMs": 322591,
+      "recordOffset": 2579104,
+      "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 17030,
+        "elapsedMs": 322257,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13826,
+          13831,
+          13832,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-232729-50419-53c483a6.pkt",
+        "packet": 17046,
+        "recordOffset": 2601028,
+        "elapsedMs": 322591,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 81,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-233500-50419-e92a8fd3.pkt",
+      "createPacket": 1355,
+      "createMs": 40771,
+      "recordOffset": 319542,
+      "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 127,
+        "elapsedMs": 5343,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13816,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-233500-50419-e92a8fd3.pkt",
+        "packet": 1356,
+        "recordOffset": 327641,
+        "elapsedMs": 40771,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 38,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-233500-50419-e92a8fd3.pkt",
+      "createPacket": 4853,
+      "createMs": 197588,
+      "recordOffset": 1142636,
+      "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 4840,
+        "elapsedMs": 197410,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13826,
+          13831,
+          13832,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-233500-50419-e92a8fd3.pkt",
+        "packet": 4855,
+        "recordOffset": 1164715,
+        "elapsedMs": 197588,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 38,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261204-003920-54773-fece5563.pkt",
+      "createPacket": 9417,
+      "createMs": 30538,
+      "recordOffset": 762136,
+      "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 9170,
+        "elapsedMs": 28976,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13831,
+          13832,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261204-003920-54773-fece5563.pkt",
+        "packet": 9456,
+        "recordOffset": 790954,
+        "elapsedMs": 30651,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 54,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261204-003920-54773-fece5563.pkt",
+      "createPacket": 11148,
+      "createMs": 83734,
+      "recordOffset": 1177709,
+      "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 9778,
+        "elapsedMs": 41883,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13816,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261204-003920-54773-fece5563.pkt",
+        "packet": 11149,
+        "recordOffset": 1185770,
+        "elapsedMs": 83734,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 54,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261204-003920-54773-fece5563.pkt",
+      "createPacket": 17338,
+      "createMs": 363851,
+      "recordOffset": 2645252,
+      "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+      "npcEntry": 156807,
+      "npcIdentityHash": "d34ae8d25c68",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 17321,
+        "elapsedMs": 363444,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13826,
+          13831,
+          13832,
+          13834,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261204-003920-54773-fece5563.pkt",
+        "packet": 17339,
+        "recordOffset": 2669963,
+        "elapsedMs": 363851,
+        "entry": 156807,
+        "key": "d34ae8d25c68",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 76,
+        "payloadSha256": "836cadff68a1953689e19496007652a26f6e505b830f4a547cda2b225534c2e4"
+      },
+      "castCount": 54,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    },
+    {
+      "capture": "20261203-014847-14034-528b0004.pkt",
+      "createPacket": 40998,
+      "createMs": 805698,
+      "recordOffset": 6726641,
+      "payloadSha256": "37a2039a8b87af0b4d56e9cc989a3a80ae6d9aa9735a94ab18f5af01472e045d",
+      "npcEntry": 156807,
+      "npcIdentityHash": "2474c1389f56",
+      "position": [
+        232.1614532470703,
+        -2292.53466796875,
+        80.97917175292969
+      ],
+      "orientation": 4.706853866577148,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 40804,
+        "elapsedMs": 805070,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13395,
+          13443,
+          13452,
+          13557,
+          13795,
+          14410,
+          14663
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": null,
+      "castCount": 0,
+      "castSpells": [],
+      "castVisuals": []
+    },
+    {
+      "capture": "20261203-014847-14034-528b0004.pkt",
+      "createPacket": 41380,
+      "createMs": 836364,
+      "recordOffset": 6782285,
+      "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+      "npcEntry": 156807,
+      "npcIdentityHash": "aed9ad437f41",
+      "position": [
+        188.859375,
+        -2290.2275390625,
+        81.69564819335938
+      ],
+      "orientation": 0.4517647922039032,
+      "stateAnim": 1902,
+      "channel": {
+        "spell": 0,
+        "visual": 0,
+        "scriptVisual": 0,
+        "startMs": 0,
+        "durationMs": 0
+      },
+      "moveFlags64": 0,
+      "packetPhases": {
+        "packet": 41218,
+        "elapsedMs": 835839,
+        "phases": [
+          12940,
+          12951,
+          13157,
+          13298,
+          13311,
+          13319,
+          13389,
+          13395,
+          13443,
+          13452,
+          13557,
+          13794,
+          13809,
+          13833,
+          13835,
+          15011,
+          15017
+        ],
+        "completePayload": true
+      },
+      "auraUpdate": {
+        "capture": "20261203-014847-14034-528b0004.pkt",
+        "packet": 41381,
+        "recordOffset": 6802565,
+        "elapsedMs": 836364,
+        "entry": 156807,
+        "key": "aed9ad437f41",
+        "allAuras": 1,
+        "auras": [
+          {
+            "slot": 0,
+            "present": true,
+            "spell": 1239042,
+            "visual": 484869,
+            "activeEffects": 1,
+            "flags": 1,
+            "duration": null,
+            "remaining": null,
+            "points": []
+          }
+        ],
+        "fullBytes": 77,
+        "payloadSha256": "e236b9359abc124ad348c91a5e384c3ffdd2ed5ff03aef73b8d4998a31454de9"
+      },
+      "castCount": 35,
+      "castSpells": [
+        1239043
+      ],
+      "castVisuals": [
+        484870,
+        484871
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "actualProductionAuraHandlerCompiled": true,
+  "savedAuraLoadSuppressed": true,
+  "areaAutocastWhileSessionLoadingSuppressed": true,
+  "ordinaryInWorldCastAllowed": true,
+  "scopedLoginCleanup": true,
+  "unrelatedScenesAndAuraUnchanged": true,
+  "gameplayTest": "Not performed"
+}

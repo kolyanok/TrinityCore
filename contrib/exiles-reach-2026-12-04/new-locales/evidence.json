@@ -1,0 +1,235 @@
+{
+  "scope": "Missing ruRU quest turn-in and request text on Exile's Reach; additional to TrinityCore issue 32175",
+  "layoutSource": "TrinityCore 2ce3ec2 QuestPackets layouts with previously validated Retail 71240/71263 reward-container offsets",
+  "normalization": "CRLF to LF only. UTF-8 punctuation, client substitutions and gender/class tokens preserved.",
+  "fullPayloadConsumption": true,
+  "selectedDecodeErrors": 0,
+  "captures": [
+    {
+      "id": "20261203-193545-33436-49ad8ca3.pkt",
+      "sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "bytes": 4315704,
+      "build": 71263,
+      "locale": "ruRU",
+      "stableRead": true
+    },
+    {
+      "id": "20261203-200526-36051-eb4f8275.pkt",
+      "sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "bytes": 2001284,
+      "build": 71263,
+      "locale": "ruRU",
+      "stableRead": true
+    },
+    {
+      "id": "20261204-020249-60920-4f3e1855.pkt",
+      "sha256": "57d1f3c81af0771aa2e16dd99a8546415e4c387b560a166ee61bb01e625f06ee",
+      "bytes": 1663366,
+      "build": 71263,
+      "locale": "ruRU",
+      "stableRead": true
+    }
+  ],
+  "rows": [
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 55639,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Ралия Мечтательница состоит в Круге Кенария – ордене друидов, которые посвятили свою жизнь защите природы на Азероте.\n\nСпасибо, что $gспас:спасла; ее. Нам очень пригодится ее помощь в борьбе с ограми.",
+      "textUtf8Sha256": "bdb2888f850cce998fd4248e6508302f29d922d78fbbaae91aaee307b6a8dd1e",
+      "baselineValue": null,
+      "clientTokens": [
+        "$gспас:спасла;"
+      ],
+      "evidence": [
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 30865,
+          "recordOffset": 4074438,
+          "elapsedMs": 466404,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "8be1094e9d6a07323eb1b4ee7117d69afc9d5d693e0aa40f59432d42b8494ade",
+          "payloadBytes": 789,
+          "completePayload": true,
+          "questId": 55639,
+          "giverEntry": 245394,
+          "giverCreatureId": 245394
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 10752,
+          "recordOffset": 1095177,
+          "elapsedMs": 97950,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "796439e727a8e76a49937e10302bc722826e727b5e8123a1dd5cfd4ee2989c37",
+          "payloadBytes": 789,
+          "completePayload": true,
+          "questId": 55639,
+          "giverEntry": 245394,
+          "giverCreatureId": 245394
+        }
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 55965,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Огромная яма с пауками в двух шагах от нас! Везет же иногда.",
+      "textUtf8Sha256": "2b03a2f83721f442aaca986608114e7a2b7819081d597120ddcda0941d04e721",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 10564,
+          "recordOffset": 998544,
+          "elapsedMs": 44156,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "a6c887f59d09d48fcf4984250b2a2f35379c1ca2adf1d7205aaaf8d765b450d3",
+          "payloadBytes": 521,
+          "completePayload": true,
+          "questId": 55965,
+          "giverEntry": 156891,
+          "giverCreatureId": 156891
+        }
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 59948,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Огромная яма, полная некротической энергии и пауков.\n\nРаньше я ненавидела пауков. Но с тех пор, как я стала Отрекшейся, они кажутся мне довольно милыми.\n\nНо ты все равно их берегись. Убьют при первой возможности.",
+      "textUtf8Sha256": "34ab06fbbed357b39cbe8bac91d069d5dc32b003f017576bec8a7c8f33083a1b",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 1871,
+          "recordOffset": 356130,
+          "elapsedMs": 69716,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "c4a9320cdb71c5407b7a45e51b9acfb3ebfaca63f2e9770d835f944a939ef513",
+          "payloadBytes": 815,
+          "completePayload": true,
+          "questId": 59948,
+          "giverEntry": 167225,
+          "giverCreatureId": 167225
+        }
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 59949,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Кренна Дочь Земли будет нам очень полезна. Ее связь с природой поможет понять, что огры сотворили с этим островом.\n\nОтлично сработано, новобранец.",
+      "textUtf8Sha256": "706803781dac1456adda68ffc6912f620d036a682f095fa1cc7715c2531a2794",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 8362,
+          "recordOffset": 1935484,
+          "elapsedMs": 346537,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "c8681cc6ca13609ad2330f0ec4b8ecc11c09664231a424dd1192a3af685a322c",
+          "payloadBytes": 683,
+          "completePayload": true,
+          "questId": 59949,
+          "giverEntry": 167212,
+          "giverCreatureId": 167212
+        }
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 59950,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Мы должны быть готовыми ко всему, что может поджидать нас на этом острове.\n\nТрог нашел рядом эту сумку и решил, что она тебе пригодится.",
+      "textUtf8Sha256": "a1ed038e98bd7e0c6530f614df0ff2bd42fcbff867f87ade87e39825a7c188d9",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 683,
+          "recordOffset": 73449,
+          "elapsedMs": 30727,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "6965a69523803e2be369c42eaa79955e8db230640b4a83d5058ed01c45c5142d",
+          "payloadBytes": 672,
+          "completePayload": true,
+          "questId": 59950,
+          "giverEntry": 167212,
+          "giverCreatureId": 167212
+        }
+      ]
+    },
+    {
+      "table": "quest_offer_reward_locale",
+      "ID": 85678,
+      "locale": "ruRU",
+      "field": "RewardText",
+      "text": "Вот, так гораздо лучше! \n\nВсегда следи за своим снаряжением, чтобы оно не подвело тебя в решающий момент.",
+      "textUtf8Sha256": "310724c32dc6bfd7d2d89108ccb9fcbe382df28ca4955c35b13b0b23b8d3509d",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 11369,
+          "recordOffset": 1167867,
+          "elapsedMs": 137264,
+          "opcode": "0x670014",
+          "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+          "payloadSha256": "3a897448d375aef514881b44f9f33911e04e10769837537f487447b88d74474b",
+          "payloadBytes": 626,
+          "completePayload": true,
+          "questId": 85678,
+          "giverEntry": 245394,
+          "giverCreatureId": 245394
+        }
+      ]
+    },
+    {
+      "table": "quest_request_items_locale",
+      "ID": 59950,
+      "locale": "ruRU",
+      "field": "CompletionText",
+      "text": "У снабженца Джин'хака должны быть нужные тебе припасы.",
+      "textUtf8Sha256": "e70bff48b456edfd1fe632a279a934e7e0c69064bd79cc622b2f982e06e634ca",
+      "baselineValue": null,
+      "clientTokens": [],
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 377,
+          "recordOffset": 39061,
+          "elapsedMs": 16238,
+          "opcode": "0x670013",
+          "type": "QUEST_GIVER_REQUEST_ITEMS",
+          "payloadSha256": "4542c68ca1864a7125224fbaa989da8e0eeed1fef52dff7e9276fd86dd2bb61f",
+          "payloadBytes": 217,
+          "completePayload": true,
+          "questId": 59950,
+          "giverEntry": 167212,
+          "giverCreatureId": 167212
+        }
+      ]
+    }
+  ],
+  "excludedExistingPublishedQuestStrings": 29,
+  "queryTitleOnlyCandidatesExcluded": "Unrelated cached quest titles outside Exiles Reach are not part of this turn-in data fix."
+}

@@ -1,0 +1,33 @@
+{
+  "newCandidateSqlExecutedOnServer": false,
+  "newCandidateMySQLValidation": false,
+  "isolatedRelationalFixture": "SQLite executes portable SQL subset; not a substitute for MySQL integration",
+  "fixtureFirstAndRepeatPassed": true,
+  "fixtureExistingNonzeroLootIdPreserved": true,
+  "fixtureExistingItemRowsPreserved": true,
+  "fixtureMoneyAndUnrelatedRowsPreserved": true,
+  "originalDeployedLocalSQLMySQLValidation": {
+    "passed": true,
+    "scratchDatabase": "tc_pit_review_20261203",
+    "targetLootRows": 4,
+    "targetDifficultyAssignments": 4,
+    "repeatApplicationIdentical": true,
+    "unrelatedLootAssignmentsAndMoneyPreserved": true,
+    "results": "Entry\tDifficultyID\tLootID\tGoldMin\tGoldMax\n156716\t0\t156716\t0\t0\n156716\t1\t156716\t0\t0\n160394\t0\t160394\t0\t0\n160394\t1\t160394\t0\t0\n160433\t0\t160433\t0\t0\n160433\t1\t160433\t0\t0\n165727\t0\t165727\t0\t0\n165727\t1\t165727\t0\t0\n165730\t0\t165730\t0\t0\n165730\t1\t165730\t0\t0\nEntry\tItem\tChance\tGroupId\tMinCount\tMaxCount\n160394\t3167\t0\t1\t1\t1\n160394\t3931\t0\t1\t1\t1\n160394\t175244\t10\t0\t1\t1\n160433\t3167\t100\t0\t1\t1\n"
+  },
+  "captureCount": 7,
+  "lootResponses": 50,
+  "distinctCorpses": 49,
+  "distinctItemAwards": 50,
+  "itemAppearancesIncludingReopen": 51,
+  "fullyCorrelatedAppearances": 51,
+  "exactKillLinkedResponses": 46,
+  "allOtherResponsesHaveExplicitEntryAndMatchingClientRequest": true,
+  "observedCoinsZero": true,
+  "additionalCreatureMoneyFixes": [],
+  "ringChanceRetailMeasured": false,
+  "proposedRingChancePercent": 10,
+  "sourceItemPairsVerified": true,
+  "fullLootTableRetailVerified": false,
+  "candidateSqlSha256": "f8fdd11f8b68c1a4035d6133b22bb1f29cd2cd721ea40607addf808a915da499"
+}

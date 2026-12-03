@@ -1,0 +1,109 @@
+{
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "baselineSha256": "69153e36d5ec42081419779fb58a86e8c01bfbc22a2db448f1b340a5ab311f14",
+  "quests": [
+    {
+      "ID": 59350,
+      "LogTitle": "A Druid's Form",
+      "QuestSortID": 10424,
+      "RewardSpell": 321047,
+      "QuestDescription": "Thank you for rescuing me, $n. Allow me to aid you in your druidic studies.\n\nTo escape from the pit, I took on the form of a stag. I may know of a way you can learn to do the same.\n\nCome with me. There is an ancient druid stone nearby. Let us use it to commune with the wilds.",
+      "AllowableRaces": 18446744073709551615,
+      "VerifiedBuild": 69497
+    },
+    {
+      "ID": 59951,
+      "LogTitle": "A Druid's Form",
+      "QuestSortID": 10424,
+      "RewardSpell": 321047,
+      "QuestDescription": "Thank you for rescuing me, $n. Allow me to aid you in your druidic studies.\n\nTo escape from the pit, I took on the form of a stag. I may know of a way you can learn to do the same.\n\nCome with me. There is an ancient druid stone nearby. Let us use it to commune with the wilds.",
+      "AllowableRaces": 18446744073709551615,
+      "VerifiedBuild": 69497
+    }
+  ],
+  "questAddonRows": [],
+  "questStarters": [
+    {
+      "id": 156932,
+      "quest": 59350,
+      "VerifiedBuild": 46597
+    }
+  ],
+  "questEnders": [
+    {
+      "id": 164907,
+      "quest": 59350,
+      "VerifiedBuild": 46597
+    }
+  ],
+  "questAvailabilityConditions": [],
+  "otherCampClassQuestExamples": [
+    {
+      "ID": 59254,
+      "title": "Enhanced Combat Tactics",
+      "AllowableClasses": 1499,
+      "PrevQuestID": 55174
+    },
+    {
+      "ID": 59339,
+      "title": "Enhanced Combat Tactics",
+      "AllowableClasses": 512,
+      "PrevQuestID": 55174
+    },
+    {
+      "ID": 59342,
+      "title": "Taming the Wilds",
+      "AllowableClasses": 4,
+      "PrevQuestID": 55173
+    },
+    {
+      "ID": 59933,
+      "title": "Enhanced Combat Tactics",
+      "AllowableClasses": 1499,
+      "PrevQuestID": 59932
+    },
+    {
+      "ID": 59934,
+      "title": "Enhanced Combat Tactics",
+      "AllowableClasses": 512,
+      "PrevQuestID": 59932
+    },
+    {
+      "ID": 59937,
+      "title": "Taming the Wilds",
+      "AllowableClasses": 4,
+      "PrevQuestID": 59935
+    }
+  ],
+  "coreProof": {
+    "druidClass": 11,
+    "druidMask": 1024,
+    "classEnum": "src/server/game/Miscellaneous/SharedDefines.h:166",
+    "getMask": "src/server/game/Entities/Unit/Unit.h:778",
+    "questGate": "src/server/game/Entities/Player/Player.cpp:15624",
+    "visibilityAndAcceptance": "src/server/game/Entities/Player/Player.cpp:14486 and14502"
+  },
+  "limits": [
+    "Exact prerequisite and race restriction not established. No prerequisite/race/giver data is invented.",
+    "Horde counterpart identified by identical druid-specific template text and reward321047; no existing Horde giver relation was found."
+  ],
+  "clientRewardProof": {
+    "source": "Installed 12.1.5.70961 client DB2, extracted read-only",
+    "dumpSha256": "28ea54c711a9c84e923a888413ef1465e70db3c3680e32d95a5c53be73ef900a",
+    "rewardSpell": 321047,
+    "rewardEffect": 36,
+    "rewardEffectName": "SPELL_EFFECT_LEARN_SPELL",
+    "learnedSpell": 783,
+    "localizedName": "Походный облик (Travel Form)",
+    "learnedSpellClassSet": 7,
+    "learnedSpellFamilyName": "SPELLFAMILY_DRUID",
+    "coreEffectEnum": "src/server/game/Miscellaneous/SharedDefines.h:1382",
+    "coreFamilyEnum": "src/server/game/Miscellaneous/SharedDefines.h:7073",
+    "selectedDB2Rows": [
+      "SpellName ID=783 Name=\"Походный облик\"",
+      "SpellName ID=321047 Name=\"Походный облик\"",
+      "SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=36 EffectAmplitude=0 EffectAttributes=0 EffectAura=0 EffectAuraPeriod=0 EffectBasePoints=0 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=0 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=783 GroupSizeBasePointsCoefficient=1 ID=808475 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=321047 TargetNodeGraph=0 Variance=0",
+      "SpellClassOptions ID=93 ModalNextSpell=0 SpellClassMask1=0 SpellClassMask2=16384 SpellClassMask3=0 SpellClassMask4=0 SpellClassSet=7 SpellID=783"
+    ]
+  }
+}

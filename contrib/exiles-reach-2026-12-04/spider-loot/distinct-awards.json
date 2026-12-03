@@ -1,0 +1,149 @@
+[
+  {
+    "fileLabel": "20261203-192640-33436-144d98e0.pkt",
+    "distinctCorpses": {},
+    "distinctItemAwards": [],
+    "duplicateResponsePackets": []
+  },
+  {
+    "fileLabel": "20261203-193545-33436-49ad8ca3.pkt",
+    "distinctCorpses": {
+      "160394": 6,
+      "160433": 8
+    },
+    "distinctItemAwards": [
+      {
+        "entry": 160394,
+        "item": 3167,
+        "quantity": 1,
+        "count": 3
+      },
+      {
+        "entry": 160394,
+        "item": 3931,
+        "quantity": 1,
+        "count": 3
+      },
+      {
+        "entry": 160394,
+        "item": 175244,
+        "quantity": 1,
+        "count": 1
+      },
+      {
+        "entry": 160433,
+        "item": 3167,
+        "quantity": 1,
+        "count": 8
+      }
+    ],
+    "duplicateResponsePackets": []
+  },
+  {
+    "fileLabel": "20261203-200526-36051-eb4f8275.pkt",
+    "distinctCorpses": {
+      "160394": 5
+    },
+    "distinctItemAwards": [
+      {
+        "entry": 160394,
+        "item": 3167,
+        "quantity": 1,
+        "count": 3
+      },
+      {
+        "entry": 160394,
+        "item": 3931,
+        "quantity": 1,
+        "count": 2
+      }
+    ],
+    "duplicateResponsePackets": []
+  },
+  {
+    "fileLabel": "20261203-232729-50419-53c483a6.pkt",
+    "distinctCorpses": {
+      "160394": 7,
+      "160433": 12
+    },
+    "distinctItemAwards": [
+      {
+        "entry": 160394,
+        "item": 3167,
+        "quantity": 1,
+        "count": 4
+      },
+      {
+        "entry": 160394,
+        "item": 3931,
+        "quantity": 1,
+        "count": 3
+      },
+      {
+        "entry": 160433,
+        "item": 3167,
+        "quantity": 1,
+        "count": 12
+      }
+    ],
+    "duplicateResponsePackets": []
+  },
+  {
+    "fileLabel": "20261203-233500-50419-e92a8fd3.pkt",
+    "distinctCorpses": {
+      "160394": 3,
+      "160433": 5
+    },
+    "distinctItemAwards": [
+      {
+        "entry": 160394,
+        "item": 3167,
+        "quantity": 1,
+        "count": 3
+      },
+      {
+        "entry": 160433,
+        "item": 3167,
+        "quantity": 1,
+        "count": 5
+      }
+    ],
+    "duplicateResponsePackets": [
+      {
+        "entry": 160433,
+        "packets": [
+          2743,
+          2765
+        ]
+      }
+    ]
+  },
+  {
+    "fileLabel": "20261204-003920-54773-fece5563.pkt",
+    "distinctCorpses": {
+      "160394": 2,
+      "160433": 1
+    },
+    "distinctItemAwards": [
+      {
+        "entry": 160394,
+        "item": 3167,
+        "quantity": 1,
+        "count": 2
+      },
+      {
+        "entry": 160433,
+        "item": 3167,
+        "quantity": 1,
+        "count": 1
+      }
+    ],
+    "duplicateResponsePackets": []
+  },
+  {
+    "fileLabel": "20261204-010838-57066-0ec61709.pkt",
+    "distinctCorpses": {},
+    "distinctItemAwards": [],
+    "duplicateResponsePackets": []
+  }
+]

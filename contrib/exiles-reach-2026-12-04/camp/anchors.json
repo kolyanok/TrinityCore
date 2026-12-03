@@ -1,0 +1,2271 @@
+{
+  "scope": "Permanent named camp anchors on map2175; excludes roaming creatures, pets, invisible controllers and summoned return clones",
+  "captures": [
+    {
+      "capture": "20261203-192640-33436-144d98e0.pkt",
+      "errors": 2,
+      "path": "20261203-192640-33436-144d98e0.pkt",
+      "sha256": "2c2a08255c83e811759a9e6ba480951d50e6db4be3201ddc1d78d034a5dc64f5"
+    },
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "errors": 2,
+      "path": "20261203-193545-33436-49ad8ca3.pkt",
+      "sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358"
+    },
+    {
+      "capture": "20261203-200526-36051-eb4f8275.pkt",
+      "errors": 0,
+      "path": "20261203-200526-36051-eb4f8275.pkt",
+      "sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa"
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "errors": 1,
+      "path": "20261203-232729-50419-53c483a6.pkt",
+      "sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265"
+    },
+    {
+      "capture": "20261203-233500-50419-e92a8fd3.pkt",
+      "errors": 0,
+      "path": "20261203-233500-50419-e92a8fd3.pkt",
+      "sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166"
+    },
+    {
+      "capture": "20261204-003920-54773-fece5563.pkt",
+      "errors": 1,
+      "path": "20261204-003920-54773-fece5563.pkt",
+      "sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6"
+    },
+    {
+      "capture": "20261204-010838-57066-0ec61709.pkt",
+      "errors": 1,
+      "path": "20261204-010838-57066-0ec61709.pkt",
+      "sha256": "4fa0c52aa5a16cf8304672d8f98d28cce3d6c3c85dd7c20e2759f9fdb7b6f0a9"
+    },
+    {
+      "capture": "20261204-020249-60920-4f3e1855.pkt",
+      "errors": 1,
+      "path": "20261204-020249-60920-4f3e1855.pkt",
+      "sha256": "289b336b0f783f7cec9fea98831c176c26417f42e5ae06d9cc6c92320ebd4ac9"
+    },
+    {
+      "capture": "20261202-225821-3715-19ba0075.pkt",
+      "errors": 1,
+      "path": "20261202-225821-3715-19ba0075.pkt",
+      "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b"
+    },
+    {
+      "capture": "20261203-001754-8826-2e464b46.pkt",
+      "errors": 1,
+      "path": "20261203-001754-8826-2e464b46.pkt",
+      "sha256": "bb4cdc6035543eece269b4ac2165314bda9b45bbb2c69d60994ea08834dcff11"
+    },
+    {
+      "capture": "20261203-014847-14034-528b0004.pkt",
+      "errors": 2,
+      "path": "20261203-014847-14034-528b0004.pkt",
+      "sha256": "5de9a83ca13ec0b378b536495b4dfba7cf4cc38f2acda037c0f5944ec79778a9"
+    }
+  ],
+  "actors": [
+    {
+      "entry": 156800,
+      "name": "Quartermaster Richter",
+      "localPhaseId": 13794,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          186.51,
+          -2284.62,
+          81.9182
+        ],
+        "orientation": 3.55824
+      },
+      "retail": {
+        "position": [
+          186.5104217529297,
+          -2284.62158203125,
+          81.91816711425781
+        ],
+        "orientation": 3.558244228363037,
+        "npcFlags": 4736,
+        "displayId": 89870
+      },
+      "positionDifferenceYards": 0.0016376140821538789,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 14,
+      "captureCount": 7,
+      "evidence": [
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 6,
+          "fieldsOffset": 6212,
+          "fieldsLength": 652,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 2,
+          "fieldsOffset": 2231,
+          "fieldsLength": 652,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 2,
+          "fieldsOffset": 2147,
+          "fieldsLength": 652,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "elapsedMs": 95206,
+          "block": 0,
+          "fieldsOffset": 247,
+          "fieldsLength": 652,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 29176,
+          "recordOffset": 3697338,
+          "elapsedMs": 417695,
+          "block": 2,
+          "fieldsOffset": 2175,
+          "fieldsLength": 652,
+          "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 2,
+          "fieldsOffset": 2123,
+          "fieldsLength": 652,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 11221,
+          "recordOffset": 1187720,
+          "elapsedMs": 85991,
+          "block": 0,
+          "fieldsOffset": 261,
+          "fieldsLength": 652,
+          "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17045,
+          "recordOffset": 2579104,
+          "elapsedMs": 322591,
+          "block": 2,
+          "fieldsOffset": 2115,
+          "fieldsLength": 652,
+          "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 1355,
+          "recordOffset": 319542,
+          "elapsedMs": 40771,
+          "block": 0,
+          "fieldsOffset": 233,
+          "fieldsLength": 652,
+          "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 4853,
+          "recordOffset": 1142636,
+          "elapsedMs": 197588,
+          "block": 2,
+          "fieldsOffset": 2139,
+          "fieldsLength": 652,
+          "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 2,
+          "fieldsOffset": 2207,
+          "fieldsLength": 652,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 11148,
+          "recordOffset": 1177709,
+          "elapsedMs": 83734,
+          "block": 0,
+          "fieldsOffset": 261,
+          "fieldsLength": 652,
+          "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17338,
+          "recordOffset": 2645252,
+          "elapsedMs": 363851,
+          "block": 2,
+          "fieldsOffset": 2247,
+          "fieldsLength": 652,
+          "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 2,
+          "fieldsOffset": 2231,
+          "fieldsLength": 652,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 156932,
+      "name": "Ralia Dreamchaser",
+      "localPhaseId": 13831,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          183.743,
+          -2288.06,
+          81.9004
+        ],
+        "orientation": 0.905256
+      },
+      "retail": {
+        "position": [
+          183.74305725097656,
+          -2288.057373046875,
+          81.900390625
+        ],
+        "orientation": 0.9052558541297913,
+        "npcFlags": 2,
+        "displayId": 91010
+      },
+      "positionDifferenceYards": 0.0026275936302258733,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 7,
+      "captureCount": 5,
+      "evidence": [
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 30233,
+          "recordOffset": 3994955,
+          "elapsedMs": 446288,
+          "block": 0,
+          "fieldsOffset": 227,
+          "fieldsLength": 647,
+          "payloadSha256": "6d4cc1feb68217a3ca3f4ce461d058b097928e5797f52198c06bb5c3ab477303",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 4,
+          "fieldsOffset": 3828,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17782,
+          "recordOffset": 2827687,
+          "elapsedMs": 350067,
+          "block": 0,
+          "fieldsOffset": 246,
+          "fieldsLength": 647,
+          "payloadSha256": "9b2658a4d506cc6fa16a0deeffdb4358af6b93ff3375fd54b22aed3383ddfd93",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 5360,
+          "recordOffset": 1246884,
+          "elapsedMs": 225544,
+          "block": 0,
+          "fieldsOffset": 246,
+          "fieldsLength": 647,
+          "payloadSha256": "dbc8da081895d04ba2bbfdb76bca9896eed78391dbd41a049b38c08177cc4b79",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 4,
+          "fieldsOffset": 3912,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17724,
+          "recordOffset": 2731091,
+          "elapsedMs": 391108,
+          "block": 0,
+          "fieldsOffset": 246,
+          "fieldsLength": 647,
+          "payloadSha256": "3fc3bd5cf8bbe2022f0fddd2e8b24d62ccd08a1acc3f2f2df4d2cf508f50b929",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 4,
+          "fieldsOffset": 3936,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 154300,
+      "name": "Bjorn Stouthands",
+      "localPhaseId": 13832,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          184.972,
+          -2292.13,
+          81.7709
+        ],
+        "orientation": 1.90291
+      },
+      "retail": {
+        "position": [
+          184.97222900390625,
+          -2292.1337890625,
+          81.77088928222656
+        ],
+        "orientation": 1.9029091596603394,
+        "npcFlags": 2,
+        "displayId": 91995
+      },
+      "positionDifferenceYards": 0.0037959916079755083,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 7,
+      "captureCount": 5,
+      "evidence": [
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 30779,
+          "recordOffset": 4063827,
+          "elapsedMs": 462947,
+          "block": 0,
+          "fieldsOffset": 248,
+          "fieldsLength": 647,
+          "payloadSha256": "87c0e18429b89c72e51db8398047136684bd711e7531335aa4b90019ec28531e",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 8,
+          "fieldsOffset": 7232,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 18026,
+          "recordOffset": 2860803,
+          "elapsedMs": 367827,
+          "block": 1,
+          "fieldsOffset": 274,
+          "fieldsLength": 647,
+          "payloadSha256": "48c705b4e786f9636b8982d29b74c4030dd644480333bd40f91002c72545ddf1",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 5612,
+          "recordOffset": 1281409,
+          "elapsedMs": 242499,
+          "block": 0,
+          "fieldsOffset": 248,
+          "fieldsLength": 647,
+          "payloadSha256": "42e7066ca2124007e3934d95db67df1a22fa0efc28cbc49edfc03b9f104b651d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 8,
+          "fieldsOffset": 7316,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 18341,
+          "recordOffset": 3009346,
+          "elapsedMs": 408741,
+          "block": 0,
+          "fieldsOffset": 248,
+          "fieldsLength": 647,
+          "payloadSha256": "84f7f0106b7c7ad5cb64a398f9c035cedf9c71494ed54ce207507f7f8dbce2ba",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 8,
+          "fieldsOffset": 7340,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 156803,
+      "name": "Alaria",
+      "localPhaseId": 13832,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          182.128,
+          -2291.25,
+          81.9036
+        ],
+        "orientation": 0.353681
+      },
+      "retail": {
+        "position": [
+          182.12847900390625,
+          -2291.24658203125,
+          81.90361785888672
+        ],
+        "orientation": 0.3536805808544159,
+        "npcFlags": 2,
+        "displayId": 91996
+      },
+      "positionDifferenceYards": 0.0034514162394628316,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 7,
+      "captureCount": 5,
+      "evidence": [
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 30664,
+          "recordOffset": 4043598,
+          "elapsedMs": 458027,
+          "block": 0,
+          "fieldsOffset": 250,
+          "fieldsLength": 647,
+          "payloadSha256": "8cb9c88507ca7eb185e50c11d065b72a3bcb9a3a0b2ccefc9a497361e2ad6e74",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 6,
+          "fieldsOffset": 5530,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17979,
+          "recordOffset": 2846241,
+          "elapsedMs": 362531,
+          "block": 0,
+          "fieldsOffset": 230,
+          "fieldsLength": 647,
+          "payloadSha256": "8314f5a272a13e32d25327c5f956313619a715d648f67df0ee9590125d5dfdb5",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 5544,
+          "recordOffset": 1271063,
+          "elapsedMs": 238047,
+          "block": 0,
+          "fieldsOffset": 276,
+          "fieldsLength": 647,
+          "payloadSha256": "89f3e8f717e57fb4e4620691ff921d36e7124b72afd666b077d1683edd6b1418",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 6,
+          "fieldsOffset": 5614,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17910,
+          "recordOffset": 2757744,
+          "elapsedMs": 403181,
+          "block": 0,
+          "fieldsOffset": 250,
+          "fieldsLength": 647,
+          "payloadSha256": "83a5529f13e4a64655e3f9cfcf866473630f2a018a07c5324b01633b3e23c531",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 6,
+          "fieldsOffset": 5638,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 245394,
+      "name": "Captain Garrick",
+      "localPhaseId": 13832,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          179.736,
+          -2285.7,
+          81.9318
+        ],
+        "orientation": 0.993611
+      },
+      "retail": {
+        "position": [
+          179.73611450195312,
+          -2285.69970703125,
+          81.93175506591797
+        ],
+        "orientation": 0.9936105012893677,
+        "npcFlags": 2,
+        "displayId": 109008
+      },
+      "positionDifferenceYards": 0.0003177427534489188,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 16,
+      "captureCount": 7,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 3,
+          "fieldsOffset": 3087,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 3,
+          "fieldsOffset": 3003,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "elapsedMs": 95206,
+          "block": 1,
+          "fieldsOffset": 1103,
+          "fieldsLength": 647,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 13096,
+          "recordOffset": 1431453,
+          "elapsedMs": 118753,
+          "block": 2,
+          "fieldsOffset": 2225,
+          "fieldsLength": 647,
+          "payloadSha256": "ba36e88bffb52f0dac8f1582827dbeb23e36c0d7719df685c5053959d704c0fb",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 29176,
+          "recordOffset": 3697338,
+          "elapsedMs": 417695,
+          "block": 3,
+          "fieldsOffset": 3031,
+          "fieldsLength": 647,
+          "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 3,
+          "fieldsOffset": 2979,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 10880,
+          "recordOffset": 1136918,
+          "elapsedMs": 69259,
+          "block": 2,
+          "fieldsOffset": 2137,
+          "fieldsLength": 647,
+          "payloadSha256": "a971057807050e784f7e489a549a01702f2ea78694921d83d37ea2ea48c7f76a",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 11221,
+          "recordOffset": 1187720,
+          "elapsedMs": 85991,
+          "block": 1,
+          "fieldsOffset": 1117,
+          "fieldsLength": 647,
+          "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17045,
+          "recordOffset": 2579104,
+          "elapsedMs": 322591,
+          "block": 3,
+          "fieldsOffset": 2971,
+          "fieldsLength": 647,
+          "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 1355,
+          "recordOffset": 319542,
+          "elapsedMs": 40771,
+          "block": 1,
+          "fieldsOffset": 1089,
+          "fieldsLength": 647,
+          "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 4853,
+          "recordOffset": 1142636,
+          "elapsedMs": 197588,
+          "block": 3,
+          "fieldsOffset": 2995,
+          "fieldsLength": 647,
+          "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 3,
+          "fieldsOffset": 3063,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 11148,
+          "recordOffset": 1177709,
+          "elapsedMs": 83734,
+          "block": 1,
+          "fieldsOffset": 1117,
+          "fieldsLength": 647,
+          "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17338,
+          "recordOffset": 2645252,
+          "elapsedMs": 363851,
+          "block": 3,
+          "fieldsOffset": 3103,
+          "fieldsLength": 647,
+          "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 3,
+          "fieldsOffset": 3087,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 16,
+          "fieldsOffset": 12741,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 154300,
+      "name": "Bjorn Stouthands",
+      "localPhaseId": 13833,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          192.181,
+          -2311.4,
+          80.7794
+        ],
+        "orientation": 3.37076
+      },
+      "retail": {
+        "position": [
+          192.18055725097656,
+          -2311.40283203125,
+          80.7794189453125
+        ],
+        "orientation": 3.370757579803467,
+        "npcFlags": 2,
+        "displayId": 91995
+      },
+      "positionDifferenceYards": 0.00286649378563646,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 3,
+      "captureCount": 3,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 4,
+          "fieldsOffset": 3936,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 4,
+          "fieldsOffset": 3852,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 1,
+          "fieldsOffset": 1070,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 156803,
+      "name": "Alaria",
+      "localPhaseId": 13833,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          191.101,
+          -2308.32,
+          80.7273
+        ],
+        "orientation": 2.99894
+      },
+      "retail": {
+        "position": [
+          191.10069274902344,
+          -2308.31591796875,
+          80.72725677490234
+        ],
+        "orientation": 2.9989418983459473,
+        "npcFlags": 2,
+        "displayId": 91996
+      },
+      "positionDifferenceYards": 0.004093806382693068,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 3,
+      "captureCount": 3,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 6,
+          "fieldsOffset": 5640,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 6,
+          "fieldsOffset": 5556,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 2,
+          "fieldsOffset": 1923,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 156807,
+      "name": "Lady Jaina Proudmoore",
+      "localPhaseId": 13835,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          188.859,
+          -2290.23,
+          81.6956
+        ],
+        "orientation": 0.451765
+      },
+      "retail": {
+        "position": [
+          188.859375,
+          -2290.2275390625,
+          81.69564819335938
+        ],
+        "orientation": 0.4517647922039032,
+        "npcFlags": 0,
+        "displayId": 88316
+      },
+      "positionDifferenceYards": 0.002489811434401626,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 14,
+      "captureCount": 7,
+      "evidence": [
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 3,
+          "fieldsOffset": 2776,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 7,
+          "fieldsOffset": 6491,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 7,
+          "fieldsOffset": 6407,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "elapsedMs": 95206,
+          "block": 3,
+          "fieldsOffset": 2805,
+          "fieldsLength": 647,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 29176,
+          "recordOffset": 3697338,
+          "elapsedMs": 417695,
+          "block": 5,
+          "fieldsOffset": 4733,
+          "fieldsLength": 647,
+          "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 7,
+          "fieldsOffset": 6381,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 11221,
+          "recordOffset": 1187720,
+          "elapsedMs": 85991,
+          "block": 3,
+          "fieldsOffset": 2819,
+          "fieldsLength": 647,
+          "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17045,
+          "recordOffset": 2579104,
+          "elapsedMs": 322591,
+          "block": 5,
+          "fieldsOffset": 4673,
+          "fieldsLength": 647,
+          "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 1355,
+          "recordOffset": 319542,
+          "elapsedMs": 40771,
+          "block": 3,
+          "fieldsOffset": 2791,
+          "fieldsLength": 647,
+          "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 4853,
+          "recordOffset": 1142636,
+          "elapsedMs": 197588,
+          "block": 5,
+          "fieldsOffset": 4697,
+          "fieldsLength": 647,
+          "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 7,
+          "fieldsOffset": 6465,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 11148,
+          "recordOffset": 1177709,
+          "elapsedMs": 83734,
+          "block": 3,
+          "fieldsOffset": 2819,
+          "fieldsLength": 647,
+          "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17338,
+          "recordOffset": 2645252,
+          "elapsedMs": 363851,
+          "block": 5,
+          "fieldsOffset": 4805,
+          "fieldsLength": 647,
+          "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 7,
+          "fieldsOffset": 6489,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 156801,
+      "name": "Private Cole",
+      "localPhaseId": 15011,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          187.064,
+          -2279.73,
+          81.9311
+        ],
+        "orientation": 1.83222
+      },
+      "retail": {
+        "position": [
+          187.06423950195312,
+          -2279.7275390625,
+          81.93114471435547
+        ],
+        "orientation": 1.8322159051895142,
+        "npcFlags": 2,
+        "displayId": 94939
+      },
+      "positionDifferenceYards": 0.0024729686488378227,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 14,
+      "captureCount": 7,
+      "evidence": [
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 7,
+          "fieldsOffset": 7070,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 8,
+          "fieldsOffset": 7342,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 8,
+          "fieldsOffset": 7258,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "elapsedMs": 95206,
+          "block": 4,
+          "fieldsOffset": 3656,
+          "fieldsLength": 647,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 29176,
+          "recordOffset": 3697338,
+          "elapsedMs": 417695,
+          "block": 6,
+          "fieldsOffset": 5584,
+          "fieldsLength": 647,
+          "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 9,
+          "fieldsOffset": 8083,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 11221,
+          "recordOffset": 1187720,
+          "elapsedMs": 85991,
+          "block": 4,
+          "fieldsOffset": 3670,
+          "fieldsLength": 647,
+          "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17045,
+          "recordOffset": 2579104,
+          "elapsedMs": 322591,
+          "block": 6,
+          "fieldsOffset": 5524,
+          "fieldsLength": 647,
+          "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 1355,
+          "recordOffset": 319542,
+          "elapsedMs": 40771,
+          "block": 4,
+          "fieldsOffset": 3642,
+          "fieldsLength": 647,
+          "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 4853,
+          "recordOffset": 1142636,
+          "elapsedMs": 197588,
+          "block": 6,
+          "fieldsOffset": 5548,
+          "fieldsLength": 647,
+          "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 9,
+          "fieldsOffset": 8167,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 11148,
+          "recordOffset": 1177709,
+          "elapsedMs": 83734,
+          "block": 4,
+          "fieldsOffset": 3670,
+          "fieldsLength": 647,
+          "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17338,
+          "recordOffset": 2645252,
+          "elapsedMs": 363851,
+          "block": 6,
+          "fieldsOffset": 5656,
+          "fieldsLength": 647,
+          "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 9,
+          "fieldsOffset": 8191,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 161666,
+      "name": "Austin Huxworth",
+      "localPhaseId": 15017,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          187.601,
+          -2290.88,
+          81.6041
+        ],
+        "orientation": 0.230253
+      },
+      "retail": {
+        "position": [
+          183.23785400390625,
+          -2295.26904296875,
+          82.24421691894531
+        ],
+        "orientation": 0.2302531749010086,
+        "npcFlags": 4194307,
+        "displayId": 92804
+      },
+      "positionDifferenceYards": 6.221775537150292,
+      "confirmedDiscrepancy": true,
+      "sampleCount": 14,
+      "captureCount": 7,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 19711,
+          "recordOffset": 1792051,
+          "elapsedMs": 100995,
+          "block": 5,
+          "fieldsOffset": 4787,
+          "fieldsLength": 647,
+          "payloadSha256": "d2e8cbd515d529a04209f89a4a38df7fc8e635bc32537dbe70b6741aa7a7a78f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 9159,
+          "recordOffset": 619642,
+          "elapsedMs": 13258,
+          "block": 5,
+          "fieldsOffset": 4703,
+          "fieldsLength": 647,
+          "payloadSha256": "fc1b0080467673c2e21b211185089daf30a279d32b9b2307cd68789c87325064",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 12318,
+          "recordOffset": 1337226,
+          "elapsedMs": 95206,
+          "block": 2,
+          "fieldsOffset": 1954,
+          "fieldsLength": 647,
+          "payloadSha256": "5f166f23f9090d570ea487d0d1e182975d31eb6a27f3b34896fcba2208e5fca2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-193545-33436-49ad8ca3.pkt",
+          "packet": 29176,
+          "recordOffset": 3697338,
+          "elapsedMs": 417695,
+          "block": 4,
+          "fieldsOffset": 3882,
+          "fieldsLength": 647,
+          "payloadSha256": "d5725e1c1d3853ad18129a864c71aba921591e6560b3eebcffb63f151a62dcf2",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 9446,
+          "recordOffset": 767691,
+          "elapsedMs": 32105,
+          "block": 5,
+          "fieldsOffset": 4679,
+          "fieldsLength": 647,
+          "payloadSha256": "d9d1058291d888cfe68fc24895142c49547af27693d70d89743ef2cc68778058",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 11221,
+          "recordOffset": 1187720,
+          "elapsedMs": 85991,
+          "block": 2,
+          "fieldsOffset": 1968,
+          "fieldsLength": 647,
+          "payloadSha256": "ee003a1deb1e1298999b7fc6c4b6d1e143507fe75b3324acd266d124b756d452",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-232729-50419-53c483a6.pkt",
+          "packet": 17045,
+          "recordOffset": 2579104,
+          "elapsedMs": 322591,
+          "block": 4,
+          "fieldsOffset": 3822,
+          "fieldsLength": 647,
+          "payloadSha256": "facd714dad07eeae46c665d4863f88366cb4564d9731cef8be431499df2c02fa",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 1355,
+          "recordOffset": 319542,
+          "elapsedMs": 40771,
+          "block": 2,
+          "fieldsOffset": 1940,
+          "fieldsLength": 647,
+          "payloadSha256": "bc2e166214add59f5a3ba4d5ce1053e07c6491d0356b9ca71f5c37316866c096",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-233500-50419-e92a8fd3.pkt",
+          "packet": 4853,
+          "recordOffset": 1142636,
+          "elapsedMs": 197588,
+          "block": 4,
+          "fieldsOffset": 3846,
+          "fieldsLength": 647,
+          "payloadSha256": "4fbc667e9d7271a007d51b5a513ba1aa902d870ea48762105077298367408017",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 9417,
+          "recordOffset": 762136,
+          "elapsedMs": 30538,
+          "block": 5,
+          "fieldsOffset": 4763,
+          "fieldsLength": 647,
+          "payloadSha256": "39f6bea473ca7de2add045bd2026217a8368a198a90a16c27bf7cca70270f0dc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 11148,
+          "recordOffset": 1177709,
+          "elapsedMs": 83734,
+          "block": 2,
+          "fieldsOffset": 1968,
+          "fieldsLength": 647,
+          "payloadSha256": "ffc1206c116a8e43d437dd9bb402bf660a1b42e829c97a99d20f9ef484962c9f",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-003920-54773-fece5563.pkt",
+          "packet": 17338,
+          "recordOffset": 2645252,
+          "elapsedMs": 363851,
+          "block": 4,
+          "fieldsOffset": 3954,
+          "fieldsLength": 647,
+          "payloadSha256": "61c7b82a59b16db31083c05c211e97043039b4a57a600eaf3e49ae6635a8ea07",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-020249-60920-4f3e1855.pkt",
+          "packet": 9419,
+          "recordOffset": 762657,
+          "elapsedMs": 30706,
+          "block": 5,
+          "fieldsOffset": 4787,
+          "fieldsLength": 647,
+          "payloadSha256": "c4d8d09208250119a9c94d0d10f0abed46c36e5a29f68b7de5475aa1dc1d2d66",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-014847-14034-528b0004.pkt",
+          "packet": 41380,
+          "recordOffset": 6782285,
+          "elapsedMs": 836364,
+          "block": 8,
+          "fieldsOffset": 7923,
+          "fieldsLength": 647,
+          "payloadSha256": "bf4a6aa3b14cb0c57053b5109456b78c146da8b2336d21eb306aa50531fd1d6c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167213,
+      "name": "Provisioner Jin'hake",
+      "localPhaseId": 15330,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          178.418,
+          -2292.55,
+          81.9362
+        ],
+        "orientation": 0.398179
+      },
+      "retail": {
+        "position": [
+          178.4184112548828,
+          -2292.552001953125,
+          81.93624114990234
+        ],
+        "orientation": 0.3981787860393524,
+        "npcFlags": 4736,
+        "displayId": 96364
+      },
+      "positionDifferenceYards": 0.0020441722547436627,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 6,
+      "captureCount": 4,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "elapsedMs": 32513,
+          "block": 18,
+          "fieldsOffset": 14731,
+          "fieldsLength": 652,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 2905,
+          "recordOffset": 606126,
+          "elapsedMs": 102401,
+          "block": 15,
+          "fieldsOffset": 12420,
+          "fieldsLength": 652,
+          "payloadSha256": "c3e6c92976bb854da3b991d9fa872ea872ea991b5e750bdd8620dfffe535567c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 3408,
+          "recordOffset": 675722,
+          "elapsedMs": 125398,
+          "block": 3,
+          "fieldsOffset": 2087,
+          "fieldsLength": 652,
+          "payloadSha256": "4a2efbcb31eaa940510d19060c7fab975ed08c6f8dc9cc91aca1a92500f9994e",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 6964,
+          "recordOffset": 1515847,
+          "elapsedMs": 303785,
+          "block": 15,
+          "fieldsOffset": 13064,
+          "fieldsLength": 652,
+          "payloadSha256": "bfc8285907f265e766d7e3baf051fd3809d94eaa3e4f1c47963eee46bf79b56d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 16,
+          "fieldsOffset": 12820,
+          "fieldsLength": 652,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13732,
+          "recordOffset": 2186099,
+          "elapsedMs": 214859,
+          "block": 12,
+          "fieldsOffset": 9502,
+          "fieldsLength": 652,
+          "payloadSha256": "cfcd61d297fba5d57023dde72474123ccc1b6a781b8be53b03a10981cf1dea80",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167217,
+      "name": "Cork Fizzlepop",
+      "localPhaseId": 15330,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          177.177,
+          -2295.97,
+          81.9683
+        ],
+        "orientation": 0.0
+      },
+      "retail": {
+        "position": [
+          177.1770782470703,
+          -2295.96875,
+          81.96833038330078
+        ],
+        "orientation": 0.0,
+        "npcFlags": 0,
+        "displayId": 96314
+      },
+      "positionDifferenceYards": 0.0012528151294105008,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 6,
+      "captureCount": 4,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "elapsedMs": 32513,
+          "block": 16,
+          "fieldsOffset": 13031,
+          "fieldsLength": 647,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 2905,
+          "recordOffset": 606126,
+          "elapsedMs": 102401,
+          "block": 13,
+          "fieldsOffset": 10720,
+          "fieldsLength": 647,
+          "payloadSha256": "c3e6c92976bb854da3b991d9fa872ea872ea991b5e750bdd8620dfffe535567c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 3408,
+          "recordOffset": 675722,
+          "elapsedMs": 125398,
+          "block": 1,
+          "fieldsOffset": 387,
+          "fieldsLength": 647,
+          "payloadSha256": "4a2efbcb31eaa940510d19060c7fab975ed08c6f8dc9cc91aca1a92500f9994e",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 6964,
+          "recordOffset": 1515847,
+          "elapsedMs": 303785,
+          "block": 13,
+          "fieldsOffset": 11364,
+          "fieldsLength": 647,
+          "payloadSha256": "bfc8285907f265e766d7e3baf051fd3809d94eaa3e4f1c47963eee46bf79b56d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 13,
+          "fieldsOffset": 10269,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13732,
+          "recordOffset": 2186099,
+          "elapsedMs": 214859,
+          "block": 15,
+          "fieldsOffset": 12060,
+          "fieldsLength": 647,
+          "payloadSha256": "cfcd61d297fba5d57023dde72474123ccc1b6a781b8be53b03a10981cf1dea80",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167221,
+      "name": "Lana Jordan",
+      "localPhaseId": 15338,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          160.599,
+          -2307.4,
+          84.1174
+        ],
+        "orientation": 2.95564
+      },
+      "retail": {
+        "position": [
+          160.5989532470703,
+          -2307.404541015625,
+          84.11737060546875
+        ],
+        "orientation": 2.9556422233581543,
+        "npcFlags": 2,
+        "displayId": 96363
+      },
+      "positionDifferenceYards": 0.004541351426675669,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 2,
+      "captureCount": 2,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9431,
+          "recordOffset": 787057,
+          "elapsedMs": 32609,
+          "block": 16,
+          "fieldsOffset": 11400,
+          "fieldsLength": 647,
+          "payloadSha256": "f78d8a638170a689153703419d6aec7e34d212afc87a0828d43b0df23fa03339",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13747,
+          "recordOffset": 2209235,
+          "elapsedMs": 214968,
+          "block": 5,
+          "fieldsOffset": 6239,
+          "fieldsLength": 647,
+          "payloadSha256": "45ae129e802eda9280ac3deff461bdd0345e46a258e8216765d47bfb0f11b04c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167222,
+      "name": "Won'sa",
+      "localPhaseId": 15338,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          160.587,
+          -2310.09,
+          84.4956
+        ],
+        "orientation": 3.03317
+      },
+      "retail": {
+        "position": [
+          160.58680725097656,
+          -2310.088623046875,
+          84.49564361572266
+        ],
+        "orientation": 3.0331733226776123,
+        "npcFlags": 2,
+        "displayId": 96384
+      },
+      "positionDifferenceYards": 0.0013910623372599398,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 2,
+      "captureCount": 2,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9431,
+          "recordOffset": 787057,
+          "elapsedMs": 32609,
+          "block": 17,
+          "fieldsOffset": 12251,
+          "fieldsLength": 647,
+          "payloadSha256": "f78d8a638170a689153703419d6aec7e34d212afc87a0828d43b0df23fa03339",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13747,
+          "recordOffset": 2209235,
+          "elapsedMs": 214968,
+          "block": 6,
+          "fieldsOffset": 7090,
+          "fieldsLength": 647,
+          "payloadSha256": "45ae129e802eda9280ac3deff461bdd0345e46a258e8216765d47bfb0f11b04c",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 166575,
+      "name": "Crenna Earth-Daughter",
+      "localPhaseId": 15341,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          183.743,
+          -2288.06,
+          81.9004
+        ],
+        "orientation": 0.905256
+      },
+      "retail": {
+        "position": [
+          183.74305725097656,
+          -2288.057373046875,
+          81.900390625
+        ],
+        "orientation": 0.9052558541297913,
+        "npcFlags": 2,
+        "displayId": 96317
+      },
+      "positionDifferenceYards": 0.0026275936302258733,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 2,
+      "captureCount": 2,
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 7552,
+          "recordOffset": 1637660,
+          "elapsedMs": 331656,
+          "block": 0,
+          "fieldsOffset": 230,
+          "fieldsLength": 647,
+          "payloadSha256": "fa114cde7c574d17fc50336fe6148a3ebe2bf5d9b8aff3d5b7f9ad9ff4130bb5",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 18,
+          "fieldsOffset": 14525,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167258,
+      "name": "Lana Jordan",
+      "localPhaseId": 15342,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          184.972,
+          -2292.13,
+          81.7709
+        ],
+        "orientation": 1.90291
+      },
+      "retail": {
+        "position": [
+          184.97222900390625,
+          -2292.1337890625,
+          81.77088928222656
+        ],
+        "orientation": 1.9029091596603394,
+        "npcFlags": 2,
+        "displayId": 96363
+      },
+      "positionDifferenceYards": 0.0037959916079755083,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 2,
+      "captureCount": 2,
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 8415,
+          "recordOffset": 1940691,
+          "elapsedMs": 348269,
+          "block": 0,
+          "fieldsOffset": 250,
+          "fieldsLength": 647,
+          "payloadSha256": "ce15beb2e7bf25a7abb5e3e53efbabb874367d1d1c31e6c7aed3d56191afa5ec",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 19,
+          "fieldsOffset": 15376,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167259,
+      "name": "Won'sa",
+      "localPhaseId": 15342,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          182.128,
+          -2291.25,
+          81.9036
+        ],
+        "orientation": 0.353681
+      },
+      "retail": {
+        "position": [
+          182.12847900390625,
+          -2291.24658203125,
+          81.90361785888672
+        ],
+        "orientation": 0.3536805808544159,
+        "npcFlags": 2,
+        "displayId": 96384
+      },
+      "positionDifferenceYards": 0.0034514162394628316,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 2,
+      "captureCount": 2,
+      "evidence": [
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 8281,
+          "recordOffset": 1918880,
+          "elapsedMs": 343049,
+          "block": 0,
+          "fieldsOffset": 250,
+          "fieldsLength": 647,
+          "payloadSha256": "c874ddb8d333ae05787110c7b225b7ba0efcc4853fecbabfa831c1da02442a2a",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 15,
+          "fieldsOffset": 11969,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167215,
+      "name": "Mithdran Dawntracker",
+      "localPhaseId": 15377,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          183.681,
+          -2295.94,
+          82.2504
+        ],
+        "orientation": 4.66947
+      },
+      "retail": {
+        "position": [
+          183.68055725097656,
+          -2295.94091796875,
+          82.25039672851562
+        ],
+        "orientation": 4.669465065002441,
+        "npcFlags": 4194307,
+        "displayId": 96320
+      },
+      "positionDifferenceYards": 0.001019168301239552,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 5,
+      "captureCount": 4,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "elapsedMs": 32513,
+          "block": 20,
+          "fieldsOffset": 16436,
+          "fieldsLength": 647,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 2905,
+          "recordOffset": 606126,
+          "elapsedMs": 102401,
+          "block": 17,
+          "fieldsOffset": 14125,
+          "fieldsLength": 647,
+          "payloadSha256": "c3e6c92976bb854da3b991d9fa872ea872ea991b5e750bdd8620dfffe535567c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 6964,
+          "recordOffset": 1515847,
+          "elapsedMs": 303785,
+          "block": 17,
+          "fieldsOffset": 14769,
+          "fieldsLength": 647,
+          "payloadSha256": "bfc8285907f265e766d7e3baf051fd3809d94eaa3e4f1c47963eee46bf79b56d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 20,
+          "fieldsOffset": 16227,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13240,
+          "recordOffset": 2121919,
+          "elapsedMs": 195004,
+          "block": 1,
+          "fieldsOffset": 1086,
+          "fieldsLength": 647,
+          "payloadSha256": "896565699c5c9fdb539c3ae91a6bceb57426fa8c1d4118e006667447a55c4ac4",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167216,
+      "name": "Grunt Throg",
+      "localPhaseId": 15447,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          183.418,
+          -2278.02,
+          81.9317
+        ],
+        "orientation": 1.63693
+      },
+      "retail": {
+        "position": [
+          183.4184112548828,
+          -2278.020751953125,
+          81.93170166015625
+        ],
+        "orientation": 1.6369332075119019,
+        "npcFlags": 2,
+        "displayId": 91670
+      },
+      "positionDifferenceYards": 0.0008570687469364761,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 6,
+      "captureCount": 4,
+      "evidence": [
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13732,
+          "recordOffset": 2186099,
+          "elapsedMs": 214859,
+          "block": 4,
+          "fieldsOffset": 3852,
+          "fieldsLength": 647,
+          "payloadSha256": "cfcd61d297fba5d57023dde72474123ccc1b6a781b8be53b03a10981cf1dea80",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "elapsedMs": 32513,
+          "block": 17,
+          "fieldsOffset": 13880,
+          "fieldsLength": 647,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 2905,
+          "recordOffset": 606126,
+          "elapsedMs": 102401,
+          "block": 14,
+          "fieldsOffset": 11569,
+          "fieldsLength": 647,
+          "payloadSha256": "c3e6c92976bb854da3b991d9fa872ea872ea991b5e750bdd8620dfffe535567c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 3408,
+          "recordOffset": 675722,
+          "elapsedMs": 125398,
+          "block": 2,
+          "fieldsOffset": 1236,
+          "fieldsLength": 647,
+          "payloadSha256": "4a2efbcb31eaa940510d19060c7fab975ed08c6f8dc9cc91aca1a92500f9994e",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 6964,
+          "recordOffset": 1515847,
+          "elapsedMs": 303785,
+          "block": 14,
+          "fieldsOffset": 12213,
+          "fieldsLength": 647,
+          "payloadSha256": "bfc8285907f265e766d7e3baf051fd3809d94eaa3e4f1c47963eee46bf79b56d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 14,
+          "fieldsOffset": 11118,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        }
+      ]
+    },
+    {
+      "entry": 167212,
+      "name": "Thrall",
+      "localPhaseId": 15485,
+      "phaseMapping": "Existing local TDB phase selection, not inferred from CREATE payload",
+      "localBefore": {
+        "position": [
+          185.707,
+          -2282.98,
+          81.9313
+        ],
+        "orientation": 3.95036
+      },
+      "retail": {
+        "position": [
+          185.70660400390625,
+          -2282.98095703125,
+          81.93126678466797
+        ],
+        "orientation": 3.9503605365753174,
+        "npcFlags": 2,
+        "displayId": 115495
+      },
+      "positionDifferenceYards": 0.0010362552668061343,
+      "confirmedDiscrepancy": false,
+      "sampleCount": 6,
+      "captureCount": 4,
+      "evidence": [
+        {
+          "capture": "20261203-192640-33436-144d98e0.pkt",
+          "packet": 9413,
+          "recordOffset": 763810,
+          "elapsedMs": 32513,
+          "block": 19,
+          "fieldsOffset": 15585,
+          "fieldsLength": 647,
+          "payloadSha256": "af84390011ea20f487a40f77928236fb6df091f18e94ffb24ea46279dd98c7cc",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 2905,
+          "recordOffset": 606126,
+          "elapsedMs": 102401,
+          "block": 16,
+          "fieldsOffset": 13274,
+          "fieldsLength": 647,
+          "payloadSha256": "c3e6c92976bb854da3b991d9fa872ea872ea991b5e750bdd8620dfffe535567c",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 3408,
+          "recordOffset": 675722,
+          "elapsedMs": 125398,
+          "block": 4,
+          "fieldsOffset": 2941,
+          "fieldsLength": 647,
+          "payloadSha256": "4a2efbcb31eaa940510d19060c7fab975ed08c6f8dc9cc91aca1a92500f9994e",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-200526-36051-eb4f8275.pkt",
+          "packet": 6964,
+          "recordOffset": 1515847,
+          "elapsedMs": 303785,
+          "block": 16,
+          "fieldsOffset": 13918,
+          "fieldsLength": 647,
+          "payloadSha256": "bfc8285907f265e766d7e3baf051fd3809d94eaa3e4f1c47963eee46bf79b56d",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261204-010838-57066-0ec61709.pkt",
+          "packet": 9400,
+          "recordOffset": 761961,
+          "elapsedMs": 27154,
+          "block": 17,
+          "fieldsOffset": 13674,
+          "fieldsLength": 647,
+          "payloadSha256": "57a76476c5bfe6ec195a339e79ab290208820860d21708536c00585e3a259283",
+          "completePacketFraming": true
+        },
+        {
+          "capture": "20261203-001754-8826-2e464b46.pkt",
+          "packet": 13723,
+          "recordOffset": 2163309,
+          "elapsedMs": 214753,
+          "block": 12,
+          "fieldsOffset": 9305,
+          "fieldsLength": 647,
+          "payloadSha256": "a0943cd1141adba1d2b3b33f43081194826b52db34af89232b9ca66c370402ee",
+          "completePacketFraming": true
+        }
+      ]
+    }
+  ],
+  "otherObservedActors": [
+    {
+      "entry": 245311,
+      "name": "Warlord Breka Grimaxe",
+      "position": [
+        178.80035400390625,
+        -2285.435791015625,
+        81.93175506591797
+      ],
+      "orientation": 0.10887695103883743,
+      "status": "Absent local camp spawn. Not inserted: phase/story coexistence with Thrall is not established by CREATE alone."
+    }
+  ],
+  "notObservedInRelevantCampStage": [
+    156885,
+    156886,
+    156887
+  ],
+  "cloneDiscrimination": "Post-return Alaria/Bjorn and Horde Lana/Wonsa clones share XY with static actors but have no questgiverflag and Z81.986954/81.854225; static questgiverflags2 and Z81.903618/81.770889. They are excluded from positioning SQL.",
+  "duplicates": "Multiple entries/phase stages and transient return clones are distinct roles; no static phase merge proposed.",
+  "stageNotes": [
+    {
+      "stage": "Post-pit static camp",
+      "allianceEntries": [
+        156932,
+        154300,
+        156803,
+        245394
+      ],
+      "hordeEntries": [
+        166575,
+        167258,
+        167259
+      ],
+      "basis": "Stable captured questgiver actors after escape; native CREATE positions match currently configured static camp coordinates."
+    },
+    {
+      "stage": "Pre-pit approach at the pit rim",
+      "allianceEntries": [
+        154300,
+        156803
+      ],
+      "localPhase": 13833,
+      "basis": "Alternate repeated positions near192,-2311 and191,-2308 are the approach versions, not duplicates to reposition onto the camp."
+    },
+    {
+      "stage": "Later citadel story",
+      "allianceEntries": [
+        156799,
+        156807
+      ],
+      "hordeEntries": [
+        167126,
+        167128,
+        167926,
+        253758
+      ],
+      "basis": "Distinct versions around230,-2297 and232,-2292; excluded from the camp anchor updates."
+    },
+    {
+      "stage": "Return walk actors",
+      "allianceEntries": [
+        154300,
+        156803
+      ],
+      "hordeEntries": [
+        167258,
+        167259
+      ],
+      "basis": "Non-questgiver clones atZ+0.0833 and the walking route are temporary. Their spline endpoints are not used as static spawn corrections."
+    },
+    {
+      "stage": "Roaming or facing actors",
+      "entries": [
+        150245,
+        156808
+      ],
+      "basis": "Lindie repeatedly changes facing at a fixed position; SmallBoar changes position/facing across snapshots. One arbitrary observed frame would not define a static correction."
+    }
+  ]
+}

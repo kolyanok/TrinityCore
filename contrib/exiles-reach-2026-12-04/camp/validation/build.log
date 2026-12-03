@@ -1,0 +1,26 @@
+DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
+            BuildKit is currently disabled; enable it by removing the DOCKER_BUILDKIT=0
+            environment-variable.
+
+Sending build context to Docker daemon  471.6kB
+Step 1/4 : FROM wow-midnight-builder:2ce3ec2-sniff
+ ---> fed3247582ae
+Step 2/4 : COPY SpellMgr.cpp /src/TrinityCore/src/server/game/Spells/SpellMgr.cpp
+ ---> 9c826de5cb00
+Step 3/4 : COPY zone_exiles_reach.cpp /src/TrinityCore/src/server/scripts/ExilesReach/zone_exiles_reach.cpp
+ ---> 213aff4ca263
+Step 4/4 : RUN cmake --build /build --target worldserver --parallel 4
+ ---> Running in c094cf4a0f8b
+[1/6] cd /src/TrinityCore && /usr/bin/cmake -DBUILDDIR="/build" -P /src/TrinityCore/cmake/genrev.cmake /build
+[2/6] Building CXX object src/server/scripts/CMakeFiles/scripts.dir/ExilesReach/zone_exiles_reach.cpp.o
+[3/6] Linking CXX static library src/server/scripts/libscripts.a
+[4/6] Building CXX object src/server/game/CMakeFiles/game.dir/Spells/SpellMgr.cpp.o
+[5/6] Linking CXX static library src/server/game/libgame.a
+[6/6] Linking CXX executable bin/Release/bin/worldserver
+Removing intermediate container c094cf4a0f8b
+ ---> 0fd77b7c21db
+Successfully built 0fd77b7c21db
+Successfully tagged tc-upstream-review:20261204-jaina
+
+What's Next?
+  View summary of image vulnerabilities and recommendations → docker scout quickview

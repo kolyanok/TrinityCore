@@ -1,0 +1,15 @@
+{
+  "actualProductionCodeExtracted": true,
+  "nativeCocoonGateAndAI": "passed",
+  "scenarios": [
+    "solo rapid duplicate",
+    "group recipient independence",
+    "native persisted quest tracking after relog",
+    "abandon then fresh acceptance",
+    "Alliance and Horde",
+    "native visibility refresh",
+    "missing metadata fail closed",
+    "null/dead/wrong faction/complete objective/complete quest guards"
+  ],
+  "scope": "Isolated C++ fixture with native quest tracking represented by a stub; not an in-game replay or database persistence test."
+}

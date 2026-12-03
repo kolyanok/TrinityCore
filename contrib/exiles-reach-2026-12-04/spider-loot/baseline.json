@@ -1,0 +1,36 @@
+{
+  "source": "Historical read-only export before local Barrow Den loot migration, master2ce3ec2 + prior local boar/deer completion",
+  "difficulty": [
+    {
+      "Entry": "160394",
+      "DifficultyID": "0",
+      "LootID": "0",
+      "GoldMin": "0",
+      "GoldMax": "0"
+    },
+    {
+      "Entry": "160394",
+      "DifficultyID": "1",
+      "LootID": "0",
+      "GoldMin": "0",
+      "GoldMax": "0"
+    },
+    {
+      "Entry": "160433",
+      "DifficultyID": "0",
+      "LootID": "0",
+      "GoldMin": "0",
+      "GoldMax": "0"
+    },
+    {
+      "Entry": "160433",
+      "DifficultyID": "1",
+      "LootID": "0",
+      "GoldMin": "0",
+      "GoldMax": "0"
+    }
+  ],
+  "spiderSpecificLootRows": [],
+  "ringLootOrReferenceRowsFound": false,
+  "rawBaselineSha256": "13888ee639d7f491a0daec5791fac922f574595c593ad2578e587635bab2efff"
+}

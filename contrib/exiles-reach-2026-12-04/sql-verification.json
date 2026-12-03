@@ -1,0 +1,574 @@
+{
+  "container": "tc-pr-review-20261204",
+  "database": "world",
+  "mysqlVersion": "8.0.46",
+  "productionStackAccessed": false,
+  "nativeAllocations": {
+    "CGUID": 11810000,
+    "OGUID": 11800100,
+    "SPAWNTRACKINGID": 11820000
+  },
+  "baseline": {
+    "conditions": {
+      "checksum": "1070732919",
+      "rows": 17401
+    },
+    "conversation_actors": {
+      "checksum": "2684715481",
+      "rows": 428
+    },
+    "conversation_line_template": {
+      "checksum": "3699391714",
+      "rows": 706
+    },
+    "conversation_template": {
+      "checksum": "2084853918",
+      "rows": 250
+    },
+    "creature": {
+      "checksum": "3652247550",
+      "rows": 262602
+    },
+    "creature_addon": {
+      "checksum": "3476308050",
+      "rows": 62899
+    },
+    "creature_loot_template": {
+      "checksum": "338717887",
+      "rows": 310914
+    },
+    "creature_questender": {
+      "checksum": "55687008",
+      "rows": 23852
+    },
+    "creature_queststarter": {
+      "checksum": "787034928",
+      "rows": 12759
+    },
+    "creature_template": {
+      "checksum": "742937292",
+      "rows": 227633
+    },
+    "creature_template_difficulty": {
+      "checksum": "2845730118",
+      "rows": 325905
+    },
+    "creature_text": {
+      "checksum": "3880641295",
+      "rows": 19963
+    },
+    "creature_text_locale": {
+      "checksum": "2565703130",
+      "rows": 17
+    },
+    "gameobject": {
+      "checksum": "2379476955",
+      "rows": 103955
+    },
+    "gameobject_template": {
+      "checksum": "151295116",
+      "rows": 83021
+    },
+    "gameobject_template_addon": {
+      "checksum": "619444526",
+      "rows": 44109
+    },
+    "npc_spellclick_spells": {
+      "checksum": "3561055924",
+      "rows": 841
+    },
+    "phase_area": {
+      "checksum": "3030065956",
+      "rows": 662
+    },
+    "quest_offer_reward_locale": {
+      "checksum": "283075406",
+      "rows": 39945
+    },
+    "quest_request_items_locale": {
+      "checksum": "3108256959",
+      "rows": 28129
+    },
+    "quest_template_addon": {
+      "checksum": "2650023525",
+      "rows": 15200
+    },
+    "scene_template": {
+      "checksum": "2967836200",
+      "rows": 575
+    },
+    "spawn_tracking": {
+      "checksum": "3102261720",
+      "rows": 151
+    },
+    "spawn_tracking_quest_objective": {
+      "checksum": "1029975885",
+      "rows": 13534
+    },
+    "spawn_tracking_state": {
+      "checksum": "569725075",
+      "rows": 436
+    },
+    "spawn_tracking_template": {
+      "checksum": "552663150",
+      "rows": 25819
+    },
+    "spell_custom_attr": {
+      "checksum": "2096820952",
+      "rows": 141
+    },
+    "spell_script_names": {
+      "checksum": "3099842781",
+      "rows": 4179
+    },
+    "spell_target_position": {
+      "checksum": "2021934842",
+      "rows": 2515
+    },
+    "quest_template": {
+      "checksum": "784262432",
+      "rows": 48464
+    },
+    "quest_objectives": {
+      "checksum": "4098388440",
+      "rows": 61511
+    },
+    "spell_area": {
+      "checksum": "3392514180",
+      "rows": 968
+    }
+  },
+  "backupSchema": "tc_candidate_baseline_20261204",
+  "backupMethod": "native CREATE TABLE LIKE / INSERT SELECT",
+  "candidates": {
+    "spider-loot": {
+      "sqlPath": "spider-loot/fix.sql",
+      "sqlSha256": "f8fdd11f8b68c1a4035d6133b22bb1f29cd2cd721ea40607addf808a915da499",
+      "tables": [
+        "creature_loot_template",
+        "creature_template_difficulty"
+      ],
+      "passed": true,
+      "specificChecks": {
+        "lootRows": 4,
+        "difficultyAssignments": 4,
+        "moneyAndOtherDifficultyFieldsPreserved": true,
+        "ringChanceIsProposedNotRetailMeasured": true
+      },
+      "first": {
+        "creature_loot_template": {
+          "checksum": "3943753203",
+          "rows": 310918
+        },
+        "creature_template_difficulty": {
+          "checksum": "698820386",
+          "rows": 325905
+        }
+      },
+      "repeat": {
+        "creature_loot_template": {
+          "checksum": "3943753203",
+          "rows": 310918
+        },
+        "creature_template_difficulty": {
+          "checksum": "698820386",
+          "rows": 325905
+        }
+      },
+      "repeatGlobalChecksumsStable": true,
+      "unaffectedSubsetsPreserved": true,
+      "globalBaselineRestored": true,
+      "elapsedSeconds": 89.047
+    },
+    "class-quest": {
+      "sqlPath": "class-quest/fix.sql",
+      "sqlSha256": "29ecba91dcb2aeae3d3dac3c853c87427098a58cddb56a06bc46653e954c6f6c",
+      "tables": [
+        "quest_template_addon"
+      ],
+      "passed": true,
+      "specificChecks": {
+        "classMasks": {
+          "59350": 1024,
+          "59951": 1024
+        },
+        "existingAddonFieldsPreserved": true,
+        "newRowsOtherFieldsAtSchemaDefaults": true
+      },
+      "first": {
+        "quest_template_addon": {
+          "checksum": "3265283459",
+          "rows": 15202
+        }
+      },
+      "repeat": {
+        "quest_template_addon": {
+          "checksum": "3265283459",
+          "rows": 15202
+        }
+      },
+      "repeatGlobalChecksumsStable": true,
+      "unaffectedSubsetsPreserved": true,
+      "globalBaselineRestored": true,
+      "elapsedSeconds": 18.196
+    },
+    "new-locales": {
+      "sqlPath": "new-locales/fix.sql",
+      "sqlSha256": "392d8fbe2166d60d92d4cef2f5ce428168168108c0d8e0c9f6f307ab4b2d4ab8",
+      "tables": [
+        "quest_offer_reward_locale",
+        "quest_request_items_locale"
+      ],
+      "passed": true,
+      "specificChecks": {
+        "exactLocaleRows": 7,
+        "rows": [
+          {
+            "ID": 55639,
+            "field": "RewardText",
+            "utf8Sha256": "bdb2888f850cce998fd4248e6508302f29d922d78fbbaae91aaee307b6a8dd1e",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 55965,
+            "field": "RewardText",
+            "utf8Sha256": "2b03a2f83721f442aaca986608114e7a2b7819081d597120ddcda0941d04e721",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 59948,
+            "field": "RewardText",
+            "utf8Sha256": "34ab06fbbed357b39cbe8bac91d069d5dc32b003f017576bec8a7c8f33083a1b",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 59949,
+            "field": "RewardText",
+            "utf8Sha256": "706803781dac1456adda68ffc6912f620d036a682f095fa1cc7715c2531a2794",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 59950,
+            "field": "RewardText",
+            "utf8Sha256": "a1ed038e98bd7e0c6530f614df0ff2bd42fcbff867f87ade87e39825a7c188d9",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 85678,
+            "field": "RewardText",
+            "utf8Sha256": "310724c32dc6bfd7d2d89108ccb9fcbe382df28ca4955c35b13b0b23b8d3509d",
+            "exactHexAndCanonicalLF": true
+          },
+          {
+            "ID": 59950,
+            "field": "CompletionText",
+            "utf8Sha256": "e70bff48b456edfd1fe632a279a934e7e0c69064bd79cc622b2f982e06e634ca",
+            "exactHexAndCanonicalLF": true
+          }
+        ]
+      },
+      "first": {
+        "quest_offer_reward_locale": {
+          "checksum": "2805390965",
+          "rows": 39951
+        },
+        "quest_request_items_locale": {
+          "checksum": "4193507419",
+          "rows": 28130
+        }
+      },
+      "repeat": {
+        "quest_offer_reward_locale": {
+          "checksum": "2805390965",
+          "rows": 39951
+        },
+        "quest_request_items_locale": {
+          "checksum": "4193507419",
+          "rows": 28130
+        }
+      },
+      "repeatGlobalChecksumsStable": true,
+      "unaffectedSubsetsPreserved": true,
+      "globalBaselineRestored": true,
+      "elapsedSeconds": 10.87
+    },
+    "jaina": {
+      "sqlPath": "jaina/sql/updates/world/master/9999_99_99_01_world.sql",
+      "sqlSha256": "ad81298e50dc425abbff7f46bb2e8a35b9a5e4752784889a932e9e5cdfb3b16e",
+      "tables": [
+        "creature",
+        "creature_addon",
+        "spell_target_position"
+      ],
+      "passed": true,
+      "specificChecks": {
+        "campAuraSpawns": 1,
+        "otherPhasesPreserved": true,
+        "skyDestinationMatched": true,
+        "austinAnchors": 1
+      },
+      "first": {
+        "creature": {
+          "checksum": "2590679345",
+          "rows": 262602
+        },
+        "creature_addon": {
+          "checksum": "2587445014",
+          "rows": 62900
+        },
+        "spell_target_position": {
+          "checksum": "4001252898",
+          "rows": 2516
+        }
+      },
+      "repeat": {
+        "creature": {
+          "checksum": "2590679345",
+          "rows": 262602
+        },
+        "creature_addon": {
+          "checksum": "2587445014",
+          "rows": 62900
+        },
+        "spell_target_position": {
+          "checksum": "4001252898",
+          "rows": 2516
+        }
+      },
+      "repeatGlobalChecksumsStable": true,
+      "unaffectedSubsetsPreserved": true,
+      "globalBaselineRestored": true,
+      "elapsedSeconds": 10.265
+    },
+    "pit": {
+      "sqlPath": "pit/sql/updates/world/master/9999_99_99_00_world.sql",
+      "sqlSha256": "0da61d0d4568a2f88a4bed8950e7f99bc3884e09677042e86884e60499a626d5",
+      "tables": [
+        "quest_template_addon",
+        "creature_template",
+        "scene_template",
+        "creature_queststarter",
+        "creature_questender",
+        "creature",
+        "creature_text",
+        "creature_text_locale",
+        "phase_area",
+        "conditions",
+        "conversation_actors",
+        "conversation_template",
+        "conversation_line_template",
+        "gameobject_template",
+        "gameobject_template_addon",
+        "gameobject",
+        "npc_spellclick_spells",
+        "spell_script_names",
+        "spell_custom_attr",
+        "spawn_tracking_template",
+        "spawn_tracking_quest_objective",
+        "spawn_tracking",
+        "spawn_tracking_state"
+      ],
+      "passed": true,
+      "specificChecks": {
+        "cocoonMappings": 10,
+        "completedHiddenRows": 10,
+        "newHordeCocoons": 5,
+        "trackingObjectiveAndPhaseRelations": 10,
+        "newCampActors": 4
+      },
+      "first": {
+        "quest_template_addon": {
+          "checksum": "1724345665",
+          "rows": 15202
+        },
+        "creature_template": {
+          "checksum": "3225896831",
+          "rows": 227633
+        },
+        "scene_template": {
+          "checksum": "936056020",
+          "rows": 575
+        },
+        "creature_queststarter": {
+          "checksum": "3056424058",
+          "rows": 12761
+        },
+        "creature_questender": {
+          "checksum": "2871274623",
+          "rows": 23853
+        },
+        "creature": {
+          "checksum": "3668662012",
+          "rows": 262606
+        },
+        "creature_text": {
+          "checksum": "2949092905",
+          "rows": 19983
+        },
+        "creature_text_locale": {
+          "checksum": "1899725667",
+          "rows": 37
+        },
+        "phase_area": {
+          "checksum": "159488938",
+          "rows": 664
+        },
+        "conditions": {
+          "checksum": "3776547406",
+          "rows": 17403
+        },
+        "conversation_actors": {
+          "checksum": "2536048179",
+          "rows": 444
+        },
+        "conversation_template": {
+          "checksum": "565960051",
+          "rows": 256
+        },
+        "conversation_line_template": {
+          "checksum": "1126668562",
+          "rows": 725
+        },
+        "gameobject_template": {
+          "checksum": "3302578512",
+          "rows": 83021
+        },
+        "gameobject_template_addon": {
+          "checksum": "3813698419",
+          "rows": 44110
+        },
+        "gameobject": {
+          "checksum": "1155603905",
+          "rows": 103960
+        },
+        "npc_spellclick_spells": {
+          "checksum": "1563480496",
+          "rows": 843
+        },
+        "spell_script_names": {
+          "checksum": "3738938730",
+          "rows": 4184
+        },
+        "spell_custom_attr": {
+          "checksum": "3074879883",
+          "rows": 142
+        },
+        "spawn_tracking_template": {
+          "checksum": "2647421346",
+          "rows": 25824
+        },
+        "spawn_tracking_quest_objective": {
+          "checksum": "1090507757",
+          "rows": 13539
+        },
+        "spawn_tracking": {
+          "checksum": "3673038539",
+          "rows": 156
+        },
+        "spawn_tracking_state": {
+          "checksum": "2625255734",
+          "rows": 451
+        }
+      },
+      "repeat": {
+        "quest_template_addon": {
+          "checksum": "1724345665",
+          "rows": 15202
+        },
+        "creature_template": {
+          "checksum": "3225896831",
+          "rows": 227633
+        },
+        "scene_template": {
+          "checksum": "936056020",
+          "rows": 575
+        },
+        "creature_queststarter": {
+          "checksum": "3056424058",
+          "rows": 12761
+        },
+        "creature_questender": {
+          "checksum": "2871274623",
+          "rows": 23853
+        },
+        "creature": {
+          "checksum": "3668662012",
+          "rows": 262606
+        },
+        "creature_text": {
+          "checksum": "2949092905",
+          "rows": 19983
+        },
+        "creature_text_locale": {
+          "checksum": "1899725667",
+          "rows": 37
+        },
+        "phase_area": {
+          "checksum": "159488938",
+          "rows": 664
+        },
+        "conditions": {
+          "checksum": "3776547406",
+          "rows": 17403
+        },
+        "conversation_actors": {
+          "checksum": "2536048179",
+          "rows": 444
+        },
+        "conversation_template": {
+          "checksum": "565960051",
+          "rows": 256
+        },
+        "conversation_line_template": {
+          "checksum": "1126668562",
+          "rows": 725
+        },
+        "gameobject_template": {
+          "checksum": "3302578512",
+          "rows": 83021
+        },
+        "gameobject_template_addon": {
+          "checksum": "3813698419",
+          "rows": 44110
+        },
+        "gameobject": {
+          "checksum": "1155603905",
+          "rows": 103960
+        },
+        "npc_spellclick_spells": {
+          "checksum": "1563480496",
+          "rows": 843
+        },
+        "spell_script_names": {
+          "checksum": "3738938730",
+          "rows": 4184
+        },
+        "spell_custom_attr": {
+          "checksum": "3074879883",
+          "rows": 142
+        },
+        "spawn_tracking_template": {
+          "checksum": "2647421346",
+          "rows": 25824
+        },
+        "spawn_tracking_quest_objective": {
+          "checksum": "1090507757",
+          "rows": 13539
+        },
+        "spawn_tracking": {
+          "checksum": "3673038539",
+          "rows": 156
+        },
+        "spawn_tracking_state": {
+          "checksum": "2625255734",
+          "rows": 451
+        }
+      },
+      "repeatGlobalChecksumsStable": true,
+      "unaffectedSubsetsPreserved": true,
+      "globalBaselineRestored": true,
+      "elapsedSeconds": 274.069
+    }
+  },
+  "passed": true
+}

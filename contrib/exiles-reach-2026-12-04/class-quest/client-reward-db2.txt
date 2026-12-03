@@ -1,0 +1,4 @@
+SpellName ID=783 Name="Походный облик"
+SpellName ID=321047 Name="Походный облик"
+SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=36 EffectAmplitude=0 EffectAttributes=0 EffectAura=0 EffectAuraPeriod=0 EffectBasePoints=0 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=0 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=783 GroupSizeBasePointsCoefficient=1 ID=808475 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=321047 TargetNodeGraph=0 Variance=0
+SpellClassOptions ID=93 ModalNextSpell=0 SpellClassMask1=0 SpellClassMask2=16384 SpellClassMask3=0 SpellClassMask4=0 SpellClassSet=7 SpellID=783

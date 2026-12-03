@@ -1,0 +1,2 @@
+Checking without PCH: game/Spells/SpellMgr.cpp
+PASS: actual changed translation units without PCH, warnings as errors

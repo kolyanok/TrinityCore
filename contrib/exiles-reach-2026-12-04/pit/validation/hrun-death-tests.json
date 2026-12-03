@@ -1,0 +1,13 @@
+{
+  "actualProductionAICompiled": true,
+  "allPreviousCombatCases": "passed",
+  "engineAuraCleanupRestoresHumanoidBeforeJustDied": "reproduced",
+  "JustDiedFinalDisplay": 11686,
+  "nativeDisplayPreserved": 92803,
+  "nativeDisplayMutations": 0,
+  "explicitResetAfterAuraAlreadyRemoved": "passed",
+  "evadeResetDuringTransform": "passed",
+  "failedCastFallback": "passed",
+  "normalFinalPlayerHitUnmodified": true,
+  "corpseRemovalMilliseconds": 500
+}

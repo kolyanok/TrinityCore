@@ -1,0 +1,10 @@
+{
+  "actualProductionFunctionCompiled": true,
+  "soloDeadAndScheduledRestoration": "passed",
+  "differentPlayerPhaseStillProtectsSharedUnphasedSpawns": "passed",
+  "unrelatedSpawnPhaseAllowed": "passed",
+  "offlineUnlootedTapProtection": "passed",
+  "livingCombatAndMixedIncarnationsPreserved": "passed",
+  "entryMapScope": "passed",
+  "scope": "Isolated C++ fixture; not a map-thread integration or multiplayer gameplay replay."
+}

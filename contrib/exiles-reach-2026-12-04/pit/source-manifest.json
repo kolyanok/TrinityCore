@@ -1,0 +1,22 @@
+{
+  "baseCommit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "status": "Final reviewed candidate; compile and isolated SQL validation recorded separately.",
+  "files": [
+    {
+      "path": "src/server/game/AI/CoreAI/GameObjectAI.h",
+      "sha256": "083dab25181f2bc0c4b420673015b6b030af1a6ae209baace9c156cdcbbe1f54"
+    },
+    {
+      "path": "src/server/game/Entities/GameObject/GameObject.cpp",
+      "sha256": "1e2e91a976bb378574da14cf725b2288587b74494e9666ac1d1a0fb676c61933"
+    },
+    {
+      "path": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+      "sha256": "cc8f3a1baa0324b0dd3a9f60ba286014e806aa7c1809b9a12fddafcb7e4e82b0"
+    },
+    {
+      "path": "sql/updates/world/master/9999_99_99_00_world.sql",
+      "sha256": "0da61d0d4568a2f88a4bed8950e7f99bc3884e09677042e86884e60499a626d5"
+    }
+  ]
+}

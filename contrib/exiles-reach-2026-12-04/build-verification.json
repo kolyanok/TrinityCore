@@ -1,0 +1,17 @@
+{
+  "base": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "platform": "Linux aarch64",
+  "cachedBuildDependencies": true,
+  "pit": {
+    "head": "1c7ec6a38f6d47263108f0e6fb34edb3ce5a3ce1",
+    "worldserverCompileAndLink": "passed",
+    "withoutPCH": "passed",
+    "warnings": "Wall,Wextra,Werror; aggregate missing-field initializer warning suppressed for upstream defaults"
+  },
+  "camp": {
+    "head": "8a457010fcff93076c63d13182f84fb7ec8a2838",
+    "worldserverCompileAndLink": "passed",
+    "withoutPCH": "passed",
+    "warnings": "Wall,Wextra,Werror; aggregate missing-field initializer warning suppressed for upstream defaults"
+  }
+}

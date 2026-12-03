@@ -1,0 +1,2923 @@
+{
+  "scope": "All seven immutable Retail71263 captures in prior outputs directory; fully consumed loot responses; raw identities compared only in memory; exports contain no GUID/player/account names or privatepayloads",
+  "captures": [
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 1934977,
+      "sha256": "2c2a08255c83e811759a9e6ba480951d50e6db4be3201ddc1d78d034a5dc64f5",
+      "packets": 20558,
+      "discardedBytes": 0,
+      "id": "retail-71263-1",
+      "responseOpcodeCounts": {},
+      "summaries": [],
+      "responses": [],
+      "observedPacketLayoutCounts": {
+        "responses": 0,
+        "removals": 0,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 433,
+        "itemPushes": 0,
+        "partyKillLikeStructures": 0
+      },
+      "fileLabel": "20261203-192640-33436-144d98e0.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 4315704,
+      "sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "packets": 31912,
+      "discardedBytes": 0,
+      "id": "retail-71263-2",
+      "responseOpcodeCounts": {
+        "0x4700c1": 14
+      },
+      "summaries": [
+        {
+          "entry": 160394,
+          "kind": 8,
+          "responses": 6,
+          "uniqueOwners": 6,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 3
+            },
+            {
+              "item": 3931,
+              "quantity": 1,
+              "responseCount": 3
+            },
+            {
+              "item": 175244,
+              "quantity": 1,
+              "responseCount": 1
+            }
+          ],
+          "responsesWithExactKillLink": 4,
+          "responsePackets": [
+            12667,
+            12990,
+            14430,
+            15137,
+            15280,
+            16753
+          ]
+        },
+        {
+          "entry": 160433,
+          "kind": 8,
+          "responses": 8,
+          "uniqueOwners": 8,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 8
+            }
+          ],
+          "responsesWithExactKillLink": 8,
+          "responsePackets": [
+            13998,
+            14039,
+            14939,
+            15035,
+            15564,
+            15932,
+            16113,
+            16173
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "packet": 12667,
+          "recordOffset": 1392359,
+          "payloadOffset": 1392383,
+          "elapsedMs": 104174,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "603a861bf3d6e9623a0b0ca95f601c84d21566126a9ee6208db052e3436104f4",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [],
+          "sameOwnerGuidRequestPackets": [
+            12658,
+            12659
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                12696
+              ],
+              "matchingItemPushPackets": [
+                12697
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 12990,
+          "recordOffset": 1422536,
+          "payloadOffset": 1422560,
+          "elapsedMs": 113608,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 56,
+          "payloadSha256": "b84a586582d78cf93e79271c04ef35e3e57f4743a3f8b5874627cc8e10d90cd1",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            12886
+          ],
+          "sameOwnerGuidRequestPackets": [
+            12975,
+            12976
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                13008
+              ],
+              "matchingItemPushPackets": [
+                13009
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 13998,
+          "recordOffset": 1671666,
+          "payloadOffset": 1671690,
+          "elapsedMs": 143313,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "d1203a1df3c904fc70460ecc09b9bd8a8dbc780e1b6933c53a35839796643ee7",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13640
+          ],
+          "sameOwnerGuidRequestPackets": [
+            13609,
+            13990,
+            13991
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14012
+              ],
+              "matchingItemPushPackets": [
+                14013
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14039,
+          "recordOffset": 1675679,
+          "payloadOffset": 1675703,
+          "elapsedMs": 144671,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "77e382e7206c087d19acc95f10fc16786809a9fb671abad330867be81c0180ac",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13963
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14029,
+            14030
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14062
+              ],
+              "matchingItemPushPackets": [
+                14063
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14430,
+          "recordOffset": 1713038,
+          "payloadOffset": 1713062,
+          "elapsedMs": 155204,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 73,
+          "payloadSha256": "9d75a6b5d54fc82544fb4fd41cf1cb96c01f35e463bef09a042975a124b3b548",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 175244,
+              "modifications": [
+                {
+                  "type": 28,
+                  "value": 741
+                }
+              ],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            },
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 1,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [],
+          "sameOwnerGuidRequestPackets": [
+            14348,
+            14423,
+            14424
+          ],
+          "awardCorrelations": [
+            {
+              "item": 175244,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14548
+              ],
+              "matchingItemPushPackets": [
+                14551
+              ]
+            },
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14572
+              ],
+              "matchingItemPushPackets": [
+                14577
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14939,
+          "recordOffset": 1777146,
+          "payloadOffset": 1777170,
+          "elapsedMs": 171023,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "82ef09dfbc91d5e559c2b6572ebe36e13714bddf96eb721db6c8450fa1024cd3",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14896
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14851,
+            14934,
+            14935
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14957
+              ],
+              "matchingItemPushPackets": [
+                14958
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15035,
+          "recordOffset": 1784713,
+          "payloadOffset": 1784737,
+          "elapsedMs": 174343,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "33d60fe1661d41e4d588b8b7f16f5cb0aaf6b8b20a9954a7e1f5e5920da0f2ae",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15003
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14983,
+            15027,
+            15028
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15043
+              ],
+              "matchingItemPushPackets": [
+                15044
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15137,
+          "recordOffset": 1797996,
+          "payloadOffset": 1798020,
+          "elapsedMs": 180324,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "e20414a7ed7e23f7fbc8aa599c0e3ccd467ce3b1c09ea7f5fa3edbf0d991ffdf",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14837
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15135,
+            15136
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15156
+              ],
+              "matchingItemPushPackets": [
+                15157
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15280,
+          "recordOffset": 1811771,
+          "payloadOffset": 1811795,
+          "elapsedMs": 186795,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "07561b806324398c853985daaffcaac6d905c1864211dcb9f3a3bef6a60a48de",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15230
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15207,
+            15273,
+            15274
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15295
+              ],
+              "matchingItemPushPackets": [
+                15296
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15564,
+          "recordOffset": 1849379,
+          "payloadOffset": 1849403,
+          "elapsedMs": 200802,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 54,
+          "payloadSha256": "8ed066d5399b06c1c7a78299dd6e880a5eedb7d4bca24cd5cb496d143eae5f48",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15520
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15498,
+            15561,
+            15562
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15575
+              ],
+              "matchingItemPushPackets": [
+                15576
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15932,
+          "recordOffset": 2012412,
+          "payloadOffset": 2012436,
+          "elapsedMs": 204964,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 54,
+          "payloadSha256": "0bf2173aa6b198baa0a25c2c86d1dc821d1893756d69bbaea6590cabc0f20c5b",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15909
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15922,
+            15929,
+            15930
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15942
+              ],
+              "matchingItemPushPackets": [
+                15943
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 16113,
+          "recordOffset": 2031149,
+          "payloadOffset": 2031173,
+          "elapsedMs": 212480,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "48c47eea537b2b193030d07d87a057d2e037eebe64dd49cee0165483c45a8704",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            16085
+          ],
+          "sameOwnerGuidRequestPackets": [
+            16061,
+            16106,
+            16107
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                16124
+              ],
+              "matchingItemPushPackets": [
+                16125
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 16173,
+          "recordOffset": 2035771,
+          "payloadOffset": 2035795,
+          "elapsedMs": 215464,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "c18d923d91b62523b53ad5cc800e4155064f455ef760d2927ba4dca11bbe4f62",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            16004
+          ],
+          "sameOwnerGuidRequestPackets": [
+            16167,
+            16168
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                16187
+              ],
+              "matchingItemPushPackets": [
+                16188
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 16753,
+          "recordOffset": 2095777,
+          "payloadOffset": 2095801,
+          "elapsedMs": 246906,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "d9669b5a5b4e73bf22a2e614d9d1d14716319a3e44346bcb1f5516d820fffe1a",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            16684
+          ],
+          "sameOwnerGuidRequestPackets": [
+            16751,
+            16752
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                16761
+              ],
+              "matchingItemPushPackets": [
+                16762
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        }
+      ],
+      "observedPacketLayoutCounts": {
+        "responses": 14,
+        "removals": 15,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 703,
+        "itemPushes": 15,
+        "partyKillLikeStructures": 14
+      },
+      "fileLabel": "20261203-193545-33436-49ad8ca3.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 2001284,
+      "sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "packets": 8992,
+      "discardedBytes": 0,
+      "id": "retail-71263-3",
+      "responseOpcodeCounts": {
+        "0x4700c1": 5
+      },
+      "summaries": [
+        {
+          "entry": 160394,
+          "kind": 8,
+          "responses": 5,
+          "uniqueOwners": 5,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 3
+            },
+            {
+              "item": 3931,
+              "quantity": 1,
+              "responseCount": 2
+            }
+          ],
+          "responsesWithExactKillLink": 5,
+          "responsePackets": [
+            3082,
+            3288,
+            4093,
+            5248,
+            5576
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "packet": 3082,
+          "recordOffset": 645859,
+          "payloadOffset": 645883,
+          "elapsedMs": 111032,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "44a06e5572ef7e07a621d3f725f3a9787cabf2fb31edc7bdeef7653e569be481",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            3048
+          ],
+          "sameOwnerGuidRequestPackets": [
+            3075,
+            3076
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                3100
+              ],
+              "matchingItemPushPackets": [
+                3101
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 3288,
+          "recordOffset": 664901,
+          "payloadOffset": 664925,
+          "elapsedMs": 118771,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "d84c533be47c82d60793c8de3aa4a6c75d6c9b2c4eb02dddf47db83b1251481d",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            3241
+          ],
+          "sameOwnerGuidRequestPackets": [
+            3282,
+            3283
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                3302
+              ],
+              "matchingItemPushPackets": [
+                3303
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 4093,
+          "recordOffset": 759005,
+          "payloadOffset": 759029,
+          "elapsedMs": 160736,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "1bd6ece5e6722f4e5b5472719793525d80f49f6c004df48ce407231cc71963b7",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            4052
+          ],
+          "sameOwnerGuidRequestPackets": [
+            4088,
+            4089
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                4374
+              ],
+              "matchingItemPushPackets": [
+                4375
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 5248,
+          "recordOffset": 1019395,
+          "payloadOffset": 1019419,
+          "elapsedMs": 214417,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "ff3c2bd6027ee79ead04851df00c561d4d22469a522f2bc508f9f1cf549d5d91",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            5168
+          ],
+          "sameOwnerGuidRequestPackets": [
+            5246,
+            5247
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                5262
+              ],
+              "matchingItemPushPackets": [
+                5263
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 5576,
+          "recordOffset": 1190326,
+          "payloadOffset": 1190350,
+          "elapsedMs": 221276,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "4540b8beaac7236875fc62924e4642fe901dc8e96b186924f216c89a0ce25221",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            5361
+          ],
+          "sameOwnerGuidRequestPackets": [
+            5569,
+            5570
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                5672
+              ],
+              "matchingItemPushPackets": [
+                5673
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        }
+      ],
+      "observedPacketLayoutCounts": {
+        "responses": 5,
+        "removals": 5,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 319,
+        "itemPushes": 7,
+        "partyKillLikeStructures": 8
+      },
+      "fileLabel": "20261203-200526-36051-eb4f8275.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 3066364,
+      "sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+      "packets": 18782,
+      "discardedBytes": 0,
+      "id": "retail-71263-4",
+      "responseOpcodeCounts": {
+        "0x4700c1": 19
+      },
+      "summaries": [
+        {
+          "entry": 160394,
+          "kind": 8,
+          "responses": 7,
+          "uniqueOwners": 7,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 4
+            },
+            {
+              "item": 3931,
+              "quantity": 1,
+              "responseCount": 3
+            }
+          ],
+          "responsesWithExactKillLink": 6,
+          "responsePackets": [
+            10879,
+            11951,
+            12154,
+            13675,
+            13800,
+            15585,
+            15703
+          ]
+        },
+        {
+          "entry": 160433,
+          "kind": 8,
+          "responses": 12,
+          "uniqueOwners": 12,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 12
+            }
+          ],
+          "responsesWithExactKillLink": 12,
+          "responsePackets": [
+            11390,
+            11448,
+            12589,
+            12638,
+            13552,
+            13580,
+            14055,
+            14141,
+            14318,
+            14359,
+            14678,
+            15267
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "packet": 10879,
+          "recordOffset": 1136839,
+          "payloadOffset": 1136863,
+          "elapsedMs": 69259,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "279496b6abaaab493526baab46aa8b1099da944261bdf39388a5f0eefb80a0e5",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            10805
+          ],
+          "sameOwnerGuidRequestPackets": [
+            10873,
+            10874
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                10898
+              ],
+              "matchingItemPushPackets": [
+                10899
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 11390,
+          "recordOffset": 1213382,
+          "payloadOffset": 1213406,
+          "elapsedMs": 90390,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "aea73605288e26771d62600e8eb9bef6241bbe9e2086096a3803c6b43d6082dc",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            11353
+          ],
+          "sameOwnerGuidRequestPackets": [
+            11328,
+            11384,
+            11385
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                11414
+              ],
+              "matchingItemPushPackets": [
+                11415
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 11448,
+          "recordOffset": 1218285,
+          "payloadOffset": 1218309,
+          "elapsedMs": 92519,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "b483e3a70326b69c6111434172127b251c138878bd7fc47e3fb12b6d048a6f72",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            11302
+          ],
+          "sameOwnerGuidRequestPackets": [
+            11445,
+            11446
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                11473
+              ],
+              "matchingItemPushPackets": [
+                11474
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 11951,
+          "recordOffset": 1403764,
+          "payloadOffset": 1403788,
+          "elapsedMs": 100637,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "abb21f1d353429984c08333fb99b211bb9434bdf4008fabe6891bc3e6c07336d",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            11828
+          ],
+          "sameOwnerGuidRequestPackets": [
+            11803,
+            11946,
+            11947
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                11967
+              ],
+              "matchingItemPushPackets": [
+                11968
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 12154,
+          "recordOffset": 1425434,
+          "payloadOffset": 1425458,
+          "elapsedMs": 107702,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "ce7460d2d757e3f8277d54aabc9c3066950fbafdc3a87215050cab0d24320e95",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [],
+          "sameOwnerGuidRequestPackets": [
+            12050,
+            12147,
+            12148
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                12166
+              ],
+              "matchingItemPushPackets": [
+                12167
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 12589,
+          "recordOffset": 1471456,
+          "payloadOffset": 1471480,
+          "elapsedMs": 126162,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "a8d2fa681ce4fe96a7d91d1273c36b068ba08ccc1d8fb2ff86a67aae0b862d9c",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            12548
+          ],
+          "sameOwnerGuidRequestPackets": [
+            12515,
+            12586,
+            12587
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                12603
+              ],
+              "matchingItemPushPackets": [
+                12604
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 12638,
+          "recordOffset": 1475121,
+          "payloadOffset": 1475145,
+          "elapsedMs": 128648,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "55090f220909b58716f3c62e83b0b0a2914cf8d92f7efe32778e377ecbdd33d0",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            12483
+          ],
+          "sameOwnerGuidRequestPackets": [
+            12634,
+            12635
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                12647
+              ],
+              "matchingItemPushPackets": [
+                12648
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 13552,
+          "recordOffset": 1719453,
+          "payloadOffset": 1719477,
+          "elapsedMs": 163204,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "a7dbf18703f1d2685db347aefc5cd931a351e5679c07df7120edbceb239add70",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13519
+          ],
+          "sameOwnerGuidRequestPackets": [
+            13496,
+            13549,
+            13550
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                13561
+              ],
+              "matchingItemPushPackets": [
+                13562
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 13580,
+          "recordOffset": 1721436,
+          "payloadOffset": 1721460,
+          "elapsedMs": 164832,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "1533472e427b9b350f68d236aa8133b6a27659a499a2857fde0782607c4d9ee7",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13321
+          ],
+          "sameOwnerGuidRequestPackets": [
+            13577,
+            13578
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                13590
+              ],
+              "matchingItemPushPackets": [
+                13591
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 13675,
+          "recordOffset": 1730617,
+          "payloadOffset": 1730641,
+          "elapsedMs": 171589,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "8de9651facbfbf80c77066b3a13bd8cde9124f53ce8526c75923a4cf3bed86ca",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13477
+          ],
+          "sameOwnerGuidRequestPackets": [
+            13673,
+            13674
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                13685
+              ],
+              "matchingItemPushPackets": [
+                13686
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 13800,
+          "recordOffset": 1742637,
+          "payloadOffset": 1742661,
+          "elapsedMs": 176835,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "ac7188770a3c316b85b34b8350047682a1f87be87c2e5c6844a616bc3a389a22",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13750
+          ],
+          "sameOwnerGuidRequestPackets": [
+            13716,
+            13797,
+            13798
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                13815
+              ],
+              "matchingItemPushPackets": [
+                13816
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14055,
+          "recordOffset": 1771790,
+          "payloadOffset": 1771814,
+          "elapsedMs": 190350,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "c7b15b96a118a7222ba1da0b88712c4392e6211d9e220b22614f629d798cfbec",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14029
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14010,
+            14048,
+            14049
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14067
+              ],
+              "matchingItemPushPackets": [
+                14068
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14141,
+          "recordOffset": 1779627,
+          "payloadOffset": 1779651,
+          "elapsedMs": 192384,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "cba187a2cc83ec12d24d3cb00e5b7217516a1d0a3a2e15b9f95b3eaf1f0ba99b",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14110
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14090,
+            14129,
+            14130
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14149
+              ],
+              "matchingItemPushPackets": [
+                14150
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14318,
+          "recordOffset": 1793901,
+          "payloadOffset": 1793925,
+          "elapsedMs": 199482,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "44087224b39af99487fd515c3cc923caf988e4ad10c2b1fb61702a54b1077af3",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14212
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14314,
+            14315
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14338
+              ],
+              "matchingItemPushPackets": [
+                14339
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14359,
+          "recordOffset": 1799014,
+          "payloadOffset": 1799038,
+          "elapsedMs": 201338,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "e0c55a8d52d8af4295916c6f239eea4af6457a7fa1f25bec3fbe301a5dbb95b5",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14288
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14357,
+            14358
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14366
+              ],
+              "matchingItemPushPackets": [
+                14367
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14678,
+          "recordOffset": 1831562,
+          "payloadOffset": 1831586,
+          "elapsedMs": 215639,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "4fb24eb48e743a357504f22d8a4a558d72ecd15dc08efcfe070e32841d27233f",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14636
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14612,
+            14674,
+            14675
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14687
+              ],
+              "matchingItemPushPackets": [
+                14688
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15267,
+          "recordOffset": 2245522,
+          "payloadOffset": 2245546,
+          "elapsedMs": 218473,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "28b0b301bbeeaf2dd6cca04cc237f5ce81a33522a4609b6f8d4c9c0971b1747e",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14565
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14703,
+            15257
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15275
+              ],
+              "matchingItemPushPackets": [
+                15276
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15585,
+          "recordOffset": 2275009,
+          "payloadOffset": 2275033,
+          "elapsedMs": 232233,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "acb082eeb45428827f34071ac421f3748d3541e98250b7b83794fbbfd9a25377",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15397
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15581,
+            15582
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15594
+              ],
+              "matchingItemPushPackets": [
+                15595
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 15703,
+          "recordOffset": 2285830,
+          "payloadOffset": 2285854,
+          "elapsedMs": 237472,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "d8027c0d3de171818a41b07705aae56f8ea9dec102428348a9a38b9987caf06a",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3931,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            15666
+          ],
+          "sameOwnerGuidRequestPackets": [
+            15647,
+            15698,
+            15699
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3931,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                15715
+              ],
+              "matchingItemPushPackets": [
+                15716
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        }
+      ],
+      "observedPacketLayoutCounts": {
+        "responses": 19,
+        "removals": 19,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 395,
+        "itemPushes": 19,
+        "partyKillLikeStructures": 19
+      },
+      "fileLabel": "20261203-232729-50419-53c483a6.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 1282925,
+      "sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+      "packets": 5620,
+      "discardedBytes": 0,
+      "id": "retail-71263-5",
+      "responseOpcodeCounts": {
+        "0x4700c1": 9
+      },
+      "summaries": [
+        {
+          "entry": 160394,
+          "kind": 8,
+          "responses": 3,
+          "uniqueOwners": 3,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 3
+            }
+          ],
+          "responsesWithExactKillLink": 2,
+          "responsePackets": [
+            1059,
+            1780,
+            2885
+          ]
+        },
+        {
+          "entry": 160433,
+          "kind": 8,
+          "responses": 6,
+          "uniqueOwners": 5,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 6
+            }
+          ],
+          "responsesWithExactKillLink": 6,
+          "responsePackets": [
+            1465,
+            1502,
+            2044,
+            2273,
+            2743,
+            2765
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "packet": 1059,
+          "recordOffset": 273253,
+          "payloadOffset": 273277,
+          "elapsedMs": 31013,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "574c3a644b1e222d02fe751faca7d213250e7c8be9422fb422bc12a5a010c00c",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [],
+          "sameOwnerGuidRequestPackets": [
+            913,
+            1056,
+            1057
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                1090
+              ],
+              "matchingItemPushPackets": [
+                1091
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 1465,
+          "recordOffset": 337516,
+          "payloadOffset": 337540,
+          "elapsedMs": 42932,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "efdb3970a3ed56153a76ddea0e14451309eacd85e8e8b835fef2c8d49a42baf0",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            1410
+          ],
+          "sameOwnerGuidRequestPackets": [
+            1396,
+            1455,
+            1456
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                1477
+              ],
+              "matchingItemPushPackets": [
+                1478
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 1502,
+          "recordOffset": 343511,
+          "payloadOffset": 343535,
+          "elapsedMs": 44494,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "d0670ab7c44a0bf826df0f0b75b80b93feacdb5a882e3b47984209525473e77f",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            1340
+          ],
+          "sameOwnerGuidRequestPackets": [
+            1494,
+            1495
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                1518
+              ],
+              "matchingItemPushPackets": [
+                1519
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 1780,
+          "recordOffset": 383888,
+          "payloadOffset": 383912,
+          "elapsedMs": 56765,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "06ea94966f18762bec5213cc972165258feba71048734f6fb7964237dad80bbb",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            1662
+          ],
+          "sameOwnerGuidRequestPackets": [
+            1777,
+            1778
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                1797
+              ],
+              "matchingItemPushPackets": [
+                1798
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 2044,
+          "recordOffset": 411024,
+          "payloadOffset": 411048,
+          "elapsedMs": 66116,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "b4fa03b058591291898171e646f39b20d394d5c4bdef77274ae0e7d5da2e3756",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            2013
+          ],
+          "sameOwnerGuidRequestPackets": [
+            1985,
+            2033,
+            2034
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                2060
+              ],
+              "matchingItemPushPackets": [
+                2061
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 2273,
+          "recordOffset": 582836,
+          "payloadOffset": 582860,
+          "elapsedMs": 67575,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "cb59d7febbec6a43c77eda728d7181cf253cb5666d6bee0411648f2202cca686",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            1959
+          ],
+          "sameOwnerGuidRequestPackets": [
+            2270,
+            2271
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                2291
+              ],
+              "matchingItemPushPackets": [
+                2292
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 2743,
+          "recordOffset": 633629,
+          "payloadOffset": 633653,
+          "elapsedMs": 81786,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "b017c8deaa4ba72dae6aec90611253983c81bdf2d8ede1279c4f6bf3008f7e9f",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            2721
+          ],
+          "sameOwnerGuidRequestPackets": [
+            2695,
+            2740,
+            2741
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                2781
+              ],
+              "matchingItemPushPackets": [
+                2782
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 2765,
+          "recordOffset": 635938,
+          "payloadOffset": 635962,
+          "elapsedMs": 82438,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "b017c8deaa4ba72dae6aec90611253983c81bdf2d8ede1279c4f6bf3008f7e9f",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            2721
+          ],
+          "sameOwnerGuidRequestPackets": [
+            2695,
+            2740,
+            2741,
+            2753,
+            2763
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                2781
+              ],
+              "matchingItemPushPackets": [
+                2782
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 2885,
+          "recordOffset": 647838,
+          "payloadOffset": 647862,
+          "elapsedMs": 86031,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "43116b02566350e83565e361e128bb16bf036a2ebf48c5a8ba5c1f07a62301ae",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            2848
+          ],
+          "sameOwnerGuidRequestPackets": [
+            2826,
+            2868,
+            2881
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                2900
+              ],
+              "matchingItemPushPackets": [
+                2901
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        }
+      ],
+      "observedPacketLayoutCounts": {
+        "responses": 9,
+        "removals": 8,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 31,
+        "itemPushes": 8,
+        "partyKillLikeStructures": 8
+      },
+      "fileLabel": "20261203-233500-50419-e92a8fd3.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 3059439,
+      "sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+      "packets": 18860,
+      "discardedBytes": 0,
+      "id": "retail-71263-6",
+      "responseOpcodeCounts": {
+        "0x4700c1": 3
+      },
+      "summaries": [
+        {
+          "entry": 160394,
+          "kind": 8,
+          "responses": 2,
+          "uniqueOwners": 2,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 2
+            }
+          ],
+          "responsesWithExactKillLink": 2,
+          "responsePackets": [
+            14025,
+            14306
+          ]
+        },
+        {
+          "entry": 160433,
+          "kind": 8,
+          "responses": 1,
+          "uniqueOwners": 1,
+          "emptyResponses": 0,
+          "itemlessResponses": 0,
+          "coinsObserved": [
+            0
+          ],
+          "itemsObserved": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "responseCount": 1
+            }
+          ],
+          "responsesWithExactKillLink": 1,
+          "responsePackets": [
+            14832
+          ]
+        }
+      ],
+      "responses": [
+        {
+          "packet": 14025,
+          "recordOffset": 1908009,
+          "payloadOffset": 1908033,
+          "elapsedMs": 186589,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "085d8d18206249fc51b1164bfddda34ef0401af8503b2670fd84e2bbd895add2",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            13980
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14018,
+            14019
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14040
+              ],
+              "matchingItemPushPackets": [
+                14041
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14306,
+          "recordOffset": 1931632,
+          "payloadOffset": 1931656,
+          "elapsedMs": 196550,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "ba3e208d78373925e73e43a950a6fe710dcd4b56903537036bd0e9661fadd627",
+          "ownerEntry": 160394,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14267
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14299,
+            14300
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14314
+              ],
+              "matchingItemPushPackets": [
+                14315
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        },
+        {
+          "packet": 14832,
+          "recordOffset": 1991777,
+          "payloadOffset": 1991801,
+          "elapsedMs": 225797,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payloadBytes": 55,
+          "payloadSha256": "7933eda82c70b6bf636faec45e2340dd6e8e06cfab6fa6e2a7c8814f246c7424",
+          "ownerEntry": 160433,
+          "ownerKind": 8,
+          "failureReason": 17,
+          "acquireReason": 14,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3167,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "currencies": [],
+          "responseFlags": 128,
+          "fullPayloadConsumed": true,
+          "exactKilledOwnerPackets": [
+            14781
+          ],
+          "sameOwnerGuidRequestPackets": [
+            14759,
+            14829,
+            14830
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3167,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                14838
+              ],
+              "matchingItemPushPackets": [
+                14839
+              ]
+            }
+          ],
+          "coinRemovalPackets": [],
+          "matchingMoneyNotifications": []
+        }
+      ],
+      "observedPacketLayoutCounts": {
+        "responses": 3,
+        "removals": 3,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 288,
+        "itemPushes": 3,
+        "partyKillLikeStructures": 12
+      },
+      "fileLabel": "20261204-003920-54773-fece5563.pkt"
+    },
+    {
+      "build": 71263,
+      "locale": "ruRU",
+      "bytes": 1046712,
+      "sha256": "4fa0c52aa5a16cf8304672d8f98d28cce3d6c3c85dd7c20e2759f9fdb7b6f0a9",
+      "packets": 10438,
+      "discardedBytes": 0,
+      "id": "retail-71263-7",
+      "responseOpcodeCounts": {},
+      "summaries": [],
+      "responses": [],
+      "observedPacketLayoutCounts": {
+        "responses": 0,
+        "removals": 0,
+        "coinRemovals": 0,
+        "moneyLike17ByteStructures": 254,
+        "itemPushes": 0,
+        "partyKillLikeStructures": 0
+      },
+      "fileLabel": "20261204-010838-57066-0ec61709.pkt"
+    }
+  ]
+}

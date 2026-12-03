@@ -1,0 +1,69 @@
+{
+  "captureBuild": 71263,
+  "questIds": {
+    "Alliance": 55639,
+    "Horde": 59949
+  },
+  "cocoonDestinations": {
+    "scope": "Summon destination prefix and cocoon/freed CREATE positions only; no player identifiers or later spell tail decoded.",
+    "conclusion": "Both factions summon freed members at the interacted cocoon, with identical X/Y/orientation and a ~0.083333 Z offset in the unit CREATE.",
+    "factions": [
+      "Alliance",
+      "Horde"
+    ],
+    "observedReleasePairs": 10
+  },
+  "returnTransformTiming": {
+    "evidenceCount": 4,
+    "relativeMilliseconds": [
+      12801,
+      12860,
+      12431,
+      12427
+    ],
+    "interpretation": "Bear on arrival and first walking segment; humanoid at first-segment completion before running."
+  },
+  "hrun": {
+    "displayAtCredit": 11686,
+    "capturedCreditToRemovalMilliseconds": [
+      463,
+      328,
+      567,
+      449
+    ],
+    "visibleCorpseObserved": false,
+    "internalDeathImplementationEstablished": false,
+    "chosenRemovalMilliseconds": 500
+  },
+  "nativeTracking": {
+    "characterTableAdded": false,
+    "existingStorage": "character_queststatus_objectives_spawn_tracking",
+    "serverAllocatedTrackingIds": 5,
+    "retailTrackingIdsClaimed": false,
+    "abandonLifecycle": "core quest status deletion clears consumed spawn identities",
+    "existingAllianceTrackingIdsPreserved": [
+      1864694,
+      1864795,
+      1864797,
+      1864794,
+      1864796
+    ],
+    "alliancePhaseAndStateMetadataPreserved": true,
+    "hordeStatesMirroredFromAlliance": true
+  },
+  "sharedRespawn": {
+    "preservedObservedSoloAbandonBehavior": true,
+    "samePhaseMapPlayerSafety": "DB phase visibility of each target spawn, including unphased cross-faction mobs",
+    "otherUnlootedTapsPreserved": true,
+    "retailPersonalRespawnMechanismClaimed": false,
+    "ordinaryHrunSpawnIntervalChanged": false
+  },
+  "validation": {
+    "productionSourceFixtures": "passed; isolated stubs, not gameplay",
+    "fullBuild": "parent result pending final snapshot",
+    "isolatedSql": "parent result pending",
+    "upstreamRefactorGameplayReplay": "not performed",
+    "localPrecursor": "iteratively replayed by the reporter"
+  },
+  "textQualification": "Freed-member English fallbacks are translations of captured ruRU; native enUS BroadcastText IDs not identified. Exact ruRU locale retained."
+}

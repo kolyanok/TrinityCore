@@ -1,0 +1,3 @@
+Checking without PCH: game/Entities/GameObject/GameObject.cpp
+Checking without PCH: scripts/ExilesReach/zone_exiles_reach.cpp
+PASS: actual changed translation units without PCH, warnings as errors
