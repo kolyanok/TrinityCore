@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "tdb": "1210.26091",
+  "masterUpdates": 104,
+  "sqlSha256": "3f13ad4af88432fc94ee456e9c04bf483f158b10a07548fc7215c00c3a618452",
+  "changedDifficultyRows": [
+    {
+      "entry": 156716,
+      "difficulty": 0,
+      "before": 0,
+      "after": 164826
+    },
+    {
+      "entry": 156716,
+      "difficulty": 1,
+      "before": 0,
+      "after": 164826
+    },
+    {
+      "entry": 165727,
+      "difficulty": 0,
+      "before": 0,
+      "after": 165727
+    },
+    {
+      "entry": 165727,
+      "difficulty": 1,
+      "before": 0,
+      "after": 165727
+    },
+    {
+      "entry": 165730,
+      "difficulty": 0,
+      "before": 0,
+      "after": 165730
+    },
+    {
+      "entry": 165730,
+      "difficulty": 1,
+      "before": 0,
+      "after": 165730
+    }
+  ],
+  "newLootRows": [
+    {
+      "Item": 5118,
+      "Entry": 165727,
+      "Chance": 100.0,
+      "Comment": "Plains Doe - Large Flat Tooth; provisional chance",
+      "GroupId": 0,
+      "ItemType": 0,
+      "LootMode": 1,
+      "MaxCount": 1,
+      "MinCount": 1,
+      "QuestRequired": 0
+    },
+    {
+      "Item": 5118,
+      "Entry": 165730,
+      "Chance": 0.0,
+      "Comment": "Plains Stag - Large Flat Tooth; provisional equal-choice group",
+      "GroupId": 1,
+      "ItemType": 0,
+      "LootMode": 1,
+      "MaxCount": 1,
+      "MinCount": 1,
+      "QuestRequired": 0
+    },
+    {
+      "Item": 5566,
+      "Entry": 165730,
+      "Chance": 0.0,
+      "Comment": "Plains Stag - Broken Antler; provisional equal-choice group",
+      "GroupId": 1,
+      "ItemType": 0,
+      "LootMode": 1,
+      "MaxCount": 1,
+      "MinCount": 1,
+      "QuestRequired": 0
+    }
+  ],
+  "existingBoarTable164826Unchanged": true,
+  "moneyAndOtherDifficultyFieldsUnchanged": true,
+  "unrelatedLootRowPreserved": true,
+  "repeatApplicationIdentical": true,
+  "rollbackRestoresBaseline": true,
+  "productionTouched": false,
+  "probabilityScope": "Existing TDB 55/45 for boar; proposed provisional guaranteed doe tooth and equal-choice stag group, not measured Retail chances.",
+  "gameplayTestOfThisFullProposal": false
+}
