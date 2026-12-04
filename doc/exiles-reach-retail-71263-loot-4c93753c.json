@@ -1,0 +1,2253 @@
+{
+  "schema_version": 1,
+  "kind": "captured_loot_relationships_not_drop_probabilities",
+  "client_build": 71263,
+  "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+  "tool_command": "wowquest --db <local-index> --json loot --capture 94",
+  "tool_mode": "read_only_lazy_indexed_offsets",
+  "source_summary": [
+    {
+      "source_kind": 8,
+      "entry": 150229,
+      "loot_responses": 6,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "item_observations": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "observations": 6
+        },
+        {
+          "item_id": 174793,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 150237,
+      "loot_responses": 4,
+      "responses_with_no_items": 2,
+      "observed_coin_amounts": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "item_observations": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "observations": 2
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 150238,
+      "loot_responses": 3,
+      "responses_with_no_items": 2,
+      "observed_coin_amounts": [
+        0,
+        6,
+        7
+      ],
+      "item_observations": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 151091,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        7
+      ],
+      "item_observations": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 152571,
+      "loot_responses": 1,
+      "responses_with_no_items": 1,
+      "observed_coin_amounts": [
+        2
+      ],
+      "item_observations": []
+    },
+    {
+      "source_kind": 8,
+      "entry": 152843,
+      "loot_responses": 2,
+      "responses_with_no_items": 1,
+      "observed_coin_amounts": [
+        3,
+        10
+      ],
+      "item_observations": [
+        {
+          "item_id": 174817,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 152998,
+      "loot_responses": 10,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "observations": 10
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 156676,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        8
+      ],
+      "item_observations": [
+        {
+          "item_id": 11847,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 174790,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 161130,
+      "loot_responses": 3,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 5118,
+          "quantity": 1,
+          "observations": 3
+        },
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "observations": 3
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 161131,
+      "loot_responses": 2,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 3301,
+          "quantity": 1,
+          "observations": 2
+        },
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "observations": 2
+        }
+      ]
+    },
+    {
+      "source_kind": 8,
+      "entry": 162817,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        6
+      ],
+      "item_observations": [
+        {
+          "item_id": 2651,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 176398,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 329918,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 169819,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 174805,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 329919,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 174813,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 175241,
+          "quantity": 4,
+          "observations": 1
+        },
+        {
+          "item_id": 175242,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 339769,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 174074,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 339770,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        2
+      ],
+      "item_observations": [
+        {
+          "item_id": 5368,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 5376,
+          "quantity": 1,
+          "observations": 1
+        },
+        {
+          "item_id": 174809,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 346277,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 175980,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    },
+    {
+      "source_kind": 11,
+      "entry": 346278,
+      "loot_responses": 1,
+      "responses_with_no_items": 0,
+      "observed_coin_amounts": [
+        0
+      ],
+      "item_observations": [
+        {
+          "item_id": 175981,
+          "quantity": 1,
+          "observations": 1
+        }
+      ]
+    }
+  ],
+  "exchanges": [
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 22550,
+      "elapsed_ms": 179555,
+      "payload_sha256": "cf984e0be91683f5ac76ab781730ba200efc3a1c0babbf8e7ff5b1936cd57033",
+      "record_offset": 1967734,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 3,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            22569
+          ],
+          "server_slot_removal_packets": [
+            22574
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 21541,
+        "elapsed_ms": 142810,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -374.1388854980469,
+          -2589.69970703125,
+          4.211207389831543
+        ],
+        "orientation": 5.196169853210449,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        22547
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        22577
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 22814,
+      "elapsed_ms": 190726,
+      "payload_sha256": "d02224ef8be137fdf19173a72ce441d4fad6d92b285b3d7277b910487771eb0e",
+      "record_offset": 1995118,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 1,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            22843
+          ],
+          "server_slot_removal_packets": [
+            22846
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 22482,
+        "elapsed_ms": 176716,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -311.34375,
+          -2583.973876953125,
+          14.449335098266602
+        ],
+        "orientation": 5.117147922515869,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        22809
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        22850
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 23057,
+      "elapsed_ms": 201024,
+      "payload_sha256": "7595210172a5c1c3abab8ac36faedeb9064679c1aad4176c1526ddf42cd904f9",
+      "record_offset": 2019588,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 3,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            23076
+          ],
+          "server_slot_removal_packets": [
+            23081
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 22482,
+        "elapsed_ms": 176716,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -311.0920104980469,
+          -2588.067626953125,
+          19.561969757080078
+        ],
+        "orientation": 4.8647141456604,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        23054
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        23083
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 23611,
+      "elapsed_ms": 215681,
+      "payload_sha256": "9514a38860e8f70968e14a015d71ed992ab75257af6e077a54c857ed03949872",
+      "record_offset": 2214230,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 2,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            23632
+          ],
+          "server_slot_removal_packets": [
+            23636
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 22482,
+        "elapsed_ms": 176716,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -318.8177185058594,
+          -2549.475830078125,
+          11.855473518371582
+        ],
+        "orientation": 5.750733375549316,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        23609
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        23639
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 23783,
+      "elapsed_ms": 223537,
+      "payload_sha256": "f5f1d239b649e6e607e95929f398bca79c75aa095605b9910b5f2093f24cb203",
+      "record_offset": 2234999,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 4,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            23817
+          ],
+          "server_slot_removal_packets": [
+            23822
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 22482,
+        "elapsed_ms": 176716,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -349.0885314941406,
+          -2528.013916015625,
+          8.684328079223633
+        ],
+        "orientation": 1.747589349746704,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        23777
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        23825
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150229,
+      "source_kind": 8,
+      "packet": 23965,
+      "elapsed_ms": 230485,
+      "payload_sha256": "7809fcbb59f644c6df461b59e3be9fe8fbd3d516c0602b0dfe98f35be305b02a",
+      "record_offset": 2254389,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 4,
+      "items": [
+        {
+          "item_id": 170549,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            24086
+          ],
+          "server_slot_removal_packets": [
+            24089
+          ]
+        },
+        {
+          "item_id": 174793,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            24103
+          ],
+          "server_slot_removal_packets": [
+            24107
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 22554,
+        "elapsed_ms": 179840,
+        "entry_id": 150229,
+        "map_id": 2175,
+        "position": [
+          -354.3055725097656,
+          -2499.73779296875,
+          9.672563552856445
+        ],
+        "orientation": 1.0215321779251099,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        23960
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        24109
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 161131,
+      "source_kind": 8,
+      "packet": 27260,
+      "elapsed_ms": 375401,
+      "payload_sha256": "25034c362b4ce2f7aab007714e8f3bfe5605ad72e855629053021a8ce97ba223",
+      "record_offset": 2963498,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            27274
+          ],
+          "server_slot_removal_packets": [
+            27282
+          ]
+        },
+        {
+          "item_id": 3301,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            27294
+          ],
+          "server_slot_removal_packets": [
+            27298
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 26581,
+        "elapsed_ms": 352334,
+        "entry_id": 161131,
+        "map_id": 2175,
+        "position": [
+          -171.122314453125,
+          -2490.947021484375,
+          18.085391998291016
+        ],
+        "orientation": 5.093764781951904,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        27253
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        27301
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 161131,
+      "source_kind": 8,
+      "packet": 27437,
+      "elapsed_ms": 380776,
+      "payload_sha256": "c50a9e61ba381aa8a93727a7b546557993d359fbc66ad75f612d6a88bd763cee",
+      "record_offset": 2983536,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            27454
+          ],
+          "server_slot_removal_packets": [
+            27459
+          ]
+        },
+        {
+          "item_id": 3301,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            27463
+          ],
+          "server_slot_removal_packets": [
+            27471
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 26952,
+        "elapsed_ms": 363244,
+        "entry_id": 161131,
+        "map_id": 2175,
+        "position": [
+          -145.47933959960938,
+          -2484.766845703125,
+          16.72832679748535
+        ],
+        "orientation": 2.7618110179901123,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        27427
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        27474
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 161130,
+      "source_kind": 8,
+      "packet": 27902,
+      "elapsed_ms": 387073,
+      "payload_sha256": "e4fd294553bc49da86c00a1672b98f87433b944f76a54c01c24cb063f8460e22",
+      "record_offset": 3156402,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            27910
+          ],
+          "server_slot_removal_packets": [
+            27916
+          ]
+        },
+        {
+          "item_id": 5118,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            27936
+          ],
+          "server_slot_removal_packets": [
+            27946
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 27073,
+        "elapsed_ms": 368897,
+        "entry_id": 161130,
+        "map_id": 2175,
+        "position": [
+          -113.99652862548828,
+          -2481.796875,
+          22.693174362182617
+        ],
+        "orientation": 3.931593894958496,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        27893
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        27949
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 339770,
+      "source_kind": 11,
+      "packet": 28218,
+      "elapsed_ms": 399000,
+      "payload_sha256": "640f12503bc78957df4fdede8029a3d2132b93cfcf9f60591af6d006babc1b9c",
+      "record_offset": 3189493,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 2,
+      "items": [
+        {
+          "item_id": 5368,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            28395
+          ],
+          "server_slot_removal_packets": [
+            28399
+          ]
+        },
+        {
+          "item_id": 5376,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            28368
+          ],
+          "server_slot_removal_packets": [
+            28370
+          ]
+        },
+        {
+          "item_id": 174809,
+          "quantity": 1,
+          "loot_list_id": 2,
+          "client_item_request_packets": [
+            28382
+          ],
+          "server_slot_removal_packets": [
+            28385
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 27122,
+        "elapsed_ms": 370510,
+        "entry_id": 339770,
+        "map_id": 2175,
+        "position": [
+          -108.31944274902344,
+          -2448.069580078125,
+          15.123478889465332
+        ],
+        "orientation": 3.8863365650177,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 28123,
+      "source_release_packets": [
+        28402
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 161130,
+      "source_kind": 8,
+      "packet": 28772,
+      "elapsed_ms": 419969,
+      "payload_sha256": "6c852c0cf638653628922f5fb0acb135abb4a32324a7eb07ecf3f600dd4cba62",
+      "record_offset": 3265292,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            28781
+          ],
+          "server_slot_removal_packets": [
+            28785
+          ]
+        },
+        {
+          "item_id": 5118,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            28796
+          ],
+          "server_slot_removal_packets": [
+            28799
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 27050,
+        "elapsed_ms": 367831,
+        "entry_id": 161130,
+        "map_id": 2175,
+        "position": [
+          -127.96527862548828,
+          -2497.02783203125,
+          24.583383560180664
+        ],
+        "orientation": 0.8043087124824524,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        28768
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        28802
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 161130,
+      "source_kind": 8,
+      "packet": 29091,
+      "elapsed_ms": 435697,
+      "payload_sha256": "277e620d6122602051b2fb7bcc04dfb51287947ac02701aa9eff57fecaebc03b",
+      "record_offset": 3307936,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174072,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            29109
+          ],
+          "server_slot_removal_packets": [
+            29115
+          ]
+        },
+        {
+          "item_id": 5118,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            29134
+          ],
+          "server_slot_removal_packets": [
+            29138
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 28364,
+        "elapsed_ms": 400659,
+        "entry_id": 161130,
+        "map_id": 2175,
+        "position": [
+          -178.67652893066406,
+          -2519.003173828125,
+          23.314685821533203
+        ],
+        "orientation": 6.195178031921387,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        29088
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        29141
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 339769,
+      "source_kind": 11,
+      "packet": 29741,
+      "elapsed_ms": 455828,
+      "payload_sha256": "a73c59444eb94561af10fbf26c781c05a5be43cf1f6627c6a9ac48f87b9d4df6",
+      "record_offset": 3507516,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 174074,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            29749
+          ],
+          "server_slot_removal_packets": [
+            29756
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 28946,
+        "elapsed_ms": 430169,
+        "entry_id": 339769,
+        "map_id": 2175,
+        "position": [
+          -247.7777862548828,
+          -2490.82470703125,
+          18.061100006103516
+        ],
+        "orientation": 2.260223865509033,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 29720,
+      "source_release_packets": [
+        29762
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150237,
+      "source_kind": 8,
+      "packet": 32221,
+      "elapsed_ms": 557554,
+      "payload_sha256": "31f4e42471bd1317f252ffad265e9863903e44eefd928b89101eede24a8c92b3",
+      "record_offset": 3921502,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 2,
+      "items": [],
+      "source_create": {
+        "packet_number": 30384,
+        "elapsed_ms": 492628,
+        "entry_id": 150237,
+        "map_id": 2175,
+        "position": [
+          -89.24983215332031,
+          -2623.6123046875,
+          59.30754470825195
+        ],
+        "orientation": 5.994647979736328,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        32218
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        32230
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150237,
+      "source_kind": 8,
+      "packet": 32903,
+      "elapsed_ms": 568733,
+      "payload_sha256": "a51e44e2f76c6da273c356347d07c35f88e15d1cf8af3a1758d164ae48b0bbd8",
+      "record_offset": 4247954,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 4,
+      "items": [],
+      "source_create": {
+        "packet_number": 32179,
+        "elapsed_ms": 555210,
+        "entry_id": 150237,
+        "map_id": 2175,
+        "position": [
+          -15.3125,
+          -2649.703125,
+          57.024513244628906
+        ],
+        "orientation": 6.269787311553955,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        32901
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        32918
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150238,
+      "source_kind": 8,
+      "packet": 33121,
+      "elapsed_ms": 574660,
+      "payload_sha256": "69b6a9d88971d593fe0bee3bf60597a8a8330a3def29eaf379049655c2b1bb06",
+      "record_offset": 4275788,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 6,
+      "items": [],
+      "source_create": {
+        "packet_number": 32202,
+        "elapsed_ms": 556383,
+        "entry_id": 150238,
+        "map_id": 2175,
+        "position": [
+          0.9652777910232544,
+          -2618.072998046875,
+          56.09575271606445
+        ],
+        "orientation": 5.63545560836792,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        33118
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        33140
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150238,
+      "source_kind": 8,
+      "packet": 33495,
+      "elapsed_ms": 598208,
+      "payload_sha256": "5fa48572bf35ee319ddb14b7073dfa41e8911e2b72669c99d064f6b57945fbbf",
+      "record_offset": 4322240,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 7,
+      "items": [],
+      "source_create": {
+        "packet_number": 32220,
+        "elapsed_ms": 557421,
+        "entry_id": 150238,
+        "map_id": 2175,
+        "position": [
+          -8.362847328186035,
+          -2585.098876953125,
+          58.76477813720703
+        ],
+        "orientation": 0.47162771224975586,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        33493
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        33511
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150238,
+      "source_kind": 8,
+      "packet": 33687,
+      "elapsed_ms": 606064,
+      "payload_sha256": "5f35af1d213f6c4cf24e5bfe37786c86373c761de7e607b770a91a920d4a6e22",
+      "record_offset": 4343197,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            33694
+          ],
+          "server_slot_removal_packets": [
+            33700
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 33470,
+        "elapsed_ms": 597217,
+        "entry_id": 150238,
+        "map_id": 2175,
+        "position": [
+          -36.16666793823242,
+          -2621.979248046875,
+          53.6887092590332
+        ],
+        "orientation": 0.3240598440170288,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        33685
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        33702
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 156676,
+      "source_kind": 8,
+      "packet": 34572,
+      "elapsed_ms": 631406,
+      "payload_sha256": "f742ec5ca365ed9e31d455fdb402dbe624df884182d42e63f9b23d82ea06b15a",
+      "record_offset": 4568099,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 8,
+      "items": [
+        {
+          "item_id": 11847,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            34592
+          ],
+          "server_slot_removal_packets": [
+            34596
+          ]
+        },
+        {
+          "item_id": 174790,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            34618
+          ],
+          "server_slot_removal_packets": [
+            34620
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 33895,
+        "elapsed_ms": 617234,
+        "entry_id": 156676,
+        "map_id": 2175,
+        "position": [
+          81.03819274902344,
+          -2561.204833984375,
+          66.42070007324219
+        ],
+        "orientation": 5.661624431610107,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        34567
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        34639
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150237,
+      "source_kind": 8,
+      "packet": 34830,
+      "elapsed_ms": 639617,
+      "payload_sha256": "65f2eb3317c98d84703868e14c7b462352d35bbef4ca2e985f85974ba5087059",
+      "record_offset": 4593302,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 3,
+      "items": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            34865
+          ],
+          "server_slot_removal_packets": [
+            34878
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 34224,
+        "elapsed_ms": 624718,
+        "entry_id": 150237,
+        "map_id": 2175,
+        "position": [
+          102.01040649414062,
+          -2576.5625,
+          64.214111328125
+        ],
+        "orientation": 3.314525604248047,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        34827
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        34882
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 150237,
+      "source_kind": 8,
+      "packet": 34831,
+      "elapsed_ms": 639617,
+      "payload_sha256": "a47dacbf9ef1295b7b3b9609ea4a5195e756eaf7927e0209f940a3d5e04740a7",
+      "record_offset": 4593384,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 8,
+      "items": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            34865
+          ],
+          "server_slot_removal_packets": [
+            34879
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 34224,
+        "elapsed_ms": 624718,
+        "entry_id": 150237,
+        "map_id": 2175,
+        "position": [
+          99.30728912353516,
+          -2575.098876953125,
+          65.108642578125
+        ],
+        "orientation": 4.0687336921691895,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        34884
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 151091,
+      "source_kind": 8,
+      "packet": 35233,
+      "elapsed_ms": 656790,
+      "payload_sha256": "0e63d7c79fa3337cea7f6f65749fa92131279eea3e7bdf19d6ce656945833d65",
+      "record_offset": 4655308,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 7,
+      "items": [
+        {
+          "item_id": 771,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            35274
+          ],
+          "server_slot_removal_packets": [
+            35281
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 34926,
+        "elapsed_ms": 643812,
+        "entry_id": 151091,
+        "map_id": 2175,
+        "position": [
+          12.557291984558105,
+          -2508.960205078125,
+          73.38111877441406
+        ],
+        "orientation": 5.565240383148193,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        35223
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        35283
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 329918,
+      "source_kind": 11,
+      "packet": 39662,
+      "elapsed_ms": 827514,
+      "payload_sha256": "973a85c7edaba1291af3a3c75067d3fdbd248ce6c917a5fc997f841d17c8b570",
+      "record_offset": 6063786,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 169819,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            39807
+          ],
+          "server_slot_removal_packets": [
+            39816
+          ]
+        },
+        {
+          "item_id": 174805,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            39779
+          ],
+          "server_slot_removal_packets": [
+            39786
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 37767,
+        "elapsed_ms": 760775,
+        "entry_id": 329918,
+        "map_id": 2175,
+        "position": [
+          97.05902862548828,
+          -2497.2744140625,
+          95.8364028930664
+        ],
+        "orientation": 2.089355945587158,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 39636,
+      "source_release_packets": [
+        39819
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 162817,
+      "source_kind": 8,
+      "packet": 41943,
+      "elapsed_ms": 911202,
+      "payload_sha256": "794b62b6b474f70abe66e5e6106632170caff0de0ec005369b9c1a4d938d7270",
+      "record_offset": 6746494,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 6,
+      "items": [
+        {
+          "item_id": 176398,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            41955
+          ],
+          "server_slot_removal_packets": [
+            41957
+          ]
+        },
+        {
+          "item_id": 2651,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            41986
+          ],
+          "server_slot_removal_packets": [
+            41990
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 41304,
+        "elapsed_ms": 882081,
+        "entry_id": 162817,
+        "map_id": 2175,
+        "position": [
+          243.55555725097656,
+          -2242.91845703125,
+          83.880859375
+        ],
+        "orientation": 4.568349838256836,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        41939
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        41992
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 53930,
+      "elapsed_ms": 1367952,
+      "payload_sha256": "4750678f366a62821e3441a06cd0ac3964550e73556c778d5584fef399ffe37b",
+      "record_offset": 9371391,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            53940
+          ],
+          "server_slot_removal_packets": [
+            53944
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 52974,
+        "elapsed_ms": 1339022,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          552.5642700195312,
+          -2515.26220703125,
+          154.17718505859375
+        ],
+        "orientation": 0.8161933422088623,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        53925
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        53947
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 53931,
+      "elapsed_ms": 1367952,
+      "payload_sha256": "8ccb0adc78cc8209da5ef66a7ed9357a68024ed797229217b79320bb0162daaf",
+      "record_offset": 9371472,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            53940
+          ],
+          "server_slot_removal_packets": [
+            53945
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 52974,
+        "elapsed_ms": 1339022,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          555.5382080078125,
+          -2513.9931640625,
+          154.1770782470703
+        ],
+        "orientation": 3.1469414234161377,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        53949
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 54221,
+      "elapsed_ms": 1379582,
+      "payload_sha256": "378aca48232306cdf9bfbf6003ddafa456ffa16b99b49b4f0f54c7fda413d20e",
+      "record_offset": 9402274,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            54234
+          ],
+          "server_slot_removal_packets": [
+            54237
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 53806,
+        "elapsed_ms": 1362736,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          527.4791870117188,
+          -2561.755126953125,
+          157.62063598632812
+        ],
+        "orientation": 1.3649659156799316,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        54217
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        54241
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 54222,
+      "elapsed_ms": 1379582,
+      "payload_sha256": "542ae11fe427d146b0c2fff4c7b52a094b5b8f087ca4506058fa44fda12b5e2e",
+      "record_offset": 9402355,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            54234
+          ],
+          "server_slot_removal_packets": [
+            54238
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 53806,
+        "elapsed_ms": 1362736,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          531.1423950195312,
+          -2561.829833984375,
+          157.5560302734375
+        ],
+        "orientation": 4.268599033355713,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        54243
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152843,
+      "source_kind": 8,
+      "packet": 54534,
+      "elapsed_ms": 1393725,
+      "payload_sha256": "a521dae8b234ae65c7bd391a14f403015e8e640c84766bad2fefd26559b81096",
+      "record_offset": 9432306,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 3,
+      "items": [],
+      "source_create": {
+        "packet_number": 54356,
+        "elapsed_ms": 1385230,
+        "entry_id": 152843,
+        "map_id": 2175,
+        "position": [
+          505.6190185546875,
+          -2589.247314453125,
+          156.53602600097656
+        ],
+        "orientation": 3.030714988708496,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        54530
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        54663
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152843,
+      "source_kind": 8,
+      "packet": 54538,
+      "elapsed_ms": 1393725,
+      "payload_sha256": "3257dfca193ed9a2e85a8f49dbd1697ef674379f0d62677639a54323f6fe7a9f",
+      "record_offset": 9432572,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 10,
+      "items": [
+        {
+          "item_id": 174817,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            54672
+          ],
+          "server_slot_removal_packets": [
+            54675
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 53923,
+        "elapsed_ms": 1367601,
+        "entry_id": 152843,
+        "map_id": 2175,
+        "position": [
+          498.3611145019531,
+          -2588.5625,
+          155.45668029785156
+        ],
+        "orientation": 0.08620189130306244,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        54677
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 329919,
+      "source_kind": 11,
+      "packet": 55235,
+      "elapsed_ms": 1413255,
+      "payload_sha256": "37c6dcbbe5b01275289bdc1d8fe58300c1ef964ea2371a1a201f270a2b8db65e",
+      "record_offset": 9626694,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 175241,
+          "quantity": 4,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            55401
+          ],
+          "server_slot_removal_packets": [
+            55405
+          ]
+        },
+        {
+          "item_id": 175242,
+          "quantity": 1,
+          "loot_list_id": 1,
+          "client_item_request_packets": [
+            55346
+          ],
+          "server_slot_removal_packets": [
+            55350
+          ]
+        },
+        {
+          "item_id": 174813,
+          "quantity": 1,
+          "loot_list_id": 2,
+          "client_item_request_packets": [
+            55374
+          ],
+          "server_slot_removal_packets": [
+            55376
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 54781,
+        "elapsed_ms": 1401429,
+        "entry_id": 329919,
+        "map_id": 2175,
+        "position": [
+          585.4617919921875,
+          -2524.276123046875,
+          157.1179656982422
+        ],
+        "orientation": 0.6474065184593201,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 55223,
+      "source_release_packets": [
+        55407
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 55564,
+      "elapsed_ms": 1420448,
+      "payload_sha256": "93170b3c8407b8b3708536a1ca58e0e91399adf1bad1db69de36360297c21cd5",
+      "record_offset": 9653001,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            55569
+          ],
+          "server_slot_removal_packets": [
+            55574
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55044,
+        "elapsed_ms": 1405083,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          555.5382080078125,
+          -2513.9931640625,
+          154.1770782470703
+        ],
+        "orientation": 3.1469414234161377,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        55557
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        55578
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 55565,
+      "elapsed_ms": 1420448,
+      "payload_sha256": "18ff8bf72c9b0c122cd2de3695e7236f283934bbe80276c6b7f40f2b0f0d17f4",
+      "record_offset": 9653082,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            55569
+          ],
+          "server_slot_removal_packets": [
+            55575
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55044,
+        "elapsed_ms": 1405083,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          552.5642700195312,
+          -2515.26220703125,
+          154.17718505859375
+        ],
+        "orientation": 0.8161933422088623,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        55580
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 55760,
+      "elapsed_ms": 1428790,
+      "payload_sha256": "038da0dd6a8f374c61c4eeb463d64f9af3760eaed73131371d8c17a38dd9509c",
+      "record_offset": 9676911,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            55765
+          ],
+          "server_slot_removal_packets": [
+            55770
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55180,
+        "elapsed_ms": 1408753,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          535.4548950195312,
+          -2471.80029296875,
+          153.322509765625
+        ],
+        "orientation": 3.1469414234161377,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        55754
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        55774
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 55761,
+      "elapsed_ms": 1428790,
+      "payload_sha256": "8d1f927853362d1c420e6075527ce2584c3f1c36d2797190b360a7842d00b568",
+      "record_offset": 9676992,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            55765
+          ],
+          "server_slot_removal_packets": [
+            55771
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55180,
+        "elapsed_ms": 1408753,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          532.4791870117188,
+          -2473.067626953125,
+          152.8841094970703
+        ],
+        "orientation": 0.8161933422088623,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        55776
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152571,
+      "source_kind": 8,
+      "packet": 55962,
+      "elapsed_ms": 1439505,
+      "payload_sha256": "f9c312112ad8f5119700a70590226828b8c6eb1f298d4c19945a95e869106c1a",
+      "record_offset": 9715728,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 2,
+      "items": [],
+      "source_create": {
+        "packet_number": 55669,
+        "elapsed_ms": 1425529,
+        "entry_id": 152571,
+        "map_id": 2175,
+        "position": [
+          474.5173645019531,
+          -2444.35595703125,
+          153.1246337890625
+        ],
+        "orientation": 0.9436287879943848,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        55960
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        55985
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 58083,
+      "elapsed_ms": 1510645,
+      "payload_sha256": "3ff9f442c2bc55b2aee860bef13b384277168ccfc2ca71ab7af5de43eb53b0c3",
+      "record_offset": 10104532,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            58099
+          ],
+          "server_slot_removal_packets": [
+            58105
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55742,
+        "elapsed_ms": 1427989,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          463.5329895019531,
+          -2409.484375,
+          146.1727752685547
+        ],
+        "orientation": 0.1487189084291458,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [
+        58078
+      ],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        58108
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 152998,
+      "source_kind": 8,
+      "packet": 58084,
+      "elapsed_ms": 1510645,
+      "payload_sha256": "aad8a1f678274c32ebe286ec26efac362bba8915a693c42018049fdbb1058b6a",
+      "record_offset": 10104614,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 14,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 3299,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            58099
+          ],
+          "server_slot_removal_packets": [
+            58106
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 55742,
+        "elapsed_ms": 1427989,
+        "entry_id": 152998,
+        "map_id": 2175,
+        "position": [
+          466.13714599609375,
+          -2408.578125,
+          146.1223602294922
+        ],
+        "orientation": 3.6766109466552734,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": null,
+      "source_release_packets": [
+        58110
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 346278,
+      "source_kind": 11,
+      "packet": 60689,
+      "elapsed_ms": 1605863,
+      "payload_sha256": "130e71749d914765b378f82b7d9d36a31eddb3c52c7867784a939d3ff364bb73",
+      "record_offset": 10745503,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 175981,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            60699
+          ],
+          "server_slot_removal_packets": [
+            60710
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 60482,
+        "elapsed_ms": 1593808,
+        "entry_id": 346278,
+        "map_id": 2175,
+        "position": [
+          238.1770782470703,
+          -2285.484375,
+          80.8958511352539
+        ],
+        "orientation": 3.9419426918029785,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 60662,
+      "source_release_packets": [
+        60716
+      ]
+    },
+    {
+      "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "source_entry": 346277,
+      "source_kind": 11,
+      "packet": 60853,
+      "elapsed_ms": 1613979,
+      "payload_sha256": "af67aac60b6bda0a3620da54e80b0fa28ff868838b5bf24e53efad59551c7db4",
+      "record_offset": 10796405,
+      "failure_reason_raw": 17,
+      "acquire_reason_raw": 9,
+      "acquired": true,
+      "coins": 0,
+      "items": [
+        {
+          "item_id": 175980,
+          "quantity": 1,
+          "loot_list_id": 0,
+          "client_item_request_packets": [
+            60861
+          ],
+          "server_slot_removal_packets": [
+            60865
+          ]
+        }
+      ],
+      "source_create": {
+        "packet_number": 60482,
+        "elapsed_ms": 1593808,
+        "entry_id": 346277,
+        "map_id": 2175,
+        "position": [
+          270.03125,
+          -2270.9931640625,
+          80.87531280517578
+        ],
+        "orientation": 4.715575218200684,
+        "position_coordinate_space": "world_map_unknown"
+      },
+      "exact_source_unit_request_packets": [],
+      "nearby_exact_object_use_packet": 60838,
+      "source_release_packets": [
+        60869
+      ]
+    }
+  ],
+  "validation": {
+    "decoded_packets": 195,
+    "decoded_type_counts": {
+      "LOOT_UNIT_REQUEST": 27,
+      "LOOT_RESPONSE": 40,
+      "LOOT_ITEM_REQUEST": 41,
+      "LOOT_REMOVED": 47,
+      "LOOT_RELEASE_REQUEST": 40
+    },
+    "errors": 0,
+    "orphans": 0,
+    "responses": 40,
+    "source_creates_matched": 40,
+    "observed_item_slots": 47,
+    "item_slots_with_client_request_and_server_removal": 47,
+    "index_writes_performed": false,
+    "index_reingest_required": false
+  },
+  "limits": [
+    "ItemID, quantity, source and packet/slot relations are direct observations. A sample is not a guaranteed drop, loot-table probability or complete pool.",
+    "Response counts include only observed opened loot windows, not all killed or eligible creatures. Empty/unopened/unrecorded corpses and conditional/personal rules prevent probability estimates.",
+    "Client requests plus server slot removals establish the recorded exchange, not an independent inventory transaction proof.",
+    "CREATE map/position/orientation are recorded observations, not proof of permanent spawn, phase, respawn time or universal visibility.",
+    "Native loot-template probabilities, groups, references and item/quest/class conditions must be inspected before producing a migration. Ordinary single-sample drops are not assigned100percent.",
+    "Raw FailureReason17 accompanies nonempty acquired responses; stale enum labels are not applied. The disputed final flag remains raw in the tool.",
+    "No player/actor identity keys, player names, local paths, raw capture bytes or local runtime state are included."
+  ],
+  "references": {
+    "binding_basis": "capture_validated_reference_layout_and_owner_loot_slot_ids",
+    "schema_reference": "WPP62422dd148baffa340725acc952f136c3a8078a8 V12 LootHandler; TC2ce3ec2216f642850f1aa6c9a7a93c99f07666e9 LootPackets.cpp/ItemPacketsCommon.cpp"
+  }
+}
