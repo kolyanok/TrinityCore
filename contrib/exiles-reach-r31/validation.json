@@ -21,7 +21,7 @@
   "racial_checks": 170,
   "polygon_checks": 67,
   "client_retest_performed": false,
-  "local_full_linux_build": "in progress",
+  "local_full_linux_build": "passed",
   "current_upstream_ci": "pending",
   "runtime_source_sha256": "000d3110e3bba203eff4e0f4d454c65841e17f7886caecbfae5909b1b5098788",
   "live_quest_poi_exact_match": true,
@@ -35,5 +35,6 @@
     "server_role_stats_ai_and_credit": "unchanged",
     "first_create": "Configure inInitializeAI beforevisibility CREATE; IsSummonedBy validates/fallsback",
     "view_api": "New setter changes onlyvisibleentry/display andforcesfieldnotification; privateAI separatelyupdatesdisplay/native"
-  }
+  },
+  "runtime_and_upstream_new_functions_identical": true
 }
