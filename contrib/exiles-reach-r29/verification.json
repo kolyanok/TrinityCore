@@ -1,0 +1,122 @@
+{
+  "base_commit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "harpy_previous_pr_head": "ad2870dfefea7e4d1b96489a78d9a2104d334d5e",
+  "submitted_source_sha256": {
+    "harpy": "85579e81964204f2d4353d8a9b544447cfd3b8919d8a6d04d5ac744bed0a099a",
+    "hunter": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf"
+  },
+  "native_syntax_checks": [
+    {
+      "topic": "harpy-update",
+      "source_sha256": "85579e81964204f2d4353d8a9b544447cfd3b8919d8a6d04d5ac744bed0a099a",
+      "passed": true,
+      "compiler_mode": "C++23 syntax-only Werror, no PCH",
+      "headers": "Genuine headers from the corresponding isolated submitted repository",
+      "source_unchanged_after_check": true
+    },
+    {
+      "topic": "hunter",
+      "source_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+      "passed": true,
+      "compiler_mode": "C++23 syntax-only Werror, no PCH",
+      "headers": "Genuine headers from the corresponding isolated submitted repository",
+      "source_unchanged_after_check": true
+    }
+  ],
+  "actual_submitted_code_fixtures": [
+    {
+      "name": "harpy-group",
+      "cases": 42,
+      "passed": true,
+      "source_sha256": "85579e81964204f2d4353d8a9b544447cfd3b8919d8a6d04d5ac744bed0a099a",
+      "extracted_fragment_sha256": "7f87a8c75d2e6c49a47fb415cb9281bba4a4afabdd699647836e06966e908113"
+    },
+    {
+      "name": "hunter-timing",
+      "cases": 10,
+      "passed": true,
+      "source_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+      "extracted_fragment_sha256": "549e2126f524c5ab578206daf4a1640550b0522dcb38cc8de74ad708db0dd1f3"
+    },
+    {
+      "name": "hunter-content-helper",
+      "cases": 7,
+      "passed": true,
+      "source_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+      "extracted_fragment_sha256": "3c64d77244d45363d6259327439f07f3f53d798805c0329f17ad94eaa342f97d"
+    },
+    {
+      "name": "meredy-quest-bound",
+      "cases": 15,
+      "passed": true,
+      "source_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+      "extracted_fragment_sha256": "467805d3aeca7cd7b7aeef9eb10732236d99057061f7ca214c8c380835a40879"
+    }
+  ],
+  "total_actual_code_cases": 74,
+  "coverage": [
+    "Three actor ownership/rollback/abort/relog/duplicate and old mode1/2 preservation; arbitrary database GUID independence.",
+    "Locale content duration, missing/partial duration, create/start failure, and cleanup-duration exclusion.",
+    "Arrival/audio ordering; native wall-clock versus same-tick EventMap coarse diff; delayed updates, watchdog and32-bit clock wrap.",
+    "Native quest-bound item counter and bagless grant; callback guards, duplicate prevention, cast/grant failure, conversation start failure and actual selected actor binding.",
+    "Owner-bound camp12117 arrival, native two-actor binding, proximity and role guards, pending/spoken relog receipts, rollback/retry and stale-attempt isolation."
+  ],
+  "clock_negative_control": {
+    "pre_wall_guard_regression_reproduced": true,
+    "incoming_eventmap_diff_ms": 9000,
+    "native_wall_time_elapsed_ms": 0,
+    "unsafe_next_conversation_count": 1,
+    "safe_next_conversation_count": 0
+  },
+  "native_item_grant_fixture": "The exact source-extracted native ItemAddedQuestCheck and StoreNewItem quest-bound prefix match Player.cpp in the submitted Hunter repository; objective/storage APIs around them are instrumented.",
+  "separate_validation_scope": "Native link results, when included, come from separate standalone integration build records and are bound to the same submitted source hash. Pristine MySQL migration records are tracked separately.",
+  "latest_voice_client_retest_performed": false,
+  "privacy": "No raw captures, player identifiers, personal names, network addresses, private filesystem paths, runtime images, deployment receipts or reset records are included.",
+  "standalone_full_builds": [
+    {
+      "topic": "harpy-update",
+      "status": "passed",
+      "base_head": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "candidate_sha256": "85579e81964204f2d4353d8a9b544447cfd3b8919d8a6d04d5ac744bed0a099a",
+      "baseline_verified": true,
+      "upstream_source_files_verified": 2316,
+      "no_pch_werror_passed": true,
+      "full_worldserver_link": true
+    },
+    {
+      "topic": "hunter",
+      "status": "passed",
+      "base_head": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "candidate_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+      "baseline_verified": true,
+      "upstream_source_files_verified": 2316,
+      "no_pch_werror_passed": true,
+      "full_worldserver_link": true,
+      "validation_method": "Verified standalone baseline build followed by no-PCH Werror and full target relink after the trap-release-only source change"
+    }
+  ],
+  "additional_trap_release_cases": {
+    "baseline_negative_control": 12,
+    "submitted_candidate": 12
+  },
+  "latest_arrival_client_retest_performed": false,
+  "native_sql_evidence": {
+    "file": "native-sql.json",
+    "sha256": "ac74bf39e0e3bc864bc7b26ffe8ab46e8b3e46cf8902981af98f10c30687e5e3",
+    "status": "passed",
+    "tdb_version": "1210.26091",
+    "exact_master_update_hashes_verified": true,
+    "master_updates_verified": 104,
+    "persistent_base_tables": 248,
+    "derived_views": 3,
+    "migration_sha256": [
+      "d42d0f1d1cfbc3ca749b3240051d6ec09cd671384d761c4faee3d02dc276266f",
+      "1647dedbd0ea1fb10122c829e6db85929ae109820eb571e9ad7e52e670e06413"
+    ],
+    "validated_input_sha256": [
+      "90d27d055de441d804d8c201c597b13eb8af1d11a71470dd2fcc5f20bd57fed1",
+      "4917f3477b285df65ed1b5e65c7f173740686a97cc1971d67307ca72023d39b6",
+      "1647dedbd0ea1fb10122c829e6db85929ae109820eb571e9ad7e52e670e06413"
+    ]
+  }
+}

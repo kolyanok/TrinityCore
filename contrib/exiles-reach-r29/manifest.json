@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+  "files": [
+    {
+      "file": "camp-arrival.json",
+      "sha256": "e4ef473176d519ecdaa6f1beca533f06d83410ab63d4a0cc10a976df823c3260",
+      "bytes": 4703
+    },
+    {
+      "file": "hunter-quests.json",
+      "sha256": "61914385b74bb6229ce4a312759d7e34ba6eda58cc7b34506333d55f686d3714",
+      "bytes": 7100
+    },
+    {
+      "file": "limits.txt",
+      "sha256": "996815779d219b5fe62bc0907f017b85defd4faaee6099447667a18d37fac576",
+      "bytes": 772
+    },
+    {
+      "file": "native-sql.json",
+      "sha256": "ac74bf39e0e3bc864bc7b26ffe8ab46e8b3e46cf8902981af98f10c30687e5e3",
+      "bytes": 5694
+    },
+    {
+      "file": "quest-55882.json",
+      "sha256": "58920a594ad8cf95db26902dfc3643533149cff466048e0b85815c1134d59e20",
+      "bytes": 7216
+    },
+    {
+      "file": "trap-release.json",
+      "sha256": "5b886d9e02c26db5bf433d86dad1ff40460e7d5903bb63c1ec7175ecd72430b8",
+      "bytes": 1656
+    },
+    {
+      "file": "unit-emote-state.json",
+      "sha256": "3aaf8e42817caf9c2c31113a8267f6bd5b4b4965ff544c30350b68d1151d50da",
+      "bytes": 744
+    },
+    {
+      "file": "verification.json",
+      "sha256": "be6baa47f49cc5b368ecebd989ac14eb5c6ed45ef3f799519c95f37e8640d0ea",
+      "bytes": 5812
+    }
+  ],
+  "sanitization": "Explicit public-field whitelist and local path/network/identity-key scan; no original private report is copied wholesale."
+}

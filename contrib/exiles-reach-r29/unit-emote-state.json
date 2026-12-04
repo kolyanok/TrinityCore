@@ -1,0 +1,15 @@
+{
+  "build": 71263,
+  "field_name": "UnitData.EmoteState",
+  "field_index": 85,
+  "wire_type": "int32",
+  "semantic_status": "verified",
+  "profile": "retail-71263-unit-emote-runtime-v2",
+  "verified_sources": [
+    "unit_values_update",
+    "unit_create_snapshot"
+  ],
+  "curated_profile_sha256": "86a7dfce1d3dcd4b59d54fa1f23fb2ef6004d3c3ca07aa9b804a019068eb18a2",
+  "verification_scope": "The frozen runtime CREATE/UPDATE reader, common storage and persistent Emotes consumer establish UnitData.EmoteState identity. This field is no longer a candidate mapping.",
+  "limits": "This is not a complete UnitData schema. No assembly dumps, client binaries, runtime images, memory extracts or private paths are included in this public evidence."
+}

@@ -1,0 +1,255 @@
+{
+  "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+  "client_build": 71263,
+  "capture_locale": "ruRU",
+  "map_id": 2175,
+  "quest_id": 55882,
+  "public_npc_entries": [
+    156859,
+    156860,
+    156882,
+    245394
+  ],
+  "prerequisite_quests": [
+    55763,
+    55764,
+    55881
+  ],
+  "observations": {
+    "accept": {
+      "packet": 10123,
+      "elapsed_ms": 49575,
+      "giver_entry": 156859
+    },
+    "personal_replacements": {
+      "packet": 10143,
+      "elapsed_ms": 49916,
+      "matched_original_replacement_pairs": 3,
+      "replace_active": true,
+      "stop_animation_kits": true,
+      "identity_values_omitted": true
+    },
+    "greeting": {
+      "audio_packet": 10172,
+      "text_packet": 10176,
+      "broadcast_text_id": 178864,
+      "sound_kit_id": 153036,
+      "speaker_entry": 156859
+    },
+    "turn_in_offer": {
+      "packet": 11190,
+      "giver_entry": 245394
+    },
+    "actors": [
+      {
+        "entry": 156859,
+        "create_packet": 10143,
+        "create_ms": 49916,
+        "initial_position": [
+          392.4947814941406,
+          -2440.421875,
+          125.57857513427734
+        ],
+        "orientation": 5.319563388824463,
+        "spline_commands": [
+          {
+            "packet": 10495,
+            "offset_ms_from_create": 6862,
+            "duration_ms": 3300,
+            "point_count": 17,
+            "start": [
+              392.4947814941406,
+              -2440.421875,
+              125.57857513427734
+            ],
+            "end": [
+              383.283203125,
+              -2417.892578125,
+              117.46854400634766
+            ]
+          },
+          {
+            "packet": 10537,
+            "offset_ms_from_create": 9267,
+            "duration_ms": 2687,
+            "point_count": 18,
+            "start": [
+              384.825439453125,
+              -2424.52685546875,
+              119.39393615722656
+            ],
+            "end": [
+              377.9132080078125,
+              -2405.210205078125,
+              113.77869415283203
+            ]
+          }
+        ],
+        "visibility_removal": [
+          {
+            "packet": 10557,
+            "offset_ms_from_create": 11277,
+            "wire_label": "destroyed"
+          }
+        ]
+      },
+      {
+        "entry": 156860,
+        "create_packet": 10143,
+        "create_ms": 49916,
+        "initial_position": [
+          390.8680725097656,
+          -2443.600830078125,
+          125.14767456054688
+        ],
+        "orientation": 0.4484108090400696,
+        "spline_commands": [
+          {
+            "packet": 10488,
+            "offset_ms_from_create": 6048,
+            "duration_ms": 2478,
+            "point_count": 14,
+            "start": [
+              390.8680725097656,
+              -2443.600830078125,
+              125.14767456054688
+            ],
+            "end": [
+              378.3923645019531,
+              -2429.56591796875,
+              119.35984802246094
+            ]
+          },
+          {
+            "packet": 10503,
+            "offset_ms_from_create": 7231,
+            "duration_ms": 2983,
+            "point_count": 17,
+            "start": [
+              384.9009094238281,
+              -2436.880615234375,
+              121.82840728759766
+            ],
+            "end": [
+              374.3836975097656,
+              -2416.901123046875,
+              116.42041015625
+            ]
+          },
+          {
+            "packet": 10521,
+            "offset_ms_from_create": 8463,
+            "duration_ms": 3895,
+            "point_count": 20,
+            "start": [
+              378.7585144042969,
+              -2429.966552734375,
+              119.37799835205078
+            ],
+            "end": [
+              370.08160400390625,
+              -2401.03125,
+              112.59297943115234
+            ]
+          }
+        ],
+        "visibility_removal": [
+          {
+            "packet": 10561,
+            "offset_ms_from_create": 11716,
+            "wire_label": "destroyed"
+          }
+        ]
+      },
+      {
+        "entry": 156882,
+        "create_packet": 10143,
+        "create_ms": 49916,
+        "initial_position": [
+          393.21875,
+          -2442.9306640625,
+          125.99678039550781
+        ],
+        "orientation": 2.787691593170166,
+        "spline_commands": [
+          {
+            "packet": 10489,
+            "offset_ms_from_create": 6048,
+            "duration_ms": 2250,
+            "point_count": 12,
+            "start": [
+              393.21875,
+              -2442.9306640625,
+              125.99678039550781
+            ],
+            "end": [
+              382.5399475097656,
+              -2429.979248046875,
+              120.07771301269531
+            ]
+          },
+          {
+            "packet": 10504,
+            "offset_ms_from_create": 7231,
+            "duration_ms": 2849,
+            "point_count": 18,
+            "start": [
+              387.6015625,
+              -2436.12548828125,
+              122.43949127197266
+            ],
+            "end": [
+              378.0729064941406,
+              -2416.8369140625,
+              116.49823760986328
+            ]
+          },
+          {
+            "packet": 10522,
+            "offset_ms_from_create": 8463,
+            "duration_ms": 3530,
+            "point_count": 23,
+            "start": [
+              382.1641540527344,
+              -2428.87646484375,
+              119.5677490234375
+            ],
+            "end": [
+              373.8732604980469,
+              -2402.859375,
+              112.99127197265625
+            ]
+          }
+        ],
+        "visibility_removal": [
+          {
+            "packet": 10557,
+            "offset_ms_from_create": 11277,
+            "wire_label": "destroyed"
+          }
+        ]
+      }
+    ],
+    "spline_command_count": 8,
+    "path_point_count": 139
+  },
+  "implementation_policy": [
+    "Use three owner-specific personal replacements and separate captured spline schedules; do not fabricate a complete escort to camp.",
+    "Create the whole group before starting any actor and roll back partial creation failures.",
+    "Use owner/attempt guards and bounded cleanup matching the recorded visibility windows. Removal messages do not prove Retail server despawn causes.",
+    "Keep the greeting on entry156859 only. Do not synthesize nearby ambient ritual casts as quest actions.",
+    "Require all three preceding quests to be rewarded before offering55882.",
+    "Hide the static Meredy stage after55882 is taken with an AND condition on existing phase13328; preserve Alliance/rescue requirements.",
+    "Resolve static actors through StringId roles rather than database spawn GUIDs; preserve existing departure modes1/2 and use distinct mode3."
+  ],
+  "server_role_ids": [
+    "exiles_reach_harpy_mission_156859",
+    "exiles_reach_harpy_mission_156860",
+    "exiles_reach_harpy_report_to_base_156882"
+  ],
+  "limits": [
+    "Spline commands can overlap; path completion is not inferred.",
+    "Only the three explicit replacement pairs are assigned to this departure.",
+    "The new55882 continuation is Alliance-only; no unseen Horde counterpart is invented."
+  ]
+}

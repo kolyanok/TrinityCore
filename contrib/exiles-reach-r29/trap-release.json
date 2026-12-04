@@ -1,0 +1,53 @@
+{
+  "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+  "client_build": 71263,
+  "capture_locale": "ruRU",
+  "map_id": 2175,
+  "quest_id": 59356,
+  "trap_entry": 164986,
+  "stalker_entry": 164990,
+  "frozen_spell_id": 321177,
+  "observed": [
+    {
+      "packet": 15536,
+      "elapsed_ms": 307002,
+      "operation": "apply_frozen"
+    },
+    {
+      "packet": 15544,
+      "elapsed_ms": 307002,
+      "operation": "remove_physical_trap"
+    },
+    {
+      "packet": 15622,
+      "elapsed_ms": 314552,
+      "operation": "escape_spline"
+    },
+    {
+      "packet": 15630,
+      "elapsed_ms": 316165,
+      "operation": "remove_frozen_slot"
+    }
+  ],
+  "implementation_policy": "Remove the physical owned trap at successful native quest credit. Remove321177 immediately before issuing the stalker escape movement so the release is visually clear. Removal-before-movement is an intentional release policy, not the recorded Retail aura ordering.",
+  "submitted_source_sha256": "2479d009d6f8000c793d2bd23a4e9c25f95faca385010f068191016ef446b4cf",
+  "fixture_status": "passed",
+  "actual_ai_regression": [
+    {
+      "source": "baseline",
+      "source_sha256": "9b351d6fb6f968e42e69b8daaa15308b7a472b606cfd9dec0c24a8b85310eb54",
+      "cases": 12,
+      "status": "passed"
+    },
+    {
+      "source": "candidate",
+      "source_sha256": "4ad6de7ecf5118d96d75f4325034dc7a2fbcae5060d11134fa949db9d622311e",
+      "cases": 12,
+      "status": "passed"
+    }
+  ],
+  "limits": [
+    "Bounded actual-AI fixtures do not simulate the full client rendering or full game engine.",
+    "Final client replay remains pending."
+  ]
+}

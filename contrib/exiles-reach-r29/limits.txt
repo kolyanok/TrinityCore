@@ -1,0 +1,8 @@
+Observed packets and implementation policy are separated in the JSON records.
+The capture records overlapping speech starts; serial voice pacing is an intentional requested behavior correction.
+The final voice fix has not yet been replayed in a client.
+The new owner-bound camp arrival12117 implementation has not yet been replayed in a client.
+The camp-arrival receipt survives relog within one server process; an unrewarded quest may replay after a full server restart.
+Gnome mechanical practice entry167337 remains blocked by the separate generic IsTameable beast-type rule.
+Syntax checks and bounded actual-code fixtures do not replace a complete native link, pristine SQL migration checks or gameplay validation.
+Raw captures and identity values are not distributed.

@@ -1,0 +1,123 @@
+{
+  "status": "passed",
+  "schema": {
+    "tdb_version": "1210.26091",
+    "base_commit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "mysql_version": "8.0.46",
+    "full_native_tdb_import": true,
+    "master_updates_verified": 104,
+    "exact_native_update_hashes_verified": true,
+    "update_manifest_sha256": "01701e8cf4fc9c75535c9aef655202ac48bdb55d6dbff50914465c03526a896a",
+    "persistent_base_tables": 248,
+    "derived_views": 3,
+    "view_policy": "Views are derived from their declared source tables and are not counted as mutable base tables."
+  },
+  "validated_native_inputs": [
+    {
+      "topic": "harpy-update",
+      "validated_input": "harpy-base.sql",
+      "sha256": "90d27d055de441d804d8c201c597b13eb8af1d11a71470dd2fcc5f20bd57fed1",
+      "application_passed": true
+    },
+    {
+      "topic": "harpy-update",
+      "validated_input": "harpy-delta.sql",
+      "sha256": "4917f3477b285df65ed1b5e65c7f173740686a97cc1971d67307ca72023d39b6",
+      "application_passed": true
+    },
+    {
+      "topic": "hunter",
+      "validated_input": "hunter.sql",
+      "sha256": "1647dedbd0ea1fb10122c829e6db85929ae109820eb571e9ad7e52e670e06413",
+      "application_passed": true
+    }
+  ],
+  "validated_submitted_migrations": [
+    {
+      "topic": "harpy-update",
+      "submitted_file": "sql/updates/world/master/9999_99_99_00_world.sql",
+      "sha256": "d42d0f1d1cfbc3ca749b3240051d6ec09cd671384d761c4faee3d02dc276266f",
+      "validated_input_sha256": [
+        "90d27d055de441d804d8c201c597b13eb8af1d11a71470dd2fcc5f20bd57fed1",
+        "4917f3477b285df65ed1b5e65c7f173740686a97cc1971d67307ca72023d39b6"
+      ],
+      "mapping": "Exact bytes: published base with trailing whitespace stripped, two LF bytes, then the validated delta. Only the separator differs from the two input files.",
+      "session_state": "The delta explicitly reassigns the shared allocation variable and its camp-existence variable before use; it does not depend on the prior file session state.",
+      "byte_composition_verified": true
+    },
+    {
+      "topic": "hunter",
+      "submitted_file": "sql/updates/world/master/2026_13_32_00_world.sql",
+      "sha256": "1647dedbd0ea1fb10122c829e6db85929ae109820eb571e9ad7e52e670e06413",
+      "validated_input_sha256": [
+        "1647dedbd0ea1fb10122c829e6db85929ae109820eb571e9ad7e52e670e06413"
+      ],
+      "mapping": "Exact validated input bytes",
+      "byte_composition_verified": true
+    }
+  ],
+  "passed_stages": [
+    {
+      "label": "harpy",
+      "semantic_assertions_passed": true,
+      "undeclared_base_table_changes": false,
+      "unrelated_rows_preserved": true,
+      "repeat_application_idempotent": true,
+      "native_baseline_restored_exactly": true,
+      "repeat_comparison": "Base-table fingerprints",
+      "repeat_differences_observed": false,
+      "restoration_differences": false
+    },
+    {
+      "label": "hunter",
+      "semantic_assertions_passed": true,
+      "undeclared_base_table_changes": false,
+      "unrelated_rows_preserved": true,
+      "repeat_application_idempotent": true,
+      "native_baseline_restored_exactly": true,
+      "repeat_comparison": "Canonical encoded scoped rows and base-table fingerprints",
+      "repeat_differences_observed": false,
+      "restoration_differences": false
+    },
+    {
+      "label": "sentinel",
+      "semantic_assertions_passed": true,
+      "undeclared_base_table_changes": false,
+      "unrelated_rows_preserved": true,
+      "repeat_application_idempotent": true,
+      "native_baseline_restored_exactly": true,
+      "repeat_comparison": "Canonical encoded scoped rows and base-table fingerprints",
+      "repeat_differences_observed": false,
+      "restoration_differences": false
+    }
+  ],
+  "semantic_coverage": {
+    "harpy": [
+      "Meredy StringId role and NPC script; captured55882 starter/ender relations.",
+      "All three prerequisites in every quest-offer alternative; existing Alliance/rescue phase requirements preserved.",
+      "Native greeting broadcast178864 and owner-bound camp12117 lines29528/29529.",
+      "Captured camp actor roles and independent Captain245394 spawn, faction35 and questgiver flags."
+    ],
+    "hunter": [
+      "Five NPC script bindings, hunter class masks and captured quest progression.",
+      "Native bound-item objective396411 and objective-based gossip guards.",
+      "Owner trap selection, native spell bindings and linked-aura phase15017 condition with prior requirements preserved.",
+      "Native object loot/state rows and the two practice-object allocations.",
+      "Seven native conversation templates, twelve line templates and faction filters."
+    ],
+    "counterfactual_preservation": [
+      "Foreign object/addon, condition, script binding and loot pointer remain unchanged. Intentionally skipped feature bindings under conflicts are not claimed as functional validation."
+    ]
+  },
+  "native_nonunique_loot_control": {
+    "old_insert_ignore_repeat_rows": 2,
+    "guarded_exists_repeat_rows": 1,
+    "persistent_tables_changed": false
+  },
+  "proof_combination": "The previously passed and exactly restored Harpy stage is hash-bound to the final independently passed Hunter run. This summary does not claim that the obsolete earlier Hunter revision passed.",
+  "limits": [
+    "This is database application/semantic/idempotence/preservation evidence, not a client gameplay test.",
+    "Baseline/preservation equality uses row counts and CRC32 sums/xors over canonical encoded rows; final Hunter repeat also compares the exact encoded scoped rows.",
+    "No full table fingerprints, database row dumps, spawn identity lists, private paths or runtime/deployment records are included."
+  ]
+}

@@ -1,0 +1,226 @@
+{
+  "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+  "client_build": 71263,
+  "capture_locale": "ruRU",
+  "map_id": 2175,
+  "quest_ids": [
+    59355,
+    59356,
+    60168
+  ],
+  "public_npc_entries": [
+    156886,
+    161666,
+    164986,
+    164989,
+    164990,
+    167375
+  ],
+  "spell_ids": [
+    321160,
+    321163,
+    321164,
+    321165,
+    325749,
+    321174,
+    321175,
+    321176,
+    321177,
+    325857,
+    2641,
+    1515,
+    13481
+  ],
+  "ice_mote": {
+    "quest_id": 59355,
+    "giver_entry": 161666,
+    "response_entry": 156886,
+    "gossip_menu": 25321,
+    "gossip_option": 51803,
+    "gossip_order": 1,
+    "select_packet": 13378,
+    "grant_spell_packet": 13380,
+    "spell_id": 321160,
+    "quest_bound_item_id": 175979,
+    "objective_id": 396411,
+    "conversation_packet": 13387,
+    "conversation_block": 99,
+    "conversation_id": 13699,
+    "line_id": 34151,
+    "broadcast_text_id": 191035,
+    "conversation_actor_id": 74932,
+    "native_behavior": "Quest-bound native item grant can increment the objective counter without creating a bag item; gate the response on objective progression rather than bag inventory."
+  },
+  "hunt": {
+    "quest_id": 59356,
+    "accept_packet": 14348,
+    "linked_aura": 321174,
+    "native_summon_spells": [
+      321175,
+      321176
+    ],
+    "visibility": [
+      {
+        "packet": 10777,
+        "elapsed_ms": 77362,
+        "operation": "create_original",
+        "entry": 161666
+      },
+      {
+        "packet": 15415,
+        "elapsed_ms": 297286,
+        "operation": "remove_phase",
+        "phase_id": 15017
+      },
+      {
+        "packet": 15426,
+        "elapsed_ms": 297680,
+        "operation": "remove_original_create_companion",
+        "original_entry": 161666,
+        "companion_entry": 164989,
+        "personal_create_has_smooth_phasing": false
+      },
+      {
+        "packet": 15619,
+        "elapsed_ms": 314150,
+        "operation": "return_spline",
+        "entry": 164989,
+        "duration_ms": 7142,
+        "point_count": 29
+      },
+      {
+        "packet": 15700,
+        "elapsed_ms": 321387,
+        "operation": "movement_stop_at_camp",
+        "entry": 164989
+      },
+      {
+        "packet": 15721,
+        "elapsed_ms": 322615,
+        "operation": "restore_phase",
+        "phase_id": 15017,
+        "separately_new_phase": 15018
+      },
+      {
+        "packet": 15722,
+        "elapsed_ms": 322615,
+        "operation": "remove_linked_aura",
+        "spell_id": 321174
+      },
+      {
+        "packet": 15730,
+        "elapsed_ms": 323005,
+        "operation": "remove_companion_create_same_original",
+        "companion_entry": 164989,
+        "original_entry": 161666
+      }
+    ],
+    "conversations": [
+      {
+        "conversation_id": 16330,
+        "packet": 15449,
+        "elapsed_ms": 298651,
+        "content_end_ms": 3124,
+        "line_ids": [
+          41001
+        ],
+        "broadcast_text_ids": [
+          191056
+        ],
+        "payload_sha256": "bf69670ac8693dbd6b22fee68878b640b1def4e0e78d8792bb66f7eb7a75ea7d",
+        "field_consumption_complete": true
+      },
+      {
+        "conversation_id": 16331,
+        "packet": 15544,
+        "elapsed_ms": 307002,
+        "content_end_ms": 1982,
+        "line_ids": [
+          41003
+        ],
+        "broadcast_text_ids": [
+          191057
+        ],
+        "payload_sha256": "f7d3c185ff730d26483f386bc49bd4c67e191aa604179dd2688ae3e14ab9c1be",
+        "field_consumption_complete": true
+      },
+      {
+        "conversation_id": 16332,
+        "packet": 15568,
+        "elapsed_ms": 307336,
+        "content_end_ms": 7684,
+        "line_ids": [
+          41005
+        ],
+        "broadcast_text_ids": [
+          191058
+        ],
+        "payload_sha256": "7b64da8ecc4d080608a6ca900fb0fde6c5c7a4590822699f6e9a70af522e88fe",
+        "field_consumption_complete": true
+      }
+    ],
+    "recorded_caught_to_next_start_gap_ms": 334,
+    "recorded_caught_content_ms": 1982,
+    "voice_policy": "Intentionally serialize16331 then16332. Wait for max(captured minimum, locale content duration), checked against native elapsed wall time rather than EventMap diff alone.",
+    "duration_api": "Conversation::GetLastLineEndTime(GetPrivateObjectOwnerLocale()); GetDuration includes10000ms cleanup and is not used for speech pacing.",
+    "return_policy": "Keep original visibility owner-specific through phase15017 and linked aura321174. Release on validated camp arrival after final speech content ends; failure watchdogs remain bounded.",
+    "recovery_policy": "Clear an orphaned linked aura without replaying conversations, resummoning actors or granting credit."
+  },
+  "taming": {
+    "quest_id": 60168,
+    "accept_packet": 16087,
+    "actor_entry": 161666,
+    "objectives": [
+      {
+        "id": 397751,
+        "native_criteria_spell": 2641,
+        "credit_packet": 16357
+      },
+      {
+        "id": 397752,
+        "native_criteria_spell": 13481,
+        "credit_packet": 17333
+      },
+      {
+        "id": 397753,
+        "native_gossip_menu": 24886,
+        "native_gossip_order": 0,
+        "credit_packet": 17684
+      }
+    ],
+    "practice_start": {
+      "select_packet": 16791,
+      "marker_spell": 325857,
+      "marker_packet": 16795,
+      "create_packet": 16799,
+      "observed_race_variant_entry": 167375,
+      "conversation_id": 14334
+    },
+    "tame": {
+      "spell": 1515,
+      "recorded_cast_packets": [
+        17027,
+        17244
+      ],
+      "native_completion_spell": 13481,
+      "completion_packet": 17327,
+      "followup_conversation_id": 14333
+    },
+    "implementation_policy": [
+      "Use native dismiss/tame criteria and retain generic stable UI handling.",
+      "Only the requesting player receives/replaces the personal practice actor.",
+      "Use faction14 plus passive reaction for the private practice actor so native1515 can target it; shared templates are not relabelled. This faction choice is engineering policy, not a Retail faction claim."
+    ],
+    "limits": [
+      "The recorded camp practice variant is entry167375; other race entries reuse existing starter-pet data and are not independently observed camp spawns.",
+      "Gnome practice entry167337 is mechanical(type9), while current generic IsTameable requires beast(type1). This quest PR does not fix that generic rule or change the correct creature type; Gnome completion still needs a separate generic correction.",
+      "The observed jump was already31ms in progress; its cosmetic reconstruction uses the observed position and886ms total, without claiming the unseen initial point."
+    ]
+  },
+  "latest_voice_client_retest_performed": false,
+  "limits": [
+    "The latest voice pacing fix is verified by code fixtures/native syntax checks; its final client voice playthrough has not yet been repeated.",
+    "Only Alliance quest handling is proposed; no unrecorded Horde quest implementation is inferred.",
+    "Wire visibility labels and spline commands do not establish internal server removal causes or completed movement."
+  ]
+}

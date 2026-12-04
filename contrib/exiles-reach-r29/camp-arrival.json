@@ -1,0 +1,140 @@
+{
+  "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+  "client_build": 71263,
+  "capture_locale": "ruRU",
+  "map_id": 2175,
+  "quest_id": 55882,
+  "conversation_id": 12117,
+  "packet": 10871,
+  "elapsed_ms": 83129,
+  "payload_sha256": "a8df2d02791de8da71c8017d4a47f1cce6c4ccc8cc498e2b0a7fdaeb0092b2b8",
+  "fields_sha256": "90d492f3c6e293ddb656def78facc6cb12d9eb7b948f5a7fd1f16d550f7f951f",
+  "field_bytes": 132,
+  "conversation_field_consumption_complete": true,
+  "content_end_ms": 7973,
+  "lines": [
+    {
+      "id": 29528,
+      "broadcast_text_id": 178875,
+      "start_ms": 0,
+      "ui_camera_id": 0,
+      "actor_index": 0,
+      "flags": 0,
+      "chat_type": 0
+    },
+    {
+      "id": 29529,
+      "broadcast_text_id": 178876,
+      "start_ms": 2813,
+      "ui_camera_id": 0,
+      "actor_index": 1,
+      "flags": 0,
+      "chat_type": 0
+    }
+  ],
+  "actors": [
+    {
+      "npc_entry": 156887,
+      "conversation_actor_id": 71491,
+      "actor_index": 0
+    },
+    {
+      "npc_entry": 245394,
+      "conversation_actor_id": 71490,
+      "actor_index": 1
+    }
+  ],
+  "native_broadcast_text": [
+    {
+      "id": 178875,
+      "locale": "ruRU",
+      "text": "Мы спасли Мереди. Спасибо за помощь, $n!",
+      "sound_kit_id": 153037
+    },
+    {
+      "id": 178876,
+      "locale": "ruRU",
+      "text": "Хорошо. Можете отдохнуть. Скоро мы найдем остальных.",
+      "sound_kit_id": 152762
+    }
+  ],
+  "name_substitution": "Native $n token is retained; no character name is included.",
+  "observed_sequence": {
+    "quest_accept_packet": 10123,
+    "quest_accept_ms": 49575,
+    "camp_actor_create_packet": 10777,
+    "camp_actor_create_ms": 77362,
+    "conversation_packet": 10871,
+    "conversation_ms": 83129,
+    "quest_reward_packet": 11268,
+    "quest_reward_ms": 112023
+  },
+  "trigger_policy": "The capture establishes an arrival conversation before quest reward but not its exact internal trigger. The implementation uses10yd proximity to the uniquely resolved static camp Henry for that approaching eligible quest owner only.",
+  "actor_binding_policy": "Create a private owner-bound native Conversation with the two actual resolved camp actors; retain native localized timing and $n substitution, without global ambient NPC speech.",
+  "receipt_policy": "One-shot receipt per accepted quest attempt in this server process, retained across logout/login; abandonment/reward clears it, and failed conversation creation/start remains retryable.",
+  "persistence_limit": "A full server restart may replay the debrief for an unrewarded quest. No fabricated objective credit, marker quest or new character schema is added.",
+  "live_client_retest_performed": false,
+  "camp_actor_create_reference_prefix": {
+    "packet": 10777,
+    "payload_sha256": "092aec404cf1d49865c5c5b1c1784a02279b7fc13c5f607991eba8d903049355",
+    "packet_bytes": 13330,
+    "packet_framing_consumed": 13330,
+    "actors": [
+      {
+        "npc_entry": 245394,
+        "position": [
+          179.73611450195312,
+          -2285.69970703125,
+          81.93175506591797
+        ],
+        "orientation": 0.9936105012893677,
+        "field_bytes": 647,
+        "fields_sha256": "deb02ba69145a0fbe462a12f8d6353c7c27ced7328997bab6f0703d3811d3da0",
+        "reference_display_id": 109008,
+        "reference_npc_flags": 2,
+        "reference_faction_template": 35
+      },
+      {
+        "npc_entry": 156887,
+        "position": [
+          187.3802032470703,
+          -2286.43408203125,
+          81.80043029785156
+        ],
+        "orientation": 3.4788901805877686,
+        "field_bytes": 647,
+        "fields_sha256": "f51da1c735c1534f6c16ab7557dcaad17ae65928d7dfb367dfdee19b67260afc",
+        "reference_display_id": 92751,
+        "reference_npc_flags": 2,
+        "reference_faction_template": 35
+      }
+    ],
+    "semantic_scope": "Faction/NPC-flag names follow WPP70340 and core references on the bounded71263 CREATE prefix; this is not a new full UnitData runtime-semantic proof."
+  },
+  "native_db2_line_chain": [
+    {
+      "AdditionalDuration": 0,
+      "AnimKitID": 0,
+      "BroadcastTextID": 178875,
+      "EndAnimation": 60,
+      "ID": 29528,
+      "NextConversationLineID": 29529,
+      "SpeechType": 0,
+      "SpellVisualKitID": 0,
+      "StartAnimation": 60,
+      "Unused1020": 0
+    },
+    {
+      "AdditionalDuration": 1000,
+      "AnimKitID": 0,
+      "BroadcastTextID": 178876,
+      "EndAnimation": 60,
+      "ID": 29529,
+      "NextConversationLineID": 0,
+      "SpeechType": 0,
+      "SpellVisualKitID": 0,
+      "StartAnimation": 60,
+      "Unused1020": 0
+    }
+  ]
+}
