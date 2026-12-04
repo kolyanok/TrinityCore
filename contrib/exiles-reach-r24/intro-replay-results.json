@@ -1,0 +1,18 @@
+{
+  "passed": true,
+  "cases": 14,
+  "sourceSha256": "32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580",
+  "actualNativeEventProcessor": true,
+  "actualFullCallbacks": [
+    "class HarpyDepartureEvent",
+    "bool HarpyIntroActive(Player const* player)\n{",
+    "class HarpyApproachEvent",
+    "void ScheduleHarpyApproach(Player* player)\n{",
+    "void HarpyCancelIntroDeparture(Player* player)\n{",
+    "void HarpyCancelMissionDeparture(Player* player)\n{",
+    "void HarpyMissionFreshAccept(Player* player, QuestStatus oldStatus, QuestStatus status)\n{",
+    "class quest_harpy_problem"
+  ],
+  "actualModeQuery": true,
+  "limits": "Run actual departure/approach/quest callbacks on the native EventProcessor.\n\nWorld, grid lookup, quest storage, spawn and conversation objects are modeled.\nEvent abort state, queue dispatch, complete changed callbacks and mode queries\nare extracted from current upstream source rather than reimplemented.\n"
+}

@@ -1,0 +1,24 @@
+{
+  "scope": "Extract actual SendChat and ChatPacketSender; test a scoped sound-only gate.\n\nWorld, DB stores, packet storage, listener routing, and random choice are modeled.\nThe changed complete SendChat body, declaration/defaults, native builder,\nChatPacketSender constructor/operator, and baseline SendChat are extracted.\nThis test does not establish audible client arbitration.\n",
+  "cppSource": "[private local source omitted]",
+  "headerSource": "[private local source omitted]",
+  "cppSha256": "26e962f08c17d1bac9b9fe19d83d85e42681a02e6a0f35aba8cfc22379be3a05",
+  "headerSha256": "b63774c2603327e4d65876e4d44bf6065f1716040e2561e014a7a894da711068",
+  "actualExtracted": [
+    "full staged CreatureTextMgr::SendChat and declaration/defaults",
+    "baseline full SendChat",
+    "native CreatureTextTextBuilder class/operator",
+    "native ChatPacketSender class/constructor/operator"
+  ],
+  "compileReturncode": 0,
+  "compileStderr": "",
+  "testReturncode": 0,
+  "testStdout": "PASS 12 actual full SendChat/sender cases: default parity, BCT fallback, explicit override, absent BCT, silent row, emote/chat payload parity, srcPlr, translation, condition, no sticky/global mute\n",
+  "testStderr": "",
+  "passed": true,
+  "limits": [
+    "World, DB lookup, weighted selection, listener routing and packet storage are stubs.",
+    "CHAT/emote modeled payload identity is checked; real wire serialization and audible client playback are not asserted.",
+    "Zone per-attempt ownership/timer policy is tested by a separate fixture."
+  ]
+}

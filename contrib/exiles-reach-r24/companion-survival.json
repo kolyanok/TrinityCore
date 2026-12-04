@@ -2,7 +2,7 @@
   "scope": "Four nativecaptures, eight ritualhelper GUIDinstances. Exact CREATEHPbaseline,88 sparseHPupdates,81 full incomingcombatlogs, and17 helperaura packets. Different earlierBo GUIDexcluded.",
   "helperRows": [
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "entry": 155199,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -34,7 +34,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "entry": 155197,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -73,7 +73,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "entry": 167300,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -106,7 +106,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "entry": 167301,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -139,7 +139,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "entry": 155199,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -171,7 +171,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "entry": 155197,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -200,7 +200,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "entry": 155199,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -232,7 +232,7 @@
       "instakillCount": 0
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "entry": 155197,
       "spawnHealth": 301,
       "maxHealth": 301,
@@ -266,7 +266,7 @@
   ],
   "bleedLifecycle": [
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "entry": 155199,
       "bleedApplications": [
         {
@@ -285,7 +285,7 @@
       ]
     },
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "entry": 155197,
       "bleedApplications": [
         {
@@ -304,7 +304,7 @@
       ]
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "entry": 167300,
       "bleedApplications": [
         {
@@ -323,7 +323,7 @@
       ]
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "entry": 167301,
       "bleedApplications": [
         {
@@ -342,7 +342,7 @@
       ]
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "entry": 155199,
       "bleedApplications": [
         {
@@ -361,7 +361,7 @@
       ]
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "entry": 155197,
       "bleedApplications": [
         {
@@ -386,7 +386,7 @@
       ]
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "entry": 155199,
       "bleedApplications": [
         {
@@ -405,7 +405,7 @@
       ]
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "entry": 155197,
       "bleedApplications": [
         {

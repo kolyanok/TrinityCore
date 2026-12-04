@@ -1,0 +1,660 @@
+{
+  "formatVersion": 1,
+  "title": "Exile's Reach publication coverage through r24",
+  "inventoryItems": 48,
+  "coverageComplete": true,
+  "publicationComplete": true,
+  "publicationPending": null,
+  "statusSource": "Primary publication agent live GitHub verification and publication progress,2026-12-04. Open means submitted/open, not merged.",
+  "scope": "All accumulated user-authorized gameplay fixes, including loot. Historical inventory rows may share one final implementation/target. Local environment/test settings and superseded designs have explicit dispositions.",
+  "targets": {
+    "quest-items": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32178",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Quest-item interaction queries"
+    },
+    "resizer": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32179",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Resizer second-hit presentation"
+    },
+    "boar": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32180",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Alliance Giant Boar lifecycle"
+    },
+    "pit": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32185",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Who Lurks in the Pit"
+    },
+    "camp": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32186",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Ogre Ruins camp presentation"
+    },
+    "boarding": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32174",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Scout and Giant Boar ride spells"
+    },
+    "early-locales": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32175",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Earlier ruRU quest/Torgok text"
+    },
+    "repair-service": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32176",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Quartermaster repair services"
+    },
+    "quilboar-spawn": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32177",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Quilboar Treasures spawn and locale"
+    },
+    "early-loot": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32181",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Wandering Boar, Plains Doe and Plains Stag loot"
+    },
+    "early-coins": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32182",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Earlier creature coin lower bounds"
+    },
+    "spider-loot": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32187",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Barrow Spider and Spiderling loot"
+    },
+    "druid-class": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32188",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Druid quest class restrictions"
+    },
+    "camp-locales": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32189",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Seven Ogre Ruins ruRU turn-in/request strings"
+    },
+    "harpy-loot": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32190",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Harpy, Worg and Taskmaster loot/coins"
+    },
+    "herbert-duration": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32191",
+      "type": "sql_issue",
+      "state": "open",
+      "title": "Measured Herbert ruRU intro duration"
+    },
+    "repair": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32192",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Repair Yourself for both factions",
+      "head": "41e05c1f5a522688919d23742f79b509b1ae6bae"
+    },
+    "treasures": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32193",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Both Exile's Reach treasure rewards and collection",
+      "head": "a1c02e2cb3eb47d3a5e1dd4b0fb5bfb6bd58c5eb"
+    },
+    "horde-repair-locale": {
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32189#issuecomment-7405749777",
+      "type": "sql_issue_followup_comment",
+      "state": "published",
+      "title": "Horde Repair Yourself85679 ruRU reward text"
+    },
+    "harpy": {
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32194",
+      "type": "pull_request",
+      "state": "open",
+      "title": "Both-faction Harpy Roost and final r15-r24 behavior",
+      "zoneSourceSha256": "32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580",
+      "draft": false,
+      "head": "ad2870dfefea7e4d1b96489a78d9a2104d334d5e"
+    }
+  },
+  "dispositionCounts": {
+    "published_open": 27,
+    "retained_environment_only": 2,
+    "retained_test_only": 1,
+    "superseded_not_revived": 1,
+    "superseded_by_native_implementation": 1,
+    "audit_only_no_change": 1,
+    "published_open_draft": 14,
+    "published_open_or_draft": 1
+  },
+  "items": [
+    {
+      "number": 1,
+      "id": "early:scout-boarding",
+      "title": "Scout summon4693 explicit ride spell",
+      "disposition": "published_open",
+      "targetRefs": [
+        "boarding"
+      ],
+      "qualification": "Consolidated with Giant Boar5407; no duplicate scout migration."
+    },
+    {
+      "number": 2,
+      "id": "early:resizer-second-hit",
+      "title": "Both-faction Resizer second-hit target presentation",
+      "disposition": "published_open",
+      "targetRefs": [
+        "resizer"
+      ],
+      "qualification": "The obsolete two-second lifetime patch is superseded by the final published candidate."
+    },
+    {
+      "number": 3,
+      "id": "early:ruru-quest-texts",
+      "title": "Earlier exact ruRU quest and Torgok text",
+      "disposition": "published_open",
+      "targetRefs": [
+        "early-locales"
+      ],
+      "qualification": "Earlier12+2 fields are included in the consolidated locale issue; do not replay separate duplicates."
+    },
+    {
+      "number": 4,
+      "id": "early:creature-loot",
+      "title": "Wandering Boar, Plains Doe and Plains Stag loot",
+      "disposition": "published_open",
+      "targetRefs": [
+        "early-loot"
+      ],
+      "qualification": "Use the final candidate reusing the existing same-zone boar table, not the early local50/50 table. Doe100% and stag equal alternatives are proposed settings, not measured Retail chances."
+    },
+    {
+      "number": 5,
+      "id": "early:coin-lower-bounds",
+      "title": "Earlier observed coin lower-bound conflicts",
+      "disposition": "published_open",
+      "targetRefs": [
+        "early-coins"
+      ],
+      "qualification": "Allow observed lower payouts for150229/150237/150238; retain audited upper bounds. Sample minima are not proven global Retail minima."
+    },
+    {
+      "number": 6,
+      "id": "early:quilboar-treasure-loot",
+      "title": "Quilboar personal loot97512 and armor class conditions",
+      "disposition": "published_open",
+      "targetRefs": [
+        "treasures"
+      ],
+      "qualification": "Now included in the common treasure PR, rather than evidence only. Items169819 and mail174805 are observed; other armor variants, fixed class masks and guaranteed chances are explicit completion proposals."
+    },
+    {
+      "number": 7,
+      "id": "early:quest-item-usability-core",
+      "title": "Quest-item target usability query and response",
+      "disposition": "published_open",
+      "targetRefs": [
+        "quest-items"
+      ],
+      "qualification": "Use the final side-effect-free query implementation and corrected target data; diagnostic logging is excluded."
+    },
+    {
+      "number": 8,
+      "id": "early:quest-item-targets",
+      "title": "Eight Resizer and First Aid target conditions",
+      "disposition": "published_open",
+      "targetRefs": [
+        "quest-items"
+      ],
+      "qualification": "Direct modern condition51/TYPEID_UNIT5 rows; obsolete legacy condition31 transition is not revived."
+    },
+    {
+      "number": 9,
+      "id": "early:inherited-local-login-overlays",
+      "title": "Inherited local login and region overlays",
+      "disposition": "retained_environment_only",
+      "targetRefs": [],
+      "qualification": "Pre-existing local setup and authentication diagnostics, not a portable gameplay fix. Credentials and diagnostic authentication code are not published."
+    },
+    {
+      "number": 10,
+      "id": "prior:pit-return-ai-script-identity",
+      "title": "Pit return actor runtime script identity",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ]
+    },
+    {
+      "number": 11,
+      "id": "prior:pit-cocoon-summon-destination",
+      "title": "Freed NPC destination at the interacted cocoon",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Preserves native player caster and SummonProperties4227 through the prepared core cast hook."
+    },
+    {
+      "number": 12,
+      "id": "prior:pit-freed-dialogue",
+      "title": "Ordered nonrepeating Pit release dialogue",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Snapshot release ordinal before delayed speech; fifth release is silent."
+    },
+    {
+      "number": 13,
+      "id": "prior:pit-playable-paths-and-return-lifecycle",
+      "title": "Pit routes, teleport acknowledgement and return lifecycle",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Use the native-tracking upstream port, not the deployed local whole-zone amalgam."
+    },
+    {
+      "number": 14,
+      "id": "prior:pit-hrun-invisible-death",
+      "title": "Hrun credit, loot and invisible removal presentation",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Captured removal timing supports the presentation; the chosen500ms delay is an approximation."
+    },
+    {
+      "number": 15,
+      "id": "prior:pit-login-background-scene",
+      "title": "Pit background scene login guard",
+      "disposition": "published_open",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Ordinary in-world ambience remains; saved/out-of-world scene312605 cannot enqueue an invisible login cinematic."
+    },
+    {
+      "number": 16,
+      "id": "prior:jaina-camp-channeling",
+      "title": "Jaina camp channel and periodic spell destination",
+      "disposition": "published_open",
+      "targetRefs": [
+        "camp"
+      ]
+    },
+    {
+      "number": 17,
+      "id": "prior:hrun120s-respawn",
+      "title": "Local Hrun120s repeat-testing timer",
+      "disposition": "retained_test_only",
+      "targetRefs": [],
+      "qualification": "The7200→120s change was a replay convenience, not a measured Retail respawn fix. It is explicitly accounted for and is not revived in gameplay publication."
+    },
+    {
+      "number": 18,
+      "id": "prior:pit-shared-respawn-on-abandon-policy",
+      "title": "Old global cave replay reset policy",
+      "disposition": "superseded_not_revived",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "The old22-spawn reset with200yd/60s policy is not published as the final implementation. The prepared Pit port uses native tracking and conservative existing respawn handling."
+    },
+    {
+      "number": 19,
+      "id": "prior:local-operational-files",
+      "title": "GM resets, deployment and private state backups",
+      "disposition": "retained_environment_only",
+      "targetRefs": [],
+      "qualification": "Operational artifacts are not gameplay source. No credentials, character state, raw capture/client/audio data or private runtime trace is a publication payload."
+    },
+    {
+      "number": 20,
+      "id": "prior:inherited-cocoon-persistence-design",
+      "title": "Old custom cocoon character persistence",
+      "disposition": "superseded_by_native_implementation",
+      "targetRefs": [
+        "pit"
+      ],
+      "qualification": "Once-per-attempt behavior is covered by the native SpawnTracking port; the custom character table/store is not revived."
+    },
+    {
+      "number": 21,
+      "id": "mid:boar-lifecycle",
+      "title": "Alliance Giant Boar handoff and cleanup",
+      "disposition": "published_open",
+      "targetRefs": [
+        "boar"
+      ]
+    },
+    {
+      "number": 22,
+      "id": "mid:boar-boarding",
+      "title": "Giant Boar summon5407 explicit ride spell",
+      "disposition": "published_open",
+      "targetRefs": [
+        "boarding"
+      ]
+    },
+    {
+      "number": 23,
+      "id": "mid:repair-service",
+      "title": "Quartermaster repair service flags",
+      "disposition": "published_open",
+      "targetRefs": [
+        "repair-service",
+        "repair"
+      ],
+      "qualification": "Separate from quest completion; preserve all existing service bits."
+    },
+    {
+      "number": 24,
+      "id": "mid:quilboar-spawn",
+      "title": "Quilboar spawn and ruRU object cache text",
+      "disposition": "published_open",
+      "targetRefs": [
+        "quilboar-spawn"
+      ],
+      "qualification": "Common treasure PR adds rewards/collection only for329918; it does not repeat these unchanged spawn/locale rows."
+    },
+    {
+      "number": 25,
+      "id": "mid:spider-loot",
+      "title": "Barrow Spider and Spiderling loot",
+      "disposition": "published_open",
+      "targetRefs": [
+        "spider-loot"
+      ],
+      "qualification": "Observed item presence is evidence; ring10%, guaranteed junk and equal alternatives are disclosed proposed settings."
+    },
+    {
+      "number": 26,
+      "id": "mid:class-quests",
+      "title": "Druid-only A Druid's Form quests",
+      "disposition": "published_open",
+      "targetRefs": [
+        "druid-class"
+      ]
+    },
+    {
+      "number": 27,
+      "id": "mid:camp-locales",
+      "title": "Seven adjacent camp ruRU reward/request strings",
+      "disposition": "published_open",
+      "targetRefs": [
+        "camp-locales"
+      ],
+      "qualification": "Includes Alliance Repair Yourself85678. Horde85679 is supplied by the separate follow-up comment."
+    },
+    {
+      "number": 28,
+      "id": "mid:item-metadata-audit",
+      "title": "Already-correct item metadata audit",
+      "disposition": "audit_only_no_change",
+      "targetRefs": [],
+      "qualification": "No additional implementation was made or invented. Already-correct equipment references remain untouched."
+    },
+    {
+      "number": 29,
+      "id": "r12-r14:harpy-both-factions",
+      "title": "Both-faction Harpy intro, rescue and totem lifecycle",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Native objectives, kill credit and tracking are retained. Quest-state phase bindings and repeat combat intervals are disclosed server mappings/tuning; Horde post-rescue15358 is a compatibility choice."
+    },
+    {
+      "number": 30,
+      "id": "r12-r14:totem-credit-hook",
+      "title": "Per-recipient GOOBER objective-credit guard",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "pit",
+        "harpy"
+      ],
+      "qualification": "Harpy independently includes the same default-allow hook already present in Pit. Reuse it when stacking, rather than duplicating it."
+    },
+    {
+      "number": 31,
+      "id": "r12-r14:repair-yourself",
+      "title": "Native470045 Repair Yourself check for both factions",
+      "disposition": "published_open",
+      "targetRefs": [
+        "repair"
+      ],
+      "qualification": "No generic DurabilityRepairAll transaction patch. Empty repair inventory satisfies the quest as an explicit implementation choice."
+    },
+    {
+      "number": 32,
+      "id": "r12-r14:treasure-collection-xp",
+      "title": "Shared two-chest XP and independent collection markers",
+      "disposition": "published_open",
+      "targetRefs": [
+        "treasures"
+      ],
+      "qualification": "Half of QuestXP Difficulty[5], general XP modifier and exploration rate are proposed models. Markers56579/56581 come from Vignette data; actual Retail persistence/account rules are not established. GiveXP reason1 differs from captured treasure reason10."
+    },
+    {
+      "number": 33,
+      "id": "r12-r16:harpy-creature-loot",
+      "title": "Harpy, Worg and Taskmaster loot and final coin envelopes",
+      "disposition": "published_open",
+      "targetRefs": [
+        "harpy-loot"
+      ],
+      "qualification": "Final proposed copper envelopes: entry152571 =3..16; entry152843 =5..14; entry152998 =0..0; entry156986 =5..10. Snatcher/Boltcaller25% and Worg/Taskmaster100% are review choices, not measured probabilities; sample extrema are not proven global bounds."
+    },
+    {
+      "number": 34,
+      "id": "r12-r16:stolen-supplies-loot",
+      "title": "Stolen Supplies personal loot97514",
+      "disposition": "published_open",
+      "targetRefs": [
+        "treasures"
+      ],
+      "qualification": "Observed potions4/5, supplies and mail174813 are retained. Guaranteed rates, fixed class masks, unobserved armor counterparts and global potion bounds are disclosed proposals."
+    },
+    {
+      "number": 35,
+      "id": "r12-r16:new-locales",
+      "title": "Later exact ruRU Harpy, totem, repair and chest text",
+      "disposition": "published_open_or_draft",
+      "targetRefs": [
+        "harpy",
+        "treasures",
+        "horde-repair-locale"
+      ],
+      "qualification": "Harpy bundle carries quest/gossip/totem text; treasure PR carries Stolen Supplies cache text; the85679 reward is the32189 follow-up. Prior seven camp fields remain in32189."
+    },
+    {
+      "number": 36,
+      "id": "r15:completion-phases",
+      "title": "Six native objective completion phase effects",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "SQL-only. Native Player already completes the quest before flag-controlled phase recalculation; no obsolete repair Player.cpp is imported."
+    },
+    {
+      "number": 37,
+      "id": "r16:atomic-abandon-replay",
+      "title": "Atomic owner-isolated abandon and rapid replay cleanup",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Extract owner attempt before live cleanup; retain dead loot. Cancel pending/live private trio departures and reset per-player totems. Final intro follow-up also cancels intro/approach events and mode1 clones before rapid reaccept; mode2 mission clones remain isolated."
+    },
+    {
+      "number": 38,
+      "id": "r16:combat-speech",
+      "title": "Captured harpy and ogre combat/death speech",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Ordinary mobs retain existing SmartAI combat abilities. Missing callback chances50%/25%/100% and equal line selection are disclosed playability proposals, not measured Retail rates."
+    },
+    {
+      "number": 39,
+      "id": "r16:turnin-confirmation",
+      "title": "Confirmed Alliance sidequest return givers",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Later native replay confirms156859→55881 and156860→55764; the earlier unproven-inference attribution is superseded."
+    },
+    {
+      "number": 40,
+      "id": "r17:phase-ownership-return",
+      "title": "Completion phase handoff and owned return lifecycle",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Controller retention avoids same-phase distance rejection; helpers and personal return clone inherit the owner phase."
+    },
+    {
+      "number": 41,
+      "id": "r17:native-voices",
+      "title": "Native SoundKit/BroadcastText and NPC ObjectSound anchors",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Six story lines and fourteen combat rows use captured/native mappings; native English replaces translated fallbacks."
+    },
+    {
+      "number": 42,
+      "id": "r17-r18:approach-heal-return",
+      "title": "Entry movement, stationary casters and independent healing",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Both factions covered. An in-flight heal survives victory viaCombatStop(false); returning helpers start no new casts."
+    },
+    {
+      "number": 43,
+      "id": "r19:combat-area",
+      "title": "Shared40m helper combat area",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Local bounded-area policy, not a Retail maximum inferred from short samples. It fixes target starvation at18/25m while excluding the initial distant boss; casters remain stationary."
+    },
+    {
+      "number": 44,
+      "id": "r20:recovery-pose",
+      "title": "Anchor recovery before next target and ready pose",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Captured return speed10m/s and facing1.441203475 are retained; an active point is not cut short. Pose333 mapping is supported by evidence, without claiming a complete71263 field schema."
+    },
+    {
+      "number": 45,
+      "id": "r21:native-factions",
+      "title": "Captured helper and encounter combat factions",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "HelpersA2713/H2714, waves14, boss16 restore native hostile threat engagement. The experimental conditional motion repair is discarded."
+    },
+    {
+      "number": 46,
+      "id": "r22:intro-voice-window",
+      "title": "Owner-scoped intro voice protection",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "Explicit presentation policy: native packets overlap. Only owned rescue155192 sound is gated; chat/emotes, wave timing, ordinary mobs and outro remain. Defaulted CreatureTextMgr API preserves other callers. Horde duration data is supplied by32191."
+    },
+    {
+      "number": 47,
+      "id": "r23:herbert-duration",
+      "title": "Measured Herbert ruRU intro duration",
+      "disposition": "published_open",
+      "targetRefs": [
+        "herbert-duration"
+      ],
+      "qualification": "BCT196511 duration10461ms is measured local metadata, not a captured Blizzard duration record:230654 samples at22050Hz, rounded upward. No English duration is invented."
+    },
+    {
+      "number": 48,
+      "id": "r24:story-helper-survival",
+      "title": "Story companion survival and victory bleed cleanup",
+      "disposition": "published_open_draft",
+      "targetRefs": [
+        "harpy"
+      ],
+      "qualification": "SetUnkillable on the four private rescue helper types is an explicit story policy; native immortality is not established. Captured317561 removal is retained; in-flight heal172816 and other auras are preserved. No level/class/scaling change."
+    }
+  ],
+  "validation": {
+    "repair": {
+      "actualFragmentScenarioGroups": 21,
+      "passed": true,
+      "commit": "41e05c1f5a522688919d23742f79b509b1ae6bae"
+    },
+    "treasures": {
+      "actualSharedFragmentScenarioGroups": 28,
+      "passed": true,
+      "commit": "a1c02e2cb3eb47d3a5e1dd4b0fb5bfb6bd58c5eb",
+      "quilboarSQLSubsetRepeatAndPreservation": true
+    },
+    "harpyIntroReplay": {
+      "nativeEventProcessorFixtureCases": 14,
+      "passed": true,
+      "zoneSourceSha256": "32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580"
+    },
+    "harpyBuild": "Passed full standalone worldserver link and 3/3 direct no-PCH translation units; see harpy-build-results.json.",
+    "nativeSQLAndCompilationEvidence": [
+      "mysql-results.json",
+      "mysql-extra-results.json",
+      "compile-results.json",
+      "harpy-build-results.json"
+    ],
+    "harpyStandaloneBuild": "Passed full worldserver link and three no-PCH translation units; final source32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580, public headad2870dfefea7e4d1b96489a78d9a2104d334d5e."
+  },
+  "remainingUnrepresentedFinalGameplayImplementation": false,
+  "notRevived": [
+    "local login/authentication diagnostics",
+    "Hrun120s repeat-testing timer",
+    "old global cave replay reset with200yd/60s policy",
+    "custom Pit character persistence store",
+    "superseded core repair transaction hook",
+    "discarded conditional motion repair",
+    "obsolete guaranteed Boltcaller transition",
+    "old pre-replay coin envelopes",
+    "raw/private operational artifacts"
+  ],
+  "privacy": "No absolute machine paths, raw captures, player GUIDs/names, account/character state, credentials, audio assets or private runtime traces are included.",
+  "allGameplayFixesSubmitted": true
+}

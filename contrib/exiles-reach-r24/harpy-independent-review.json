@@ -1,0 +1,37 @@
+{
+  "scope": "Read-only independent high-impact audit of clean Harpy port; source/SQL not edited by this agent",
+  "zoneSha256": "32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580",
+  "sqlSha256": "90d27d055de441d804d8c201c597b13eb8af1d11a71470dd2fcc5f20bd57fed1",
+  "checks": {
+    "StringIdResolver": "Entry+role+100m, IgnorePhases+IgnorePrivateObjects, static CreatureData requirement, rejects duplicate nearby matches. All7expected roles bound bySQL. Callers are local intro/mission accept/approach points. Native DB uniqueness/application checked separately by parent.",
+    "phaseAndOwnership": "Static controller uses IsInMap+IsWithinDist without InSamePhase after completion. Helpers inherit owner phase before return. Personal return clone passes owner into Map::SummonCreature, which inherits owner phase and privateGUID before AI initialization.",
+    "atomicAbandon": "Rescue SetGUID extracts owner attempt before Cleanup; callbacks cannot find stale attempt. Trio cancellation guarded against repeated ScheduleAbort; owned/private/type-tagged departures only. Intro branch reviewed separately as finding below.",
+    "corpseLoot": "Cleanup clears tracking containers then despawns only living creatures. Dead owned creatures retain native corpse timer; no global/static reset added.",
+    "nonlethalPolicy": "SetUnkillable only in helper IsSummonedBy; script assigned to fourhelper IDs. Creature factions remain capturedA2713/H2714; waves14/boss16. No PC/NPC immunity bit or level/scaling patch. Policy is explicitly disclosed.",
+    "victoryAndHeal": "RemoveAurasDueToSpell317561 only, then CombatStop(false), preserves in-flight heal; returning/completed quest gates prevent new support/combat casts. Other auras untouched.",
+    "introVoice": "Duration native DB2 locale/default positive-only lookup, per-owner prearm/actualSpeak reset, only owned155192 fromactual ritual/controller gated. playSound=false applied after BroadcastText fallback while chat/emotes still delivered. Horde requires separate r23 measured duration data.",
+    "ordinaryCombatSpeech": "Port removes replacement ordinary speech AI and adds/preserves SmartAI TALK callbacks, retaining existing combat abilities. Captured NPC sound anchor uses SELF/useTalkTarget.",
+    "nativeObjectiveData": "Six completion flags areSQLonly; nativePlayercompletion tail alreadyrecalculatesafterCompleteQuest. Totemsuse nativeSpawnTracking and per-recipient credit guard;reset0sperplayer only.",
+    "introAbandon": "NONE and fresh acceptance cancel old intro departure/approach events and owned live mode1 intro clones. _cancelled guards prevent repeated ScheduleAbort. Cancelled approach events do not block fresh scheduling. Execute validates cancellation/current intro state. Mode2 mission clones (including Horde167290), foreign/private and static objects remain isolated."
+  },
+  "findings": [
+    {
+      "priority": 2,
+      "id": "intro-rapid-reaccept-duplicate",
+      "symbols": [
+        "quest_harpy_problem::OnQuestStatusChange",
+        "HarpyDepartureEvent::Execute",
+        "HarpyDepartureEvent::CancelMissionDeparture"
+      ],
+      "repro": "Accept intro, abandon/reaccept before500ms. Old pending intro event not cancelled; status returns valid before both old/new Execute, creating duplicate owned intro replacements/routes/speech.",
+      "status": "Resolved in final source32dc3f23270f...; independent read-only delta review passes. Actual native EventProcessor fixture is owned by mob_speech and remains a separately reported check."
+    }
+  ],
+  "noOtherActionableHighImpactFinding": true,
+  "limits": [
+    "Read-only source/core andSQLaudit, not a full server map/pathfinding or native DB application test.",
+    "Actual native event fixture and full core compilation are separately owned validation."
+  ],
+  "unresolvedFindings": [],
+  "sourceEditedByThisAgent": false
+}

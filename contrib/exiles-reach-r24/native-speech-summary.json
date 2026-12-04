@@ -2,7 +2,7 @@
   "scope": "Read-only four native71263 captures. Direct sound starts, matching CHAT and Conversation fields are exactly framed; no client render/audio stream was recorded.",
   "captures": [
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "objectSounds": 10,
       "npcChats": 8,
@@ -11,7 +11,7 @@
       "conversationErrors": []
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "objectSounds": 10,
       "npcChats": 8,
@@ -20,7 +20,7 @@
       "conversationErrors": []
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "objectSounds": 10,
       "npcChats": 9,
@@ -29,7 +29,7 @@
       "conversationErrors": []
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "objectSounds": 4,
       "npcChats": 3,
@@ -48,7 +48,7 @@
   },
   "rescuedDirectLines": [
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "soundPacket": 15137,
       "soundMs": 285856,
       "chatPacket": 15141,
@@ -71,10 +71,10 @@
         163.20782470703125
       ],
       "chatDisplaySeconds": 0.0,
-      "soundDurationMs": null
+      "soundDurationMs": 4053.3333333333335
     },
     {
-      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "capture": "sha256:76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
       "soundPacket": 17359,
       "soundMs": 392384,
       "chatPacket": 17362,
@@ -100,7 +100,7 @@
       "soundDurationMs": null
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "soundPacket": 16370,
       "soundMs": 318379,
       "chatPacket": 16375,
@@ -123,10 +123,10 @@
         163.1870574951172
       ],
       "chatDisplaySeconds": 0.0,
-      "soundDurationMs": null
+      "soundDurationMs": 10460.498866213153
     },
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "soundPacket": 18756,
       "soundMs": 416424,
       "chatPacket": 18760,
@@ -152,7 +152,7 @@
       "soundDurationMs": null
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "soundPacket": 13102,
       "soundMs": 207762,
       "chatPacket": 13106,
@@ -175,10 +175,10 @@
         163.20782470703125
       ],
       "chatDisplaySeconds": 0.0,
-      "soundDurationMs": null
+      "soundDurationMs": 4053.3333333333335
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "soundPacket": 15041,
       "soundMs": 317740,
       "chatPacket": 15043,
@@ -204,7 +204,7 @@
       "soundDurationMs": null
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "soundPacket": 10622,
       "soundMs": 77635,
       "chatPacket": 10624,
@@ -227,10 +227,10 @@
         163.20782470703125
       ],
       "chatDisplaySeconds": 0.0,
-      "soundDurationMs": null
+      "soundDurationMs": 4053.3333333333335
     },
     {
-      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "capture": "sha256:02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
       "soundPacket": 12821,
       "soundMs": 199859,
       "chatPacket": 12819,
@@ -258,7 +258,7 @@
   ],
   "closestNativePairs": [
     {
-      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "capture": "sha256:b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
       "rescuedEntry": 167298,
       "rescuedSoundPacket": 16370,
       "rescuedSoundKit": 157187,
@@ -278,7 +278,7 @@
       "mobAttackStartMs": 320351
     },
     {
-      "capture": "20261204-062316-78989-ed760939.pkt",
+      "capture": "sha256:f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
       "rescuedEntry": 153211,
       "rescuedSoundPacket": 13102,
       "rescuedSoundKit": 152953,
@@ -308,12 +308,40 @@
     "Boss kit157698/BroadcastText0 starts inside the bossConversation interval in all4 captures. It has no matchingCHAT; classify it as boss object sound rather than assuming spoken dialog.",
     "No ordinary harpy sound is captured close after any rescued outro line. The nearest preceding boss sound is17.3–29.2s earlier, which does not explain an outro overlap locally.",
     "In the Horde closepair harpy aggrosound coincides with ATTACK_START1972ms after spawn. Current scripted immediate AttackStart(owner) at summon can trigger local aggrospeech earlier than this native sample. This is a timing hypothesis requiring motion/contact review, not a reason to postpone the whole wave untilVOends.",
-    "Packet sequencing alone cannot establish simultaneous audible playback, cancellation, ducking or client dialogpriority. Those depend on SoundKit/BroadcastText metadata and the renderer."
+    "Packet sequencing alone cannot establish simultaneous audible playback, cancellation, ducking or client dialogpriority. Those depend on SoundKit/BroadcastText metadata and the renderer.",
+    "Measured ruRU intro resources last4053.333333ms(Meredy) and10460.498866ms(Herbert). Native harpySOUND+CHAT occur2923/3025ms and1972/2092ms after their respective introSoundstarts, inside both resource windows. This proves serverevents are present; audiblemixing remainsunknown."
   ],
   "unresolved": [
-    "Actual ruRU audiofile durations for152953/152954/157187/157190 andharpy150249/150255.",
-    "VoiceOverPriorityID/DialogType/MixGroup/MaxInstances client behavior; no such values inobjectsoundpacket.",
-    "Which Meredy line the user hears overlapping (intro or outro), if reproduction context is not yet available."
+    "Actual ruRU outro durations for152954/157190 andharpy150249/150255 were not measured.",
+    "Undocumentedclient audiblerendering/ducking/interruption behavior is not established from packetpresence.",
+    "SoundKit/BroadcastText metadata has no discoveredexplicitprioritydifference between these voices; numericmatching alone does not establish clientarbitration."
   ],
-  "recommendation": "Preserve native objectSound semantics andBroadcastTextIDs. Verify priority metadata and actual audio before adding a universalvoice delay. Review initial enemyengage timing if localaggro voices trigger atspawn; native closeexample triggers atactualattackstart1972ms later."
+  "recommendation": "Preserve native objectSound semantics andBroadcastTextIDs. Verify priority metadata and actual audio before adding a universalvoice delay. Review initial enemyengage timing if localaggro voices trigger atspawn; native closeexample triggers atactualattackstart1972ms later.",
+  "measuredIntroClipDurations": [
+    {
+      "broadcastTextId": 177026,
+      "soundKitId": 152953,
+      "fileDataId": 3488767,
+      "locale": "ruRU",
+      "samples": 89376,
+      "sampleRate": 22050,
+      "durationMs": 4053.3333333333335,
+      "sha256": "792412b2733603284e9182a1b8afc0709a31bc9bed6667a4618cf79992015e8f"
+    },
+    {
+      "broadcastTextId": 196511,
+      "soundKitId": 157187,
+      "fileDataId": 3587584,
+      "locale": "ruRU",
+      "samples": 230654,
+      "sampleRate": 22050,
+      "durationMs": 10460.498866213153,
+      "proposedCeilMs": 10461,
+      "sha256": "357161581abc44ee89146aa2b9d687b7aa78942dcf91549c597dd34e1f7b4faa",
+      "sameBytesInBuilds": [
+        70961,
+        71263
+      ]
+    }
+  ]
 }

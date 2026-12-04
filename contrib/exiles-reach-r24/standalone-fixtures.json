@@ -1,0 +1,70 @@
+{
+  "passed": true,
+  "fullServerCompileAndNativeSQL": "parent agent performs separately",
+  "ports": {
+    "repair": {
+      "passed": true,
+      "branch": "publish/repair-your-gear-r24",
+      "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "sourceSha256": "79f7f8c074fc5f5f5382f09c4c9943ab53257cc270b7a1ab9b2fc36c3001a96e",
+      "sqlSha256": "846f83f935db5e78473b1c3b4f19f8e1497500d2b5d677ed251e5dc555402355",
+      "actualExtractedFragmentSha256": "b442b6d4fa93500eb1f11cb8f9e75b1f32bad62e8b6b06d1cd54876c4fb05e2f",
+      "scenarioGroups": 21,
+      "coverage": [
+        "both faction objective credits",
+        "reaccept already repaired",
+        "all native repair inventory positions",
+        "bank/buyback exclusion",
+        "inactive/completed/rewarded quests",
+        "abandon/login cleanup",
+        "nonplayer safety",
+        "duplicate aura/credit",
+        "DB2 periodic effect0/500ms"
+      ],
+      "limitations": "Actual complete candidate namespace compiled unchanged; inventory, player, aura and callback interfaces are stubs. Empty repair inventory is an explicit inferred satisfaction policy.",
+      "compilerWarnings": "",
+      "fixtureOutput": "21 actual periodic repair script cases passed",
+      "exactPreparedCandidateApplied": true,
+      "sharedTreasureFinalScope": false,
+      "upstreamOriginalLinesRemoved": 0,
+      "reverseSourcePatchCheck": true,
+      "diffCheck": true,
+      "productionOrDatabaseMutations": false,
+      "committed": false,
+      "pushed": false
+    },
+    "treasure": {
+      "passed": true,
+      "branch": "publish/stolen-supplies-r24",
+      "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+      "sourceSha256": "f9e481d97c6fca8e6b4d98e252ee6c45e0653e7dce5a73ced1842085549758e4",
+      "sqlSha256": "5e03367470a8d699a499bac3981e6e07c0df7aaf6b28e7284c7049a5e35c21ec",
+      "actualExtractedFragmentSha256": "e6b841787fbb286e0096f1bd744a888dcdc623049bf649cb94daef37575d61d8",
+      "scenarioGroups": 28,
+      "coverage": [
+        "both329918/329919 profiles",
+        "observed level4/6 Quilboar and level7 Stolen model",
+        "unobserved level extrapolation labelled",
+        "pending personal loot reopen",
+        "collected marker guard",
+        "independent players",
+        "dead/map/entry guards",
+        "content tuning/rate",
+        "missing XP row and persisted-marker fixture",
+        "same-player cross-chest marker isolation",
+        "exact Quilboar SQL subset first/repeat/preservation fixture"
+      ],
+      "limitations": "Actual complete candidate struct compiled unchanged; engine/loot/persistence interfaces are stubs. No live relog, native personal-loot generation or XP reason10 parity is proved. Only mail armor is observed; other class variants and all guaranteed rates are explicit proposals.",
+      "compilerWarnings": "",
+      "fixtureOutput": "",
+      "exactPreparedCandidateApplied": false,
+      "sharedTreasureFinalScope": true,
+      "upstreamOriginalLinesRemoved": 0,
+      "reverseSourcePatchCheck": true,
+      "diffCheck": true,
+      "productionOrDatabaseMutations": false,
+      "committed": false,
+      "pushed": false
+    }
+  }
+}

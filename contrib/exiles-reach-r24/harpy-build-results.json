@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "worldserverLinked": true,
+  "noPchSyntaxPassed": true,
+  "translationUnits": [
+    {
+      "source": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+      "returncode": 0,
+      "pchRemoved": true
+    },
+    {
+      "source": "src/server/game/Entities/GameObject/GameObject.cpp",
+      "returncode": 0,
+      "pchRemoved": true
+    },
+    {
+      "source": "src/server/game/Texts/CreatureTextMgr.cpp",
+      "returncode": 0,
+      "pchRemoved": true
+    }
+  ],
+  "sourceHashes": {
+    "src/server/scripts/ExilesReach/zone_exiles_reach.cpp": "32dc3f23270fdcd09c35f502cfb4c52dd073598fdf48ec63eacf266cb5c8c580",
+    "src/server/game/AI/CoreAI/GameObjectAI.h": "5b1a89789b7a5ad48376d40f375252b33f3e5e5a841de8aefd6d0ca5bc28e3d2",
+    "src/server/game/Entities/GameObject/GameObject.cpp": "d04cb42842323c295c02d4f7b8dd111b0bdc0b3ff552a95c4036e41d6a02ea06",
+    "src/server/game/Texts/CreatureTextMgr.h": "b63774c2603327e4d65876e4d44bf6065f1716040e2561e014a7a894da711068",
+    "src/server/game/Texts/CreatureTextMgr.cpp": "26e962f08c17d1bac9b9fe19d83d85e42681a02e6a0f35aba8cfc22379be3a05"
+  },
+  "worldserverSHA256": "785bba9f2e5e190dd5144657ec937f19dea9c015dc591e50ea0089fcca0739e3",
+  "method": "Incremental standalone worldserver build; complete fresh master source tree plus only final Harpy changes; all five changed source hashes verified inside final image; three direct no-PCH translation units.",
+  "imageId": "sha256:f08fef1d41fb7c4c64768d651d459b4efd62522ae90a28ebe52ddafa82380881"
+}
