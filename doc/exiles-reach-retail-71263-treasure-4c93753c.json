@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "kind": "additional_treasure_implementation_evidence",
+  "build": 71263,
+  "abandoned_spawn": {
+    "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+    "entry": 339770,
+    "packet": 27122,
+    "elapsed_ms": 370510,
+    "payload_sha256": "8713211fc2652953fc6becda7d3b61dc7ab64d34a3e9cbec43274af1c72f4b01",
+    "map_id": 2175,
+    "position": [
+      -108.31944274902344,
+      -2448.069580078125,
+      15.123478889465332
+    ],
+    "orientation": 3.8863365650177,
+    "packed_rotation": "0xFEA813F6E71119D5",
+    "rotation_payload_offset": 51,
+    "quaternion_xyzw": [
+      -0.010496139526367188,
+      -0.01776885986328125,
+      -0.9311933517456055,
+      0.36394098469255587
+    ],
+    "repack_exact": true,
+    "note": "Inverse of native GameObject::UpdatePackedRotation; quaternion sign may be reversed with equivalent rotation. Quantization precision retained."
+  },
+  "native_metadata": {
+    "entry": 339770,
+    "vignette_id": 4019,
+    "personal_loot_id": 99780,
+    "visible_tracking_quest_id": 58380,
+    "reward_quest_id": 0,
+    "db2_waist_counterpart_ids": [
+      174807,
+      174808,
+      174809,
+      174810
+    ],
+    "inventory_type": 6,
+    "counterpart_membership": "Only mail174809 is directly captured in this chest; the other three belt variants and zone armor masks are completion proposals."
+  },
+  "stolen_supplies_count": {
+    "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+    "source_entry": 329919,
+    "packet": 21129,
+    "elapsed_ms": 453718,
+    "payload_sha256": "2a09289c758bb4af4358e4ecfb9e659c757d3e92b2644c34c50bb534c47b854f",
+    "items": [
+      {
+        "item_id": 175241,
+        "quantity": 7,
+        "slot": 0,
+        "client_requests": [
+          21294
+        ],
+        "server_slot_removals": [
+          21299
+        ]
+      },
+      {
+        "item_id": 175242,
+        "quantity": 1,
+        "slot": 1,
+        "client_requests": [
+          21271
+        ],
+        "server_slot_removals": [
+          21273
+        ]
+      },
+      {
+        "item_id": 174813,
+        "quantity": 1,
+        "slot": 2,
+        "client_requests": [
+          21245
+        ],
+        "server_slot_removals": [
+          21247
+        ]
+      }
+    ],
+    "scope": "Observed quantity7 rules out the earlier4..5 implementation range; the new4..7 range remains a bounded proposal, not a measured global distribution."
+  },
+  "implementation_policy": [
+    "Keep native personal loot99780 and Vignette4019; native visible collection marker58380 is not fabricated.",
+    "Keep real source329918/329919 behavior; add only339770\u219258380 to the shared helper.",
+    "Guaranteed ordinary junk/armor and inferred class counterparts are explicit completion proposals, not measured Retail probabilities.",
+    "Phase0/7200s respawn inherit current zone treasure conventions; permanent visibility/respawn are not proven by a single CREATE.",
+    "Campfire personal loot99778 already supplies quest-required174074 and is not changed."
+  ],
+  "validation": {
+    "source_sha256": "714a68e6bd72be50d630cb0f0cb0acd684f5e544fbc13b773023372e295c31d1",
+    "extracted_helper_sha256": "682be4a0596122ec38a5eed0fd542b760bf66a3c5f8116ff6e024a751e95f135",
+    "actual_helper_cases": 45,
+    "helper_scope": "Actual production helper compiled C++23 with Wall/Wextra/Werror and executed against bounded engine substitutes; no full-world/client execution.",
+    "sql_invariant_cases": 11,
+    "sql_invariant_scope": "Actual SQL on SQLite column projections, including nonunique loot keys/idempotence/foreign preservation; native MySQL validation is pending.",
+    "client_retest_performed": false
+  }
+}
