@@ -1,0 +1,32 @@
+{
+  "client_build": 71263,
+  "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+  "files": [
+    {
+      "file": "limits.txt",
+      "sha256": "2ab787a4a0a3af0bb3cd08b02ad3a333226722a253d7f40fdd60a0ac7d37ba0b",
+      "bytes": 714
+    },
+    {
+      "file": "native-sql.json",
+      "sha256": "47f4d62d9b85413964946c6cefe58f9a6bc71d25b73b464ffd654fa78c116884",
+      "bytes": 1735
+    },
+    {
+      "file": "survival.json",
+      "sha256": "c1fdd3b15952024cf348e87191074a6aa0208fd410b85515cd80d7dd8c12058b",
+      "bytes": 17050
+    },
+    {
+      "file": "trap-placement.json",
+      "sha256": "1ca6028fa28e69450ec76711aeca3fcf4addcca4ac461b78dd22fe3add9c8aa3",
+      "bytes": 4658
+    },
+    {
+      "file": "validation.json",
+      "sha256": "2a3797d837c0ecdf3ce393a5955357179272a4a00e8662c71d48ea44f8251c80",
+      "bytes": 4381
+    }
+  ],
+  "privacy_scan": "Explicit field whitelist; no player/actor identity keys, private paths, raw capture data or runtime images"
+}

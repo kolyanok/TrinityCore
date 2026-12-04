@@ -1,0 +1,177 @@
+{
+  "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+  "rejection_count": 6,
+  "accepted_sample_count": 6,
+  "public_speaker": 161666,
+  "conversation": 13706,
+  "line": 34158,
+  "broadcast_text": 191038,
+  "actor": 74936,
+  "native_line_next": 0,
+  "recorded_last_line_end_ms": [
+    6675
+  ],
+  "cooldown_clear": {
+    "spell_id": 321164,
+    "opcode": "0x47016A",
+    "count": 6,
+    "all_clear_on_hold": false,
+    "all_is_pet": false
+  },
+  "cooldown_event": {
+    "spell_id": 321165,
+    "opcode": "0x470169",
+    "count": 6,
+    "interpretation": "CooldownEvent on child summon spell; not an instruction to clear every cooldown."
+  },
+  "boundary_policy": {
+    "shape": "2Dcircle",
+    "center": [
+      179.73611450195312,
+      -2285.69970703125
+    ],
+    "radius": 22,
+    "max_rejected_distance": 21.03869613005499,
+    "min_accepted_distance": 23.247410976937125,
+    "confidence": "Explicit server policy fitting observed samples; exact retail boundary is unproven."
+  },
+  "native_audit": {
+    "spell_casting_requirements": "None for all seven chain spells",
+    "static_area_triggers": "No native map2175 rows found; dynamic/server conditions not thereby ruled out.",
+    "reset_history": "ResetCooldown321164(true) only; Category0/ChargeCategory0; Recovery30000/GCD1500; no CancelGlobalCooldown or ResetAllCooldowns."
+  },
+  "client_build": 71263,
+  "recorded_attempts": [
+    {
+      "packet": 39644,
+      "elapsed_ms": 1273377,
+      "destination": [
+        160.6364288330078,
+        -2340.62841796875,
+        85.4528579711914
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "packet": 40741,
+      "elapsed_ms": 1316890,
+      "destination": [
+        201.46372985839844,
+        -2293.96728515625,
+        80.73849487304688
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "packet": 41184,
+      "elapsed_ms": 1349075,
+      "destination": [
+        204.36868286132812,
+        -2287.94970703125,
+        80.73756408691406
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "packet": 42009,
+      "elapsed_ms": 1390754,
+      "destination": [
+        200.67044067382812,
+        -2287.792724609375,
+        80.73756408691406
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 42153,
+      "elapsed_ms": 1398625,
+      "destination": [
+        183.46246337890625,
+        -2290.5029296875,
+        81.80841064453125
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 42266,
+      "elapsed_ms": 1405454,
+      "destination": [
+        182.1626434326172,
+        -2284.052734375,
+        81.84841918945312
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 42383,
+      "elapsed_ms": 1411521,
+      "destination": [
+        188.2693634033203,
+        -2277.9169921875,
+        81.85761260986328
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 42539,
+      "elapsed_ms": 1421737,
+      "destination": [
+        174.04400634765625,
+        -2293.050537109375,
+        81.84862518310547
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 42614,
+      "elapsed_ms": 1425973,
+      "destination": [
+        177.60311889648438,
+        -2306.388671875,
+        82.43536376953125
+      ],
+      "outcome": "rejected"
+    },
+    {
+      "packet": 43355,
+      "elapsed_ms": 1468350,
+      "destination": [
+        203.83602905273438,
+        -2293.55029296875,
+        80.73812866210938
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "packet": 45043,
+      "elapsed_ms": 1544227,
+      "destination": [
+        251.41091918945312,
+        -2314.98828125,
+        80.82386779785156
+      ],
+      "outcome": "accepted"
+    },
+    {
+      "packet": 46303,
+      "elapsed_ms": 1587889,
+      "destination": [
+        206.944091796875,
+        -2284.51611328125,
+        80.73756408691406
+      ],
+      "outcome": "accepted"
+    }
+  ],
+  "implementation_policy": {
+    "refund": "ResetCooldown321164(true) immediately on failure, before speech; normal GCD and other abilities remain unchanged",
+    "camp_boundary": "22-yard closed2Dcircle fitting the observed gap; exact Retail shape and threshold are not established",
+    "failed_trap": "Reject the private trap before arming, without starting the linked companion/stalker chain"
+  },
+  "native_broadcast": {
+    "enUS": "Place the trap further from the camp. The beast won't be lured out if it's too close to us.",
+    "ruRU": "Размести ловушку подальше от лагеря. Зверь не придет, если мы будем слишком близко.",
+    "sound_kit": 152924
+  },
+  "client_retest_performed": false
+}

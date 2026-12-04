@@ -1,0 +1,500 @@
+{
+  "schema_version": 1,
+  "kind": "bounded_retail_one_hp_observations",
+  "build": 71263,
+  "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+  "windows": [
+    {
+      "window": 1,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 155199,
+      "name": "Kee-La",
+      "floor": {
+        "packet": 27574,
+        "elapsed_ms": 718972,
+        "health": 1,
+        "payload_sha256": "a7c0581269df7b9929f9e4f4d88a22e823ce5d437bbe5458d94ce0d80402bd56",
+        "fields_sha256": "db7a2e578d07d48cbae65357b3bea15e80ea4f83bec286ea6b92cdcedaf7b400"
+      },
+      "exclusive_boundary": {
+        "packet": 27729,
+        "elapsed_ms": 724350,
+        "kind": "unsupported_health_block"
+      },
+      "positive_incoming_hits": 1,
+      "hit_kinds": {
+        "periodic": 1
+      },
+      "direct_hits_with_overkill": 0,
+      "direct_hits_damage_minus_overkill_equals_one": 0,
+      "melee_victim_states": {},
+      "first_hit": {
+        "packet": 27617,
+        "elapsed_ms": 721792,
+        "kind": "periodic",
+        "damage": 11,
+        "spell_id": 317561,
+        "effects": [
+          {
+            "effect": 3,
+            "amount": 11,
+            "original_damage": 16,
+            "overkill": 10
+          }
+        ]
+      },
+      "last_hit": {
+        "packet": 27617,
+        "elapsed_ms": 721792,
+        "kind": "periodic",
+        "damage": 11,
+        "spell_id": 317561,
+        "effects": [
+          {
+            "effect": 3,
+            "amount": 11,
+            "original_damage": 16,
+            "overkill": 10
+          }
+        ]
+      },
+      "floor_to_last_positive_hit_ms": 2820,
+      "outgoing_combat_logs_in_window": 5,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 26303,
+        "elapsed_ms": 690964,
+        "source": "create",
+        "unit_flags": 526592,
+        "unit_flags2": 2048,
+        "unit_flags3": 0,
+        "unit_flags4": 0,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 2,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 155197,
+      "name": "Henry Garrick",
+      "floor": {
+        "packet": 31355,
+        "elapsed_ms": 905953,
+        "health": 1,
+        "payload_sha256": "fa6e3ac9e5761dd9e39c4df77dc29adda74f009e07cf2603e298cac903843c0b",
+        "fields_sha256": "7a3d5dcc0ddfc970e07bfda5b4d6f4dde588f22789797675653cdbf7997ea373"
+      },
+      "exclusive_boundary": {
+        "packet": 33122,
+        "elapsed_ms": 1015574,
+        "kind": "later_health_value",
+        "health": 301
+      },
+      "positive_incoming_hits": 108,
+      "hit_kinds": {
+        "spell": 17,
+        "melee": 91
+      },
+      "direct_hits_with_overkill": 108,
+      "direct_hits_damage_minus_overkill_equals_one": 108,
+      "melee_victim_states": {
+        "1": 91
+      },
+      "first_hit": {
+        "packet": 31362,
+        "elapsed_ms": 906275,
+        "kind": "spell",
+        "damage": 8,
+        "overkill": 7,
+        "spell_id": 275012
+      },
+      "last_hit": {
+        "packet": 32883,
+        "elapsed_ms": 1014283,
+        "kind": "melee",
+        "damage": 6,
+        "overkill": 5,
+        "victim_state": 1
+      },
+      "floor_to_last_positive_hit_ms": 108330,
+      "outgoing_combat_logs_in_window": 48,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 30625,
+        "elapsed_ms": 876429,
+        "source": "update",
+        "unit_flags": 526336,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 3,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 155199,
+      "name": "Kee-La",
+      "floor": {
+        "packet": 32346,
+        "elapsed_ms": 970915,
+        "health": 1,
+        "payload_sha256": "8aff494150eddf762387ff3c373002f509df76eee518feae4a78e849951417ad",
+        "fields_sha256": "7a3d5dcc0ddfc970e07bfda5b4d6f4dde588f22789797675653cdbf7997ea373"
+      },
+      "exclusive_boundary": {
+        "packet": 32894,
+        "elapsed_ms": 1014362,
+        "kind": "later_health_value",
+        "health": 301
+      },
+      "positive_incoming_hits": 16,
+      "hit_kinds": {
+        "melee": 12,
+        "spell": 4
+      },
+      "direct_hits_with_overkill": 16,
+      "direct_hits_damage_minus_overkill_equals_one": 16,
+      "melee_victim_states": {
+        "1": 12
+      },
+      "first_hit": {
+        "packet": 32384,
+        "elapsed_ms": 974823,
+        "kind": "melee",
+        "damage": 7,
+        "overkill": 6,
+        "victim_state": 1
+      },
+      "last_hit": {
+        "packet": 32838,
+        "elapsed_ms": 1013033,
+        "kind": "melee",
+        "damage": 6,
+        "overkill": 5,
+        "victim_state": 1
+      },
+      "floor_to_last_positive_hit_ms": 42118,
+      "outgoing_combat_logs_in_window": 50,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 30674,
+        "elapsed_ms": 878019,
+        "source": "update",
+        "unit_flags": 526592,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 4,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 155199,
+      "name": "Kee-La",
+      "floor": {
+        "packet": 34558,
+        "elapsed_ms": 1075726,
+        "health": 1,
+        "payload_sha256": "e64acc746361d04389ad8611a28b27b9d3bc9338a3abb602d0228a8a2315e04d",
+        "fields_sha256": "7a3d5dcc0ddfc970e07bfda5b4d6f4dde588f22789797675653cdbf7997ea373"
+      },
+      "exclusive_boundary": {
+        "packet": 34752,
+        "elapsed_ms": 1082615,
+        "kind": "unsupported_health_block"
+      },
+      "positive_incoming_hits": 2,
+      "hit_kinds": {
+        "periodic": 2
+      },
+      "direct_hits_with_overkill": 0,
+      "direct_hits_damage_minus_overkill_equals_one": 0,
+      "melee_victim_states": {},
+      "first_hit": {
+        "packet": 34674,
+        "elapsed_ms": 1078779,
+        "kind": "periodic",
+        "damage": 12,
+        "spell_id": 317561,
+        "effects": [
+          {
+            "effect": 3,
+            "amount": 12,
+            "original_damage": 16,
+            "overkill": 11
+          }
+        ]
+      },
+      "last_hit": {
+        "packet": 34714,
+        "elapsed_ms": 1081711,
+        "kind": "periodic",
+        "damage": 12,
+        "spell_id": 317561,
+        "effects": [
+          {
+            "effect": 3,
+            "amount": 12,
+            "original_damage": 16,
+            "overkill": 11
+          }
+        ]
+      },
+      "floor_to_last_positive_hit_ms": 5985,
+      "outgoing_combat_logs_in_window": 6,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 33316,
+        "elapsed_ms": 1026580,
+        "source": "update",
+        "unit_flags": 526592,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 5,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 167375,
+      "name": "Dwarf practice bear",
+      "floor": {
+        "packet": 48620,
+        "elapsed_ms": 1680557,
+        "health": 1,
+        "payload_sha256": "ac3194da530091d07da3b4c35739277db2d43b71d07d2b1bb4b36453564fd441",
+        "fields_sha256": "7a3d5dcc0ddfc970e07bfda5b4d6f4dde588f22789797675653cdbf7997ea373"
+      },
+      "exclusive_boundary": {
+        "packet": 48859,
+        "elapsed_ms": 1692302,
+        "kind": "visibility_remove",
+        "wire_remove_category": "destroyed"
+      },
+      "positive_incoming_hits": 4,
+      "hit_kinds": {
+        "spell": 4
+      },
+      "direct_hits_with_overkill": 4,
+      "direct_hits_damage_minus_overkill_equals_one": 4,
+      "melee_victim_states": {},
+      "first_hit": {
+        "packet": 48647,
+        "elapsed_ms": 1681645,
+        "kind": "spell",
+        "damage": 50636,
+        "overkill": 50635,
+        "spell_id": 75
+      },
+      "last_hit": {
+        "packet": 48769,
+        "elapsed_ms": 1687810,
+        "kind": "spell",
+        "damage": 49512,
+        "overkill": 49511,
+        "spell_id": 75
+      },
+      "floor_to_last_positive_hit_ms": 7253,
+      "outgoing_combat_logs_in_window": 0,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 48563,
+        "elapsed_ms": 1678735,
+        "source": "update",
+        "unit_flags": 526336,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 6,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 167375,
+      "name": "Dwarf practice bear",
+      "floor": {
+        "packet": 50086,
+        "elapsed_ms": 1736648,
+        "health": 1,
+        "payload_sha256": "c49db5243636af5836235daad14e404775d755f2c64f0caf30a0721c4f654123",
+        "fields_sha256": "7a3d5dcc0ddfc970e07bfda5b4d6f4dde588f22789797675653cdbf7997ea373"
+      },
+      "exclusive_boundary": {
+        "packet": 50399,
+        "elapsed_ms": 1760437,
+        "kind": "visibility_remove",
+        "wire_remove_category": "destroyed"
+      },
+      "positive_incoming_hits": 7,
+      "hit_kinds": {
+        "spell": 7
+      },
+      "direct_hits_with_overkill": 7,
+      "direct_hits_damage_minus_overkill_equals_one": 7,
+      "melee_victim_states": {},
+      "first_hit": {
+        "packet": 50108,
+        "elapsed_ms": 1737973,
+        "kind": "spell",
+        "damage": 48182,
+        "overkill": 48181,
+        "spell_id": 75
+      },
+      "last_hit": {
+        "packet": 50284,
+        "elapsed_ms": 1752907,
+        "kind": "spell",
+        "damage": 48913,
+        "overkill": 48912,
+        "spell_id": 75
+      },
+      "floor_to_last_positive_hit_ms": 16259,
+      "outgoing_combat_logs_in_window": 0,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 49518,
+        "elapsed_ms": 1734963,
+        "source": "update",
+        "unit_flags": 526336,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    },
+    {
+      "window": 7,
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "entry": 167375,
+      "name": "Dwarf practice bear",
+      "floor": {
+        "packet": 53451,
+        "elapsed_ms": 1957061,
+        "health": 1,
+        "payload_sha256": "60d6d58bd615386cad2cb9e51a68c1acf79fdade1c17690ba12273585df20774",
+        "fields_sha256": "8907958e134f819fe040bacd9a37a2b184f40fcbe3e6815920eea6633b7cc10f"
+      },
+      "exclusive_boundary": {
+        "packet": 54893,
+        "elapsed_ms": 2030399,
+        "kind": "visibility_remove",
+        "wire_remove_category": "destroyed"
+      },
+      "positive_incoming_hits": 49,
+      "hit_kinds": {
+        "spell": 48,
+        "melee": 1
+      },
+      "direct_hits_with_overkill": 49,
+      "direct_hits_damage_minus_overkill_equals_one": 49,
+      "melee_victim_states": {
+        "1": 1
+      },
+      "first_hit": {
+        "packet": 53456,
+        "elapsed_ms": 1957331,
+        "kind": "spell",
+        "damage": 49331,
+        "overkill": 49330,
+        "spell_id": 75
+      },
+      "last_hit": {
+        "packet": 54837,
+        "elapsed_ms": 2030399,
+        "kind": "melee",
+        "damage": 2815,
+        "overkill": 2814,
+        "victim_state": 1
+      },
+      "floor_to_last_positive_hit_ms": 73338,
+      "outgoing_combat_logs_in_window": 0,
+      "explicit_target_death_reports_in_window": 0,
+      "prior_reference_flag_observation": {
+        "packet": 53343,
+        "elapsed_ms": 1951234,
+        "source": "update",
+        "unit_flags": 526336,
+        "meaning": "Raw reference fields at this packet only; no continuity or invulnerability flag is inferred."
+      },
+      "supported_zero_health_in_window": 0,
+      "unsupported_target_unit_blocks_in_window": 0
+    }
+  ],
+  "additional_coverage": {
+    "horde_capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+    "horde_supported_health_samples": [
+      {
+        "entry": 167300,
+        "samples": 10,
+        "minimum": 175
+      },
+      {
+        "entry": 167301,
+        "samples": 9,
+        "minimum": 175
+      }
+    ],
+    "short_new_capture": "The other newly ingested short capture has no target health-floor observations."
+  },
+  "coverage_limits": {
+    "alliance_companions": "Repeated incoming damage after Health=1 is directly observed for Henry Garrick155197 and Kee-La155199.",
+    "horde_companions": "Bo167300 and Shuja167301 take damage in an older capture, but the lowest supported health sample is175. No direct Horde1HP claim.",
+    "practice_races": "Three distinct Dwarf167375 instances are observed at1HP. Protection for the other scripted race variants is role-consistency implementation policy, not direct wire proof.",
+    "time": "The observations establish bounded survival windows, not permanent invulnerability. Each window stops before the first later health value, unsupported unit block, or visibility removal.",
+    "removal": "OBJECT_REMOVE destroyed denotes a wire visibility category and does not establish death or its cause.",
+    "health_schema": "Reference field38 Health and field39 MaxHealth correlated with combat; not newly runtime verified or a full UnitData schema proof.",
+    "log_health": "Optional combat SpellCastLogData.Health is not treated as a life-state oracle; some living actors report0.",
+    "flags": "No replicated UnitData flag is identified as permanent invulnerability. The chosen core SetUnkillable API sets a server static flag.",
+    "implementation": "Existing Harpy instance protection is unchanged. Native SetUnkillable is suitable for the personal practice summon: it clamps external lethal damage to Health-1 while preserving normal damage, threat, healing and scripted cleanup; self-damage is excluded by the native condition."
+  },
+  "validation": {
+    "combat_layout_packets": 3522,
+    "combat_layout_failures": 0,
+    "combat_bindings": [
+      {
+        "opcode": "0x4d002c",
+        "passed": 1699,
+        "failed": 0
+      },
+      {
+        "opcode": "0x690020",
+        "passed": 1423,
+        "failed": 0
+      },
+      {
+        "opcode": "0x690008",
+        "passed": 288,
+        "failed": 0
+      },
+      {
+        "opcode": "0x69000a",
+        "passed": 112,
+        "failed": 0
+      }
+    ],
+    "binding_basis": "Explicit71263 capture-validated layouts with full consumption and independently indexed NPC identity correlation; no blanket opcode category shift.",
+    "update_object_envelopes_fully_consumed": 411,
+    "unsupported_unit_blocks_retained": 32,
+    "target_combat_logs": 1244,
+    "target_combat_logs_with_independent_indexed_npc_identity": 1213,
+    "identity_limit": "Some target-entry GUIDs are not separately present in indexed CREATE/UPDATE observations; these logs are not used in the seven health-floor windows, whose exact NPC identities match UnitData health observations.",
+    "create_prefix": "CREATE unit fields are decoded only through the bounded reference health/flags prefix; opaque suffixes remain unclaimed."
+  },
+  "references": {
+    "wpp_commit": "62422dd148baffa340725acc952f136c3a8078a8",
+    "trinitycore_base_commit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "wpp_files": [
+      "WowPacketParserModule.V12_0_0_65390/Parsers/CombatLogHandler.cs",
+      "WowPacketParserModule.V9_0_1_36216/Parsers/CombatLogHandler.cs",
+      "WowPacketParserModule.V8_0_1_27101/Parsers/SpellHandler.cs"
+    ],
+    "core_files": [
+      "src/server/game/Entities/Object/Updates/UpdateFields.h",
+      "src/server/game/Entities/Creature/Creature.h",
+      "src/server/game/Entities/Unit/Unit.cpp",
+      "src/server/game/Server/Packets/CombatLogPackets.cpp",
+      "src/server/game/Server/Packets/CombatLogPacketsCommon.cpp"
+    ]
+  }
+}

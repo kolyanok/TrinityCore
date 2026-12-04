@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "scope": "Native DDL/all rows of conversation_template and conversation_line_template only; disposable review schema",
+  "production_touched": false,
+  "sql_sha256": "3183c0a5faa834b1dcb4739ba34b5e238b851dbc947122f1f58a52c54429eff7",
+  "baseline_dump_sha256": "403d9d7e7f6e61aca18482311aa93165bec91cc0e64efed1f01b741701a59cdf",
+  "mysql_version": "8.0.46",
+  "baseline": {
+    "conversation_template": {
+      "count": 272,
+      "sha256": "f0cc35e3e98ae48d49d4528fff0394fe0590f20ad66ebedc7559cc75520741d8"
+    },
+    "conversation_line_template": {
+      "count": 757,
+      "sha256": "4dfd08952e62f299070f3055c02ec780f6c833db238569d4592fabea066d00c5"
+    }
+  },
+  "first": {
+    "conversation_template": {
+      "count": 273,
+      "sha256": "d0cb00d9f7bccb42273bb253c3f7041e5b34b298b94ec486fecac426e13d7f29"
+    },
+    "conversation_line_template": {
+      "count": 758,
+      "sha256": "a83d54c122b70afbceedffada2926228d290d85e3c9a9cf9f33dc95801ea4820"
+    }
+  },
+  "repeat": {
+    "conversation_template": {
+      "count": 273,
+      "sha256": "d0cb00d9f7bccb42273bb253c3f7041e5b34b298b94ec486fecac426e13d7f29"
+    },
+    "conversation_line_template": {
+      "count": 758,
+      "sha256": "a83d54c122b70afbceedffada2926228d290d85e3c9a9cf9f33dc95801ea4820"
+    }
+  },
+  "postconditions": {
+    "conversation_id": 13706,
+    "first_line_id": 34158,
+    "texture_kit": 0,
+    "flags": 0,
+    "existing_script_preserved": true,
+    "line_actor_index": 0,
+    "line_camera": 0,
+    "line_flags": 0,
+    "chat_type": 0,
+    "verified_build": 71263
+  },
+  "idempotent": true,
+  "unrelated_preserved": true,
+  "foreign_script_preserved": true,
+  "foreign_rows_preserved": true,
+  "native_restore_exact": true
+}

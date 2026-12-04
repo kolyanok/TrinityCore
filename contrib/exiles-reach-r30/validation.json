@@ -1,0 +1,96 @@
+{
+  "upstream_sources": [
+    {
+      "passed": true,
+      "source_sha256": "7f301077e8f91ee765c1a5ac52c79418f4ecfd24470974762cbeaf28017a3a07",
+      "topic": "hunter",
+      "headers": "Genuine headers for the corresponding published PR base and staged source",
+      "scope": "Complete source C++23 syntax-only Werror noPCH; no native link/client run"
+    },
+    {
+      "passed": true,
+      "source_sha256": "97aaee4844b14b712401f162565ee86de8258bf3d9c1437b542c074ffffbb2b8",
+      "topic": "harpy",
+      "headers": "Genuine headers for the corresponding published PR base and staged source",
+      "scope": "Complete source C++23 syntax-only Werror noPCH; no native link/client run"
+    }
+  ],
+  "combined_fragments": {
+    "passed": true,
+    "upstream_source_sha256": "7f301077e8f91ee765c1a5ac52c79418f4ecfd24470974762cbeaf28017a3a07",
+    "runtime_source_sha256": "31ad5da9ec538e32d692c91c8562d716020fa65005e3523c1861a3b83c0d47bd",
+    "new_trap_helper_identical": true,
+    "trap_ai_identical_to_25_case_candidate": true,
+    "practice_austin_identical_to_native_guard_candidate": true,
+    "runtime_practice_austin_identical": true
+  },
+  "placement_cases": {
+    "passed": true,
+    "cases": 25,
+    "capture_samples": 12,
+    "source_sha256": "e923e064d9f53cb0b5ac84edb510a5e1d9285c01118f533fbcbeda8eb215644b",
+    "scope": "Actual new helper and trapAI in bounded engine substitutes; not client/full-world execution.",
+    "checks": [
+      "all12capture destinations classify correctly",
+      "refund321164 before speech and despawn; normal1500msGCD/unrelated cooldown/charges preserved",
+      "accepted armtimer unchanged; existing owner stalker guard unchanged",
+      "foreign trap never refunds another owner",
+      "missing/private/controlled/wrongmap/wrongphase/nonstatic/ambiguous trainer still refunds and rejects silently",
+      "conversation failure never retains cooldown",
+      "second owner receives isolated publicAustin-bound speech",
+      "explicit22yd policy boundary tested"
+    ]
+  },
+  "native_damage_guard": {
+    "status": "passed",
+    "result": {
+      "cases": 10,
+      "property_checks": 39896,
+      "status": "passed"
+    },
+    "native_extractions": {
+      "Unit.cpp": {
+        "sha256": "245472f946518f226a83d24610881f6d1e893ea94d996d025efb359288f376e7",
+        "unkillable_branch_sha256": "702f3884e70187f0ddab6cb474b795a1aac8b96b97444c4e99227bcd425612e9",
+        "death_condition": "if (health <= damageTaken)\n    {\n        killed = true;"
+      },
+      "Creature.h": {
+        "sha256": "024b3cb195449fd9fee63e3a2089e4f12a09dd4abd0ed5f4074333d3ec7ee6b2",
+        "SetUnkillable_sha256": "2e108eb673172fd9c24f9697c7e0f87903a58225df41d84d4271b2d1ccd4dd30"
+      }
+    },
+    "actual_native_header": "CreatureStaticFlagsHolder from CreatureData.h, not a copied flag-holder implementation",
+    "scope": "Actual candidate race selector/configuration, native SetUnkillable setter and Unit::DealDamage unkillable branch are compiled/executed. Creature health storage/AI callbacks and the final kill operation are instrumented substitutes. No live server/client execution.",
+    "limitations": [
+      "This does not execute full damage/threat/reward or taming engine integration.",
+      "Normal native self-damage exception remains; no immunity flags or fake kill/quest rewards are added."
+    ]
+  },
+  "survival_reader": {
+    "status": "passed",
+    "tests": 10,
+    "floor_windows": 7,
+    "direct_post_floor_hits": 184,
+    "practice_post_floor_hits": 60,
+    "all_floor_windows_boundaries_checked": true,
+    "combat_layout_packets": 3522,
+    "combat_layout_failures": 0
+  },
+  "native_sql_passed": true,
+  "local_linux_worldserver_link_passed": true,
+  "standalone_upstream_validation": "Whole-source genuine-header syntax checks; prior parent standalone link new upstream CI pending. No new standalone Linux link claimed for the changed upstream source.",
+  "client_retest_performed": false,
+  "practice_template_unkillable_flag": {
+    "entries": [
+      167337,
+      167342,
+      167345,
+      167347,
+      167348,
+      167352,
+      167375
+    ],
+    "all_current_template_staticflags1_zero": true,
+    "new_pet_creation": "NativePet creates a fresh object from template flags and does not copy the original creature runtime flags; practice-instance protection does not make the tamed pet unkillable."
+  }
+}
