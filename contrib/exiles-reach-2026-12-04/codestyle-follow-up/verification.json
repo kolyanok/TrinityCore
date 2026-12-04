@@ -1,0 +1,8 @@
+{
+  "schemaOnlyCircleCIWorldSequence": "passed",
+  "fullTDBRequired": false,
+  "files": 106,
+  "workServerModified": false,
+  "codestyle": "passed",
+  "sourceSha256": "63e9ccc99fc24d41c846a3fb9108106ab167dcc03f179adc13d5854f05c87bdf"
+}

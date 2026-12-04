@@ -1,0 +1,9 @@
+Codestyle check script:
+
+  Checking RegEx: '\t'
+  Checking RegEx: '[[:blank:]]$'
+  Checking RegEx: 'TC_LOG_.+GetCounter'
+  Checking RegEx: 'TC_LOG_[^;]+GetCounter'
+  Checking RegEx: '\r?\n\r?\n\r?\n'
+
+Everything looks good
