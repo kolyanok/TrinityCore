@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "observedCases": 3,
+  "changedItems": 17,
+  "db2Effects": 7,
+  "arithmetic": "All observed changes match one percentage-of-maximum interpretation, including repeated loss.",
+  "dispatcher": "explicitly unknown",
+  "privacy": "No identity-bearing keys, full GUIDs, absolute paths or raw assets.",
+  "evidenceSha256": "afacef5c7eb3b746edc6b24030c18c674ca864ecac8e6a45c2382aa028964b37",
+  "scope": "Evidence consistency and privacy checks; not a PR gameplay or compile test."
+}

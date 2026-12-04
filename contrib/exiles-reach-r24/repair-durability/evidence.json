@@ -1,0 +1,521 @@
+{
+  "schemaVersion": 1,
+  "build": 71263,
+  "locale": "ruRU",
+  "conclusion": "Player self-cast 292656 is followed by the captured equipment loss during Who Lurks in the Pit for both factions. The same items are already damaged when Repair Yourself is accepted; that acceptance does not cause this loss.",
+  "provenance": {
+    "sourceEvidenceSha256": "96a0d368e6d345f107031263c5103830668a8362f2358c34ec7a2590932107f6",
+    "db2DumpSha256": "dc6d1997aebd93d7c3694dfd80a836139521b0278401aea5ec3451233613c221",
+    "privacy": "Only packet metadata, capture hashes, spell/quest/creature/item IDs and durability values are exported. No player identities, full GUIDs, raw packets, account data, local paths or audio are included."
+  },
+  "spell": {
+    "id": 292656,
+    "name": "Destroy Items (DNT)",
+    "target": "caster/self",
+    "implicitTarget": 1,
+    "effect": 115,
+    "effectName": "DURABILITY_DAMAGE_PCT",
+    "effects": [
+      {
+        "index": 0,
+        "rowId": 759696,
+        "slot": 4,
+        "slotName": "chest",
+        "percentOfMaxDurability": 100,
+        "triggerSpell": 0
+      },
+      {
+        "index": 1,
+        "rowId": 1184845,
+        "slot": 3,
+        "slotName": "body/shirt",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      },
+      {
+        "index": 2,
+        "rowId": 1184846,
+        "slot": 7,
+        "slotName": "feet",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      },
+      {
+        "index": 3,
+        "rowId": 1184847,
+        "slot": 6,
+        "slotName": "legs",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      },
+      {
+        "index": 4,
+        "rowId": 1184848,
+        "slot": 9,
+        "slotName": "hands",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      },
+      {
+        "index": 5,
+        "rowId": 1184849,
+        "slot": 5,
+        "slotName": "waist",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      },
+      {
+        "index": 6,
+        "rowId": 1184850,
+        "slot": 8,
+        "slotName": "wrists",
+        "percentOfMaxDurability": 90,
+        "triggerSpell": 0
+      }
+    ]
+  },
+  "observedCases": [
+    {
+      "label": "alliance-first",
+      "faction": "Alliance",
+      "captureSha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "quest": 55639,
+      "questAccept": {
+        "packet": 11083,
+        "elapsedMs": 54322,
+        "opcode": "0x3f002f",
+        "payloadBytes": 20,
+        "payloadSha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2"
+      },
+      "damageSpellGo": {
+        "packet": 28340,
+        "elapsedMs": 356840,
+        "opcode": "0x69002c",
+        "payloadSha256": "04a56126893c909a744c4279bfdc3d73af8feda65f0712316db5686dec7fa849",
+        "completePayload": true,
+        "spell": 292656,
+        "caster": "player",
+        "hitTarget": "same player"
+      },
+      "itemUpdate": {
+        "packet": 28364,
+        "elapsedMs": 357303,
+        "opcode": "0x5e0000",
+        "payloadBytes": 2211,
+        "payloadSha256": "06198d322b02d29ce3dac2e74b0bd0526268afea2c94ae360641fd54c0d4960a"
+      },
+      "itemDeltas": [
+        {
+          "item": 187690,
+          "block": 3,
+          "old": 40,
+          "new": 4,
+          "maximum": 40
+        },
+        {
+          "item": 187691,
+          "block": 4,
+          "old": 25,
+          "new": 3,
+          "maximum": 25
+        },
+        {
+          "item": 187692,
+          "block": 2,
+          "old": 55,
+          "new": 0,
+          "maximum": 55
+        },
+        {
+          "item": 187693,
+          "block": 7,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187694,
+          "block": 6,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187695,
+          "block": 5,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        }
+      ],
+      "hrunPrecedingSelfCast": {
+        "packet": 28294,
+        "elapsedMs": 355615,
+        "opcode": "0x69002c",
+        "payloadSha256": "af9f8b5dcbdafc64a7f35cfb28fd4bfc133f7a8848ac7281f833372d2617ebb2",
+        "completePayload": true,
+        "spell": 322352,
+        "casterCreatureEntry": 156900,
+        "hitTarget": "same creature"
+      },
+      "castToItemUpdateMs": 463
+    },
+    {
+      "label": "alliance-repeated",
+      "faction": "Alliance",
+      "captureSha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+      "quest": 55639,
+      "questAccept": {
+        "packet": 10501,
+        "elapsedMs": 55749,
+        "opcode": "0x3f002f",
+        "payloadBytes": 20,
+        "payloadSha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2"
+      },
+      "damageSpellGo": {
+        "packet": 16200,
+        "elapsedMs": 261071,
+        "opcode": "0x69002c",
+        "payloadSha256": "90e68d58c24e1cfffbf2c33af693c5f424b75e1ddec90abcb171ec179890b32c",
+        "completePayload": true,
+        "spell": 292656,
+        "caster": "player",
+        "hitTarget": "same player"
+      },
+      "itemUpdate": {
+        "packet": 16218,
+        "elapsedMs": 261071,
+        "opcode": "0x5e0000",
+        "payloadBytes": 3965,
+        "payloadSha256": "eeb470bfc13fe71d832e6a75404d03554691141fa4cf090f6ac47ae55dd32e32"
+      },
+      "itemDeltas": [
+        {
+          "item": 187690,
+          "block": 30,
+          "old": 4,
+          "new": 0,
+          "maximum": 40
+        },
+        {
+          "item": 187691,
+          "block": 33,
+          "old": 3,
+          "new": 0,
+          "maximum": 25
+        },
+        {
+          "item": 187693,
+          "block": 21,
+          "old": 2,
+          "new": 0,
+          "maximum": 18
+        },
+        {
+          "item": 187694,
+          "block": 29,
+          "old": 2,
+          "new": 0,
+          "maximum": 18
+        },
+        {
+          "item": 187695,
+          "block": 28,
+          "old": 2,
+          "new": 0,
+          "maximum": 18
+        }
+      ],
+      "hrunPrecedingSelfCast": {
+        "packet": 16162,
+        "elapsedMs": 260922,
+        "opcode": "0x69002c",
+        "payloadSha256": "82db8e23da896dba6569e47b588b37fec29087b3b6b2399a028121e5a85c7352",
+        "completePayload": true,
+        "spell": 322352,
+        "casterCreatureEntry": 156900,
+        "hitTarget": "same creature"
+      },
+      "unchangedAlreadyZeroItem": 187692,
+      "castToItemUpdateMs": 0
+    },
+    {
+      "label": "horde-first",
+      "faction": "Horde",
+      "captureSha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "quest": 59949,
+      "questAccept": {
+        "packet": 2108,
+        "elapsedMs": 74395,
+        "opcode": "0x3f002f"
+      },
+      "damageSpellStart": {
+        "packet": 6141,
+        "elapsedMs": 244304,
+        "opcode": "0x69002d",
+        "payloadBytes": 118,
+        "payloadSha256": "52b25dbfea0afc118cbff06ea013087f8151e910f9b8d062230021fd4d5750de",
+        "completePayload": true,
+        "spell": 292656,
+        "caster": "player"
+      },
+      "damageSpellGo": {
+        "packet": 6142,
+        "elapsedMs": 244304,
+        "opcode": "0x69002c",
+        "payloadBytes": 129,
+        "payloadSha256": "8634018e71c0ab5e092acd7f5a810171573d1f7c857ca5e195333d7f6eb18d59",
+        "completePayload": true,
+        "spell": 292656,
+        "caster": "player",
+        "hitTarget": "same player"
+      },
+      "itemUpdate": {
+        "packet": 6170,
+        "elapsedMs": 244632,
+        "opcode": "0x5e0000",
+        "payloadSha256": "e0dccb179e9789da8c1460060b511974da00819f4b6be02fdc580fb237a416be"
+      },
+      "itemDeltas": [
+        {
+          "item": 187690,
+          "block": 0,
+          "old": 40,
+          "new": 4,
+          "maximum": 40
+        },
+        {
+          "item": 187691,
+          "block": 1,
+          "old": 25,
+          "new": 3,
+          "maximum": 25
+        },
+        {
+          "item": 187692,
+          "block": 5,
+          "old": 55,
+          "new": 0,
+          "maximum": 55
+        },
+        {
+          "item": 187693,
+          "block": 2,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187694,
+          "block": 3,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187695,
+          "block": 4,
+          "old": 18,
+          "new": 2,
+          "maximum": 18
+        }
+      ],
+      "hrunPrecedingSelfCast": {
+        "packet": 6103,
+        "elapsedMs": 244011,
+        "opcode": "0x69002c",
+        "payloadBytes": 179,
+        "payloadSha256": "4af6c1e5968cc17856130ecf1e884a34f9e557a6976b9736689da306505b3778",
+        "completePayload": true,
+        "spell": 322352,
+        "casterCreatureEntry": 156900,
+        "hitTarget": "same creature"
+      },
+      "castToItemUpdateMs": 328
+    }
+  ],
+  "calculation": {
+    "status": "The native observations match the percentage-of-maximum calculation used by TrinityCore; the Retail server implementation itself is not available.",
+    "rule": "For a durable equipped item: loss=max(1,uint32(maximum*(percent/100)/durabilityAuraMultiplier)); remaining=clamp(current-loss,0,maximum).",
+    "modifiers": "TrinityCore divides the percent by SPELL_AURA_MOD_DURABILITY_LOSS and skips loss while SPELL_AURA_PREVENT_DURABILITY_LOSS is present. The matching observed examples use multiplier 1.",
+    "sourceFunctions": [
+      "Spell::EffectDurabilityDamagePCT",
+      "Player::DurabilityLoss",
+      "Player::DurabilityPointsLoss"
+    ],
+    "examples": [
+      {
+        "maxDurability": 55,
+        "initialDurability": 55,
+        "percentOfMaxRemoved": 100,
+        "integerLoss": 55,
+        "predictedRemaining": 0,
+        "observedRemaining": 0,
+        "secondCastPredicted": 0
+      },
+      {
+        "maxDurability": 40,
+        "initialDurability": 40,
+        "percentOfMaxRemoved": 90,
+        "integerLoss": 36,
+        "predictedRemaining": 4,
+        "observedRemaining": 4,
+        "secondCastPredicted": 0
+      },
+      {
+        "maxDurability": 25,
+        "initialDurability": 25,
+        "percentOfMaxRemoved": 90,
+        "integerLoss": 22,
+        "predictedRemaining": 3,
+        "observedRemaining": 3,
+        "secondCastPredicted": 0
+      },
+      {
+        "maxDurability": 18,
+        "initialDurability": 18,
+        "percentOfMaxRemoved": 90,
+        "integerLoss": 16,
+        "predictedRemaining": 2,
+        "observedRemaining": 2,
+        "secondCastPredicted": 0
+      }
+    ]
+  },
+  "repairQuestBoundary": [
+    {
+      "faction": "Alliance",
+      "quest": 85678,
+      "initialLogin": {
+        "packet": 9179,
+        "elapsedMs": 29252
+      },
+      "initialEquipment": [
+        {
+          "item": 187693,
+          "durability": 0,
+          "maximum": 18
+        },
+        {
+          "item": 187692,
+          "durability": 0,
+          "maximum": 55
+        },
+        {
+          "item": 187691,
+          "durability": 0,
+          "maximum": 25
+        },
+        {
+          "item": 187690,
+          "durability": 0,
+          "maximum": 40
+        },
+        {
+          "item": 187694,
+          "durability": 0,
+          "maximum": 18
+        },
+        {
+          "item": 187695,
+          "durability": 0,
+          "maximum": 18
+        }
+      ],
+      "questAccept": {
+        "packet": 11085,
+        "elapsedMs": 116048,
+        "opcode": "0x3f002f",
+        "payloadBytes": 19,
+        "payloadSha256": "e9e2660b63c46132bc33ed27161abd0db0b295d64ff709bf67aaf4afade89c96"
+      },
+      "verificationSpell": 470045,
+      "verificationSpellGo": {
+        "packet": 11107,
+        "elapsedMs": 116229,
+        "opcode": "0x69002c",
+        "payloadSha256": "898c4a4ad3eb96f1b48acda3eac610c71c64aa8c449682e0fe83d0b698f196b6",
+        "completePayload": true
+      },
+      "repair": {
+        "packet": 11281,
+        "elapsedMs": 131749,
+        "opcode": "0x5e0000",
+        "payloadBytes": 333,
+        "payloadSha256": "97dd92b00388ae0efdd3718e41d978e958d042076d381863156817524e58d6c5"
+      },
+      "durabilityLossUpdates": 0
+    },
+    {
+      "faction": "Horde",
+      "quest": 85679,
+      "initialLogin": {
+        "packet": 9241,
+        "elapsedMs": 26658
+      },
+      "initialEquipment": [
+        {
+          "item": 187690,
+          "durability": 4,
+          "maximum": 40
+        },
+        {
+          "item": 187691,
+          "durability": 3,
+          "maximum": 25
+        },
+        {
+          "item": 187692,
+          "durability": 0,
+          "maximum": 55
+        },
+        {
+          "item": 187693,
+          "durability": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187694,
+          "durability": 2,
+          "maximum": 18
+        },
+        {
+          "item": 187695,
+          "durability": 2,
+          "maximum": 18
+        }
+      ],
+      "questAccept": {
+        "packet": 9824,
+        "elapsedMs": 39002,
+        "opcode": "0x3f002f"
+      },
+      "verificationSpell": 470045,
+      "repair": {
+        "packet": 9939,
+        "elapsedMs": 45971
+      },
+      "durabilityLossUpdates": 0
+    }
+  ],
+  "coverage": {
+    "captures": 15,
+    "updateObjectPackets": 10800,
+    "itemCreates": 341,
+    "itemValueBlocks": 2799,
+    "itemDecodeErrors": 0,
+    "updateFramingErrors": 0,
+    "method": "Strict complete UPDATE_OBJECT and ItemData CREATE/VALUES parsing, including 14 enchantment slots/42 mask bits and corrected initial-login movement bit alignment. Relevant 292656 SPELL_GO payloads were fully consumed. Four Horde captures also have all 1132 START/GO and 38 EXECUTE_LOG payloads fully consumed.",
+    "continuity": "Exact item and owner identities were matched internally across captures, then omitted from this export."
+  },
+  "dispatcher": {
+    "status": "unknown",
+    "observed": "The loss occurs after Hrun self-cast 322352 during the earlier Pit quest. Spell 292656 is cast by the player and hits that same player.",
+    "limit": "Neither nearby spell/scene timing nor the DB2 trigger graph identifies the exact Retail server callback that dispatches 292656. The script hook used by a proposed replay must be described as an implementation choice."
+  },
+  "limitations": [
+    "This is wire-event and native-table evidence, not a gameplay test of the proposed PR update.",
+    "An already-damaged first login alone would not establish causation; the earlier self-cast and item transitions do.",
+    "The repeated Alliance cast removes the remaining durability; the already-zero chest has no additional item update."
+  ]
+}

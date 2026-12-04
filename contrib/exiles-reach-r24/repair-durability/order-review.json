@@ -1,0 +1,227 @@
+{
+  "result": "pass",
+  "actionableFindings": [],
+  "scope": "Read-only review of the proposed7-line Pit durability change against the live Pit PR base; no C++ or git mutation by this reviewer.",
+  "candidate": {
+    "path": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+    "sha256": "17add68514ab1ed90ab6f142fada7c8ec9e46ca39cea0333516d7cbc36535ab3",
+    "baseRevision": "5a748a80",
+    "baseBytesMatchLiveRevision": true,
+    "addedLines": 7,
+    "removedLines": 0,
+    "constantLine": 7107,
+    "guardLine": 8473
+  },
+  "guardReview": [
+    "Existing newAmount<=oldAmount return rejects regressions/unchanged progress.",
+    "The mapped Boss objective branch and first oldAmount0 transition supply the persistent per-player/per-attempt latch.",
+    "Map2175, own faction-profile questINCOMPLETE and unrewarded checks prevent unrelated/inactive/rewarded uses.",
+    "Both faction wrappers share this same branch; no global NPC death state or new character storage.",
+    "The call uses native292656 via a triggered player self-cast; it does not assign guessed durability percentages or affect inventory beyond the native spell effects."
+  ],
+  "nativeOrdering": [
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "captureSha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "quest": 55639,
+      "events": [
+        {
+          "packet": 28312,
+          "elapsedMs": 356840,
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 28338,
+          "elapsedMs": 356840,
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 28340,
+          "elapsedMs": 356840,
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 28342,
+          "elapsedMs": 356840,
+          "type": "QUEST_ADD_CREDIT",
+          "spell": null,
+          "scene": null,
+          "object": 156900
+        },
+        {
+          "packet": 28358,
+          "elapsedMs": 356840,
+          "type": "DRUID_CREATE",
+          "spell": null,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 28501,
+          "elapsedMs": 366097,
+          "type": "PLAY_SCENE",
+          "spell": null,
+          "scene": 2379,
+          "object": null
+        }
+      ],
+      "escapeSceneLaterByMs": 9257,
+      "selfAuraDecodeErrors": 0,
+      "createFramingErrors": 0
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "captureSha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+      "quest": 55639,
+      "events": [
+        {
+          "packet": 16176,
+          "elapsedMs": 261071,
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 16198,
+          "elapsedMs": 261071,
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 16200,
+          "elapsedMs": 261071,
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 16202,
+          "elapsedMs": 261071,
+          "type": "QUEST_ADD_CREDIT",
+          "spell": null,
+          "scene": null,
+          "object": 156900
+        },
+        {
+          "packet": 16218,
+          "elapsedMs": 261071,
+          "type": "DRUID_CREATE",
+          "spell": null,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 16392,
+          "elapsedMs": 270682,
+          "type": "PLAY_SCENE",
+          "spell": null,
+          "scene": 2379,
+          "object": null
+        }
+      ],
+      "escapeSceneLaterByMs": 9611,
+      "selfAuraDecodeErrors": 0,
+      "createFramingErrors": 0
+    },
+    {
+      "capture": "20261203-200526-36051-eb4f8275.pkt",
+      "captureSha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "quest": 59949,
+      "events": [
+        {
+          "packet": 6118,
+          "elapsedMs": 244303,
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 6140,
+          "elapsedMs": 244304,
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 6142,
+          "elapsedMs": 244304,
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 6144,
+          "elapsedMs": 244304,
+          "type": "QUEST_ADD_CREDIT",
+          "spell": null,
+          "scene": null,
+          "object": 156900
+        },
+        {
+          "packet": 6160,
+          "elapsedMs": 244304,
+          "type": "DRUID_CREATE",
+          "spell": null,
+          "scene": null,
+          "object": null
+        },
+        {
+          "packet": 6280,
+          "elapsedMs": 251678,
+          "type": "PLAY_SCENE",
+          "spell": null,
+          "scene": 2491,
+          "object": null
+        }
+      ],
+      "escapeSceneLaterByMs": 7374,
+      "selfAuraDecodeErrors": 0,
+      "createFramingErrors": 0
+    }
+  ],
+  "placement": "After RemoveAura321692 and PitUpdatePhases; beforeEnsurePitDruid. This follows the observed ritual phase/aura restoration, damage spell, boss credit and druid-release order.",
+  "nativeCoreCallOrder": [
+    {
+      "path": "src/server/game/Entities/Player/Player.cpp",
+      "line": 16796,
+      "operation": "UpdateQuestObjectiveProgress calls SetQuestObjectiveData with newProgress."
+    },
+    {
+      "path": "src/server/game/Entities/Player/Player.cpp",
+      "line": 17109,
+      "operation": "SetQuestObjectiveData stores the new persistent quest slot counter."
+    },
+    {
+      "path": "src/server/game/Entities/Player/Player.cpp",
+      "line": 17116,
+      "operation": "SetQuestObjectiveData dispatches OnQuestObjectiveChange synchronously."
+    },
+    {
+      "path": "src/server/game/Entities/Player/Player.cpp",
+      "line": 16807,
+      "operation": "After callback return, caller sends SendQuestUpdateAddCredit."
+    }
+  ],
+  "discriminator": "Alliance193545 has earlier LastSacrifice322352 GO records at151715ms and262112ms, but its sole292656 GO and first boss credit occur at356840ms after the later355615ms sacrifice. Therefore attaching damage to every sacrifice/JustDied or escape/ride is less faithful than the first credited boss objective transition.",
+  "limits": [
+    "The native server dispatcher implementation remains unknown; packet/core ordering supports an equivalent hook, not proof of Blizzard function names.",
+    "Hrun out-of-range/removal does not establish a native JustDied callback.",
+    "Read-only candidate review is not a replacement for the independently owned native counter/damage regression fixture or full server build."
+  ]
+}

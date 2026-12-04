@@ -1,0 +1,2182 @@
+{
+  "captures": [
+    {
+      "capture": "20261203-193545-33436-49ad8ca3.pkt",
+      "sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "quest": 55639,
+      "damageSpell": {
+        "packet": 28340,
+        "recordOffset": 3456657,
+        "elapsedMs": 356840,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payloadBytes": 129,
+        "payloadSha256": "04a56126893c909a744c4279bfdc3d73af8feda65f0712316db5686dec7fa849",
+        "type": "SPELL_GO",
+        "spell": 292656,
+        "caster": {
+          "kind": 2,
+          "entry": null
+        },
+        "hits": [
+          {
+            "kind": 2,
+            "entry": null
+          }
+        ],
+        "completePayload": true
+      },
+      "lastCocoonCredit": {
+        "packet": 16300,
+        "recordOffset": 2046629,
+        "elapsedMs": 221843,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 29,
+        "payloadSha256": "8306fada89f5fc42aa9618c7eb7950a31cbb82dfd11ef9cc63f423f089abb63a",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 339568,
+        "count": 5,
+        "required": 5,
+        "objectiveType": 2,
+        "victim": {
+          "kind": 11,
+          "entry": 339568
+        },
+        "completePayload": true
+      },
+      "bossCredit": {
+        "packet": 28342,
+        "recordOffset": 3456838,
+        "elapsedMs": 356840,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "9c5952062c00ff377891648804a177890e485b082b0122903e9bb9b0b57ee474",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 156900,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "escapeScene": {
+        "packet": 28501,
+        "recordOffset": 3482951,
+        "elapsedMs": 366097,
+        "direction": "SMSG",
+        "opcode": "0x4700e2",
+        "payloadBytes": 39,
+        "payloadSha256": "d302831afd5cf38311e7148c1073ad4229007794b3b1cd88088c9ce32fbc7548",
+        "type": "PLAY_SCENE",
+        "scene": 2379,
+        "instance": 15,
+        "package": 2775,
+        "completePayload": true
+      },
+      "druidCreates": [
+        {
+          "packet": 28358,
+          "recordOffset": 3461093,
+          "elapsedMs": 356840,
+          "guidEntry": 156929,
+          "entry": 156902,
+          "displayId": 91010,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 28459,
+          "recordOffset": 3476720,
+          "elapsedMs": 363312,
+          "guidEntry": 156929,
+          "entry": 156929,
+          "displayId": 73350,
+          "completePacketFraming": true
+        }
+      ],
+      "druidInteractions": [
+        {
+          "packet": 28496,
+          "recordOffset": 3482383,
+          "elapsedMs": 365861,
+          "direction": "CMSG",
+          "opcode": "0x3f00cd",
+          "payloadBytes": 14,
+          "payloadSha256": "3b6fdb0f8c20c58a776822fa4707e4751a0ce0eddb23ec063a8fff37180559ff",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 156929,
+          "completePayload": true
+        },
+        {
+          "packet": 28497,
+          "recordOffset": 3482421,
+          "elapsedMs": 365862,
+          "direction": "CMSG",
+          "opcode": "0x3f002c",
+          "payloadBytes": 15,
+          "payloadSha256": "a131aeb35ec9b945482bb9069d71703f544c9f515ce244558ea0c8369ac0bc36",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 156929,
+          "completePayload": false
+        }
+      ],
+      "rideCredit": {
+        "packet": 29170,
+        "recordOffset": 3696912,
+        "elapsedMs": 417695,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "4704d7009eec62a0f0be9a7058ee7414a1c43719a26f57dea3a3b5ce4ef07142",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 156929,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "sceneClientEvents": [
+        {
+          "packet": 28551,
+          "recordOffset": 3488247,
+          "elapsedMs": 368162,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 14,
+          "payloadSha256": "6fc6b83c6fef416063aff6282d782fa328bd37bf9188b47b8319b8e593375c33",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 15,
+          "event": "Fire Aura",
+          "completePayload": true
+        },
+        {
+          "packet": 29039,
+          "recordOffset": 3676516,
+          "elapsedMs": 400428,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 19,
+          "payloadSha256": "86cc5eca3494d90d7aa1fa98f6cc0a05fa817c692a49865029cddf8a35713087",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 15,
+          "event": "Cancel Weather",
+          "completePayload": true
+        },
+        {
+          "packet": 29160,
+          "recordOffset": 3696113,
+          "elapsedMs": 417519,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 13,
+          "payloadSha256": "1756d41f5fdbf75c728748f1f57ab88e349aa5514c37e27c046b2e7f7f291604",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 15,
+          "event": "Teleport",
+          "completePayload": true
+        }
+      ],
+      "timeline": [
+        {
+          "packet": 28294,
+          "recordOffset": 3452701,
+          "elapsedMs": 355615,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 180,
+          "payloadSha256": "af9f8b5dcbdafc64a7f35cfb28fd4bfc133f7a8848ac7281f833372d2617ebb2",
+          "type": "SPELL_GO",
+          "spell": 322352,
+          "caster": {
+            "kind": 8,
+            "entry": 156900
+          },
+          "hits": [
+            {
+              "kind": 8,
+              "entry": 156900
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28310,
+          "recordOffset": 3453950,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "73379a182d2d092b79886d99ef8bbddd8a292449e5477f3b0d2ba5160bdb6c06",
+          "type": "AURA_REMOVE",
+          "spell": 321693,
+          "slot": 1,
+          "completePayload": true
+        },
+        {
+          "packet": 28312,
+          "recordOffset": 3454019,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "b623be20616d8a6608e04b93be33bff92f2d140a4d41d0049d6971f338a5b573",
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 28314,
+          "recordOffset": 3454088,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "97fd4afef7d9b7d4e59368cf162afa69c75122ac4d99b1b1fda6084ae7ecf2b2",
+          "type": "AURA_REMOVE",
+          "spell": 321691,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 28316,
+          "recordOffset": 3454157,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "330078471fba89b72e99f8650a53d63c845e31be6d3afbb91fa3c87b9e9e925c",
+          "type": "AURA_REMOVE",
+          "spell": 321690,
+          "slot": 4,
+          "completePayload": true
+        },
+        {
+          "packet": 28319,
+          "recordOffset": 3454267,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "0ad6b4e69612a7f25dff578bdd620534846604a01dc51cdd17d5bf4014fbddad",
+          "type": "AURA_REMOVE",
+          "spell": 312605,
+          "slot": 6,
+          "completePayload": true
+        },
+        {
+          "packet": 28320,
+          "recordOffset": 3454308,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "7f8a86a3cab9b18aada34c2ca3d6991b75cbf8e5fcea0fb1150aa17e330eb5bd",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 11,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 28321,
+          "recordOffset": 3454371,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "880ba224b1ac906b5e5f1a8db64244b8503b4069408bcf006b37f55637740690",
+          "type": "AURA_APPLY",
+          "spell": 321693,
+          "slot": 1,
+          "completePayload": true
+        },
+        {
+          "packet": 28323,
+          "recordOffset": 3454609,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "66ddd9f131932fabe518342638a251dc742500e23f9d20d7c9b388cc591d8bde",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28324,
+          "recordOffset": 3454762,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "edf40f23b382e0401aaf64e1316753293f09c31d58bd5aaabe16c0e8a3f76a3f",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 12,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 28325,
+          "recordOffset": 3454825,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "c19c829323f5bc36135e3838ec1e8cade11006574f114090786b4b933d002cd5",
+          "type": "AURA_APPLY",
+          "spell": 321691,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 28327,
+          "recordOffset": 3455063,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "9a8d35bab22d19037d2880ee42044a7104322b3c206a5f9922b913012c5eb27a",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28328,
+          "recordOffset": 3455216,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "e25283080555ec2dcbcf928f64092ac1856a931c28ca8ecefd7e38f8c34b9a90",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 13,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 28329,
+          "recordOffset": 3455279,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "69b32fba5c40c5b45f51678ae58fc3d7f93d8cec321a10be2e8d8e4fb8736941",
+          "type": "AURA_APPLY",
+          "spell": 321690,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 28331,
+          "recordOffset": 3455517,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "189b16f3185c5e111907e4ce762100e94a07fd47745659a2df397f75b7d8da4e",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28335,
+          "recordOffset": 3456061,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "0c1c4fa5fd05a3c2d15f3c66d748a99e39396001d8b8a4ebc85771fb0c2467fd",
+          "type": "PLAY_SCENE",
+          "scene": 2380,
+          "instance": 14,
+          "package": 2773,
+          "completePayload": true
+        },
+        {
+          "packet": 28336,
+          "recordOffset": 3456124,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "e34c3b12e9e2317a5b3a84d6f06f0bf0c456f32cd356ea891d9f558ded3a5704",
+          "type": "AURA_APPLY",
+          "spell": 312605,
+          "slot": 5,
+          "completePayload": true
+        },
+        {
+          "packet": 28338,
+          "recordOffset": 3456362,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "0d13da2723f30b4687e683777c58c226532d92e06515b9f18406804ecf1a1c76",
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28340,
+          "recordOffset": 3456657,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "04a56126893c909a744c4279bfdc3d73af8feda65f0712316db5686dec7fa849",
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28342,
+          "recordOffset": 3456838,
+          "elapsedMs": 356840,
+          "direction": "SMSG",
+          "opcode": "0x67000c",
+          "payloadBytes": 18,
+          "payloadSha256": "9c5952062c00ff377891648804a177890e485b082b0122903e9bb9b0b57ee474",
+          "type": "QUEST_ADD_CREDIT",
+          "quest": 55639,
+          "object": 156900,
+          "count": 1,
+          "required": 1,
+          "objectiveType": 0,
+          "victim": {
+            "kind": 0,
+            "entry": null
+          },
+          "completePayload": true
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 28358,
+          "recordOffset": 3461093,
+          "elapsedMs": 356840,
+          "guidEntry": 156929,
+          "entry": 156902,
+          "displayId": 91010,
+          "completePacketFraming": true
+        },
+        {
+          "type": "HRUN_REMOVAL",
+          "packet": 28364,
+          "recordOffset": 3462309,
+          "elapsedMs": 357303,
+          "entry": 156900,
+          "event": "outOfRange"
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 28459,
+          "recordOffset": 3476720,
+          "elapsedMs": 363312,
+          "guidEntry": 156929,
+          "entry": 156929,
+          "displayId": 73350,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 28501,
+          "recordOffset": 3482951,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "d302831afd5cf38311e7148c1073ad4229007794b3b1cd88088c9ce32fbc7548",
+          "type": "PLAY_SCENE",
+          "scene": 2379,
+          "instance": 15,
+          "package": 2775,
+          "completePayload": true
+        },
+        {
+          "packet": 28505,
+          "recordOffset": 3483404,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 168,
+          "payloadSha256": "595590e5767d9d400557fd15db8e3592242670f60a027b98862f0f27aa8fd8e2",
+          "type": "SPELL_GO",
+          "spell": 312463,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28515,
+          "recordOffset": 3483913,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "51a2add883837c09ca2ed4da80165e470d9b578646066f4f665b1bbe5078cb07",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 16,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 28518,
+          "recordOffset": 3484214,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "5ebb3951d7b5a95b4534b3660fc0bbfd7036793372a800705a4c0335f315aafc",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28519,
+          "recordOffset": 3484367,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "e64676bf5df296f11fa4179f596d5122d7be7f49f2c3e6fffbc8ca40706c3577",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 17,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 28522,
+          "recordOffset": 3484668,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "05752c40e4471af0fcbe01c31b258bbcefad06f11dd70aa1058ec522f4ca9963",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28523,
+          "recordOffset": 3484821,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "5ebd8fc135f0b6404e36f318c939798cb9919554839f6189defdda5af8c5a5c1",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 18,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 28526,
+          "recordOffset": 3485122,
+          "elapsedMs": 366097,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "b2a0d03637d42d2ed7ae2a16a1c5811fb0ad9dde849968aaab161fc246bacd9c",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 28555,
+          "recordOffset": 3488554,
+          "elapsedMs": 368341,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 167,
+          "payloadSha256": "b563b57b35d4a4576a673667059f4cf784d4fd1a22941dd42ca3761320386fa5",
+          "type": "SPELL_GO",
+          "spell": 321537,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        }
+      ],
+      "auraDecodeErrors": [],
+      "createFramingErrors": 0
+    },
+    {
+      "capture": "20261203-232729-50419-53c483a6.pkt",
+      "sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+      "quest": 55639,
+      "damageSpell": {
+        "packet": 16200,
+        "recordOffset": 2329983,
+        "elapsedMs": 261071,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payloadBytes": 129,
+        "payloadSha256": "90e68d58c24e1cfffbf2c33af693c5f424b75e1ddec90abcb171ec179890b32c",
+        "type": "SPELL_GO",
+        "spell": 292656,
+        "caster": {
+          "kind": 2,
+          "entry": null
+        },
+        "hits": [
+          {
+            "kind": 2,
+            "entry": null
+          }
+        ],
+        "completePayload": true
+      },
+      "lastCocoonCredit": {
+        "packet": 14437,
+        "recordOffset": 1805195,
+        "elapsedMs": 206262,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 29,
+        "payloadSha256": "8306fada89f5fc42aa9618c7eb7950a31cbb82dfd11ef9cc63f423f089abb63a",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 339568,
+        "count": 5,
+        "required": 5,
+        "objectiveType": 2,
+        "victim": {
+          "kind": 11,
+          "entry": 339568
+        },
+        "completePayload": true
+      },
+      "bossCredit": {
+        "packet": 16202,
+        "recordOffset": 2330164,
+        "elapsedMs": 261071,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "9c5952062c00ff377891648804a177890e485b082b0122903e9bb9b0b57ee474",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 156900,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "escapeScene": {
+        "packet": 16392,
+        "recordOffset": 2359023,
+        "elapsedMs": 270682,
+        "direction": "SMSG",
+        "opcode": "0x4700e2",
+        "payloadBytes": 39,
+        "payloadSha256": "17be73e62602791223a272c02f317b9bbe08f7003c6aad5db5ddb5909cc25240",
+        "type": "PLAY_SCENE",
+        "scene": 2379,
+        "instance": 22,
+        "package": 2775,
+        "completePayload": true
+      },
+      "druidCreates": [
+        {
+          "packet": 16218,
+          "recordOffset": 2331221,
+          "elapsedMs": 261071,
+          "guidEntry": 156929,
+          "entry": 156902,
+          "displayId": 91010,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 16337,
+          "recordOffset": 2352022,
+          "elapsedMs": 267250,
+          "guidEntry": 156929,
+          "entry": 156929,
+          "displayId": 73350,
+          "completePacketFraming": true
+        }
+      ],
+      "druidInteractions": [
+        {
+          "packet": 16388,
+          "recordOffset": 2358860,
+          "elapsedMs": 270480,
+          "direction": "CMSG",
+          "opcode": "0x3f00cd",
+          "payloadBytes": 14,
+          "payloadSha256": "3b6fdb0f8c20c58a776822fa4707e4751a0ce0eddb23ec063a8fff37180559ff",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 156929,
+          "completePayload": true
+        },
+        {
+          "packet": 16389,
+          "recordOffset": 2358898,
+          "elapsedMs": 270482,
+          "direction": "CMSG",
+          "opcode": "0x3f002c",
+          "payloadBytes": 15,
+          "payloadSha256": "a131aeb35ec9b945482bb9069d71703f544c9f515ce244558ea0c8369ac0bc36",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 156929,
+          "completePayload": false
+        }
+      ],
+      "rideCredit": {
+        "packet": 17032,
+        "recordOffset": 2573847,
+        "elapsedMs": 322257,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "4704d7009eec62a0f0be9a7058ee7414a1c43719a26f57dea3a3b5ce4ef07142",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 55639,
+        "object": 156929,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "sceneClientEvents": [
+        {
+          "packet": 16434,
+          "recordOffset": 2363731,
+          "elapsedMs": 272748,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 14,
+          "payloadSha256": "e9d5ddde86ab0dc0b8de95e9f3504ceafe30d0560e2e8fcb9a9e67b8969cf0ef",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 22,
+          "event": "Fire Aura",
+          "completePayload": true
+        },
+        {
+          "packet": 16921,
+          "recordOffset": 2555921,
+          "elapsedMs": 304985,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 19,
+          "payloadSha256": "d8f5a696dfe6e0567c9eb5fd2fe3188f76ca5b8f548d194e8f3a448c4b33bc4e",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 22,
+          "event": "Cancel Weather",
+          "completePayload": true
+        },
+        {
+          "packet": 17024,
+          "recordOffset": 2573114,
+          "elapsedMs": 322085,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 13,
+          "payloadSha256": "490a1c052dbcd00013d3ff91d36791a73a5d722e07d61839115f9677394bb305",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 22,
+          "event": "Teleport",
+          "completePayload": true
+        }
+      ],
+      "timeline": [
+        {
+          "packet": 16162,
+          "recordOffset": 2326872,
+          "elapsedMs": 260922,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 179,
+          "payloadSha256": "82db8e23da896dba6569e47b588b37fec29087b3b6b2399a028121e5a85c7352",
+          "type": "SPELL_GO",
+          "spell": 322352,
+          "caster": {
+            "kind": 8,
+            "entry": 156900
+          },
+          "hits": [
+            {
+              "kind": 8,
+              "entry": 156900
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16174,
+          "recordOffset": 2327708,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "73379a182d2d092b79886d99ef8bbddd8a292449e5477f3b0d2ba5160bdb6c06",
+          "type": "AURA_REMOVE",
+          "spell": 321693,
+          "slot": 1,
+          "completePayload": true
+        },
+        {
+          "packet": 16176,
+          "recordOffset": 2327777,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "b623be20616d8a6608e04b93be33bff92f2d140a4d41d0049d6971f338a5b573",
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 16178,
+          "recordOffset": 2327846,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "97fd4afef7d9b7d4e59368cf162afa69c75122ac4d99b1b1fda6084ae7ecf2b2",
+          "type": "AURA_REMOVE",
+          "spell": 321691,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 16180,
+          "recordOffset": 2327915,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "330078471fba89b72e99f8650a53d63c845e31be6d3afbb91fa3c87b9e9e925c",
+          "type": "AURA_REMOVE",
+          "spell": 321690,
+          "slot": 4,
+          "completePayload": true
+        },
+        {
+          "packet": 16182,
+          "recordOffset": 2327984,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "af8130c792a486d9c8e05703a41b109d7524f038730e02800db2b5a2ccab93a3",
+          "type": "AURA_REMOVE",
+          "spell": 312605,
+          "slot": 17,
+          "completePayload": true
+        },
+        {
+          "packet": 16183,
+          "recordOffset": 2328025,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "64b8566c1663ce28b428f0804e1edc515364b192e5611a28f3026695577b5d57",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 18,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 16184,
+          "recordOffset": 2328088,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "b0fd627f12041ded720c4e6baedeb7e3faf7856e27d3fbf344a859610458f4d9",
+          "type": "AURA_APPLY",
+          "spell": 321693,
+          "slot": 1,
+          "completePayload": true
+        },
+        {
+          "packet": 16186,
+          "recordOffset": 2328326,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "2dfc7dab63cf4d15233341bdbe0ec0adbaae58dd5c3577755d460ae1e0428157",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16187,
+          "recordOffset": 2328479,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "ec0d69ae0dc71c1b4ad21db0adaed42724abede52d95f37cf8635e342c1fe434",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 19,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 16188,
+          "recordOffset": 2328542,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "74fc91bef567032ca06ae37721e7febe487e13381f4d1a885ac24ec52767f0a4",
+          "type": "AURA_APPLY",
+          "spell": 321691,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 16190,
+          "recordOffset": 2328780,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "3c16e15457fb43b1574d2300833f57904baa5a0d5bcc5e89a682a665cc4f7d8c",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16191,
+          "recordOffset": 2328933,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "b150d8b50ee4a773db99df21d3411e49a1810306c8d78d8b9957762c89e82176",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 20,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 16192,
+          "recordOffset": 2328996,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "430aec1e9027f6735e75ccbcd9f16c0382b569a5675a16b799c1b40a46b417d0",
+          "type": "AURA_APPLY",
+          "spell": 321690,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 16194,
+          "recordOffset": 2329234,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "f1d870dad383bb94d32c43e0e0929ff73162a2b411e3c6e3e0b2b15a9767b3a7",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16195,
+          "recordOffset": 2329387,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "690d615f73c58b96bee0ed7aa9a9d1b0ca945479d6dbe3a3099316222eef33d6",
+          "type": "PLAY_SCENE",
+          "scene": 2380,
+          "instance": 21,
+          "package": 2773,
+          "completePayload": true
+        },
+        {
+          "packet": 16196,
+          "recordOffset": 2329450,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "d1ce0d9902a1e90be7ced61943d1107a79efeafc2425d6b56373541b29074481",
+          "type": "AURA_APPLY",
+          "spell": 312605,
+          "slot": 4,
+          "completePayload": true
+        },
+        {
+          "packet": 16198,
+          "recordOffset": 2329688,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "272d686c2eae39fac33043a6a1f09bc107abec613820ce73ab0aa4f7434a397a",
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16200,
+          "recordOffset": 2329983,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "90e68d58c24e1cfffbf2c33af693c5f424b75e1ddec90abcb171ec179890b32c",
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16202,
+          "recordOffset": 2330164,
+          "elapsedMs": 261071,
+          "direction": "SMSG",
+          "opcode": "0x67000c",
+          "payloadBytes": 18,
+          "payloadSha256": "9c5952062c00ff377891648804a177890e485b082b0122903e9bb9b0b57ee474",
+          "type": "QUEST_ADD_CREDIT",
+          "quest": 55639,
+          "object": 156900,
+          "count": 1,
+          "required": 1,
+          "objectiveType": 0,
+          "victim": {
+            "kind": 0,
+            "entry": null
+          },
+          "completePayload": true
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 16218,
+          "recordOffset": 2331221,
+          "elapsedMs": 261071,
+          "guidEntry": 156929,
+          "entry": 156902,
+          "displayId": 91010,
+          "completePacketFraming": true
+        },
+        {
+          "type": "HRUN_REMOVAL",
+          "packet": 16223,
+          "recordOffset": 2335499,
+          "elapsedMs": 261638,
+          "entry": 156900,
+          "event": "outOfRange"
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 16337,
+          "recordOffset": 2352022,
+          "elapsedMs": 267250,
+          "guidEntry": 156929,
+          "entry": 156929,
+          "displayId": 73350,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 16392,
+          "recordOffset": 2359023,
+          "elapsedMs": 270682,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "17be73e62602791223a272c02f317b9bbe08f7003c6aad5db5ddb5909cc25240",
+          "type": "PLAY_SCENE",
+          "scene": 2379,
+          "instance": 22,
+          "package": 2775,
+          "completePayload": true
+        },
+        {
+          "packet": 16396,
+          "recordOffset": 2359476,
+          "elapsedMs": 270682,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 168,
+          "payloadSha256": "6ec134cd566c0c67a62a9cca256ebb6ae9ece0817ef8d421afbe05a17ddd5bf5",
+          "type": "SPELL_GO",
+          "spell": 312463,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16405,
+          "recordOffset": 2359944,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "d0dbc82adca9d8efac60f973b6987f3f7178c29a1bb3a9bac96e3f34a767f38c",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 23,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 16408,
+          "recordOffset": 2360245,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "13588e5a22b4d5d12a90a7dcea48d070824be8e64d82efb6a8a0cff8d0b8ebd8",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16409,
+          "recordOffset": 2360398,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "0838d2da995d6b84a11a7ba21f47d43c9e7f4626b1fc978a23429672db6dcda6",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 24,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 16412,
+          "recordOffset": 2360699,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "36e14a12bd8ccdf2c686af0399c06697b00c6f2e854b68436989cc652e107baf",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16413,
+          "recordOffset": 2360852,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "8a4b7d68b9aceff40a776359395e0a32af2321010cf72b60a920e03810f6c338",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 25,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 16416,
+          "recordOffset": 2361153,
+          "elapsedMs": 270683,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "0d082757ffdf7b91448f18ad2a7bb2cfb32ef971f156444bc2078fd01d87beaf",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 16446,
+          "recordOffset": 2364776,
+          "elapsedMs": 272924,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 167,
+          "payloadSha256": "949db5e0729152a48ef16507fefcbc92792e6c5ea4648cb3c60ca7eca0102a0b",
+          "type": "SPELL_GO",
+          "spell": 321537,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        }
+      ],
+      "auraDecodeErrors": [],
+      "createFramingErrors": 0
+    },
+    {
+      "capture": "20261203-200526-36051-eb4f8275.pkt",
+      "sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "quest": 59949,
+      "damageSpell": {
+        "packet": 6142,
+        "recordOffset": 1254619,
+        "elapsedMs": 244304,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payloadBytes": 129,
+        "payloadSha256": "8634018e71c0ab5e092acd7f5a810171573d1f7c857ca5e195333d7f6eb18d59",
+        "type": "SPELL_GO",
+        "spell": 292656,
+        "caster": {
+          "kind": 2,
+          "entry": null
+        },
+        "hits": [
+          {
+            "kind": 2,
+            "entry": null
+          }
+        ],
+        "completePayload": true
+      },
+      "lastCocoonCredit": {
+        "packet": 4783,
+        "recordOffset": 965977,
+        "elapsedMs": 191874,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 29,
+        "payloadSha256": "b37cd497ccb2b891f0aa295a70230d7390886b0c54709a5fd72dc4ca73a322ef",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 59949,
+        "object": 350796,
+        "count": 5,
+        "required": 5,
+        "objectiveType": 2,
+        "victim": {
+          "kind": 11,
+          "entry": 350796
+        },
+        "completePayload": true
+      },
+      "bossCredit": {
+        "packet": 6144,
+        "recordOffset": 1254800,
+        "elapsedMs": 244304,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "3b2069adda15717374b8a53a4f6f50b10098c20cf0ec99d1a2896008de504ad1",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 59949,
+        "object": 156900,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "escapeScene": {
+        "packet": 6280,
+        "recordOffset": 1278197,
+        "elapsedMs": 251678,
+        "direction": "SMSG",
+        "opcode": "0x4700e2",
+        "payloadBytes": 39,
+        "payloadSha256": "f05c9128ed595a830f25379ddeb11624f2ae3a944317feaf4c2adaa7c9f526aa",
+        "type": "PLAY_SCENE",
+        "scene": 2491,
+        "instance": 36,
+        "package": 2775,
+        "completePayload": true
+      },
+      "druidCreates": [
+        {
+          "packet": 6160,
+          "recordOffset": 1259559,
+          "elapsedMs": 244304,
+          "guidEntry": 167254,
+          "entry": 167250,
+          "displayId": 96317,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 6251,
+          "recordOffset": 1273890,
+          "elapsedMs": 250263,
+          "guidEntry": 167254,
+          "entry": 167254,
+          "displayId": 64984,
+          "completePacketFraming": true
+        }
+      ],
+      "druidInteractions": [
+        {
+          "packet": 6272,
+          "recordOffset": 1277499,
+          "elapsedMs": 251503,
+          "direction": "CMSG",
+          "opcode": "0x3f00cd",
+          "payloadBytes": 14,
+          "payloadSha256": "796ed972482f91ab26e0028888a9a3532784f98452bb0955fda345057c310824",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 167254,
+          "completePayload": true
+        },
+        {
+          "packet": 6278,
+          "recordOffset": 1278121,
+          "elapsedMs": 251505,
+          "direction": "CMSG",
+          "opcode": "0x3f002c",
+          "payloadBytes": 15,
+          "payloadSha256": "efd81a27a9708f1a9e412a1531d8580d832cff78be7c83d83b038d92f1823a03",
+          "type": "DRUID_INTERACTION_SHAPE",
+          "entry": 167254,
+          "completePayload": false
+        }
+      ],
+      "rideCredit": {
+        "packet": 6934,
+        "recordOffset": 1507494,
+        "elapsedMs": 303271,
+        "direction": "SMSG",
+        "opcode": "0x67000c",
+        "payloadBytes": 18,
+        "payloadSha256": "6cc1e661ed2ad24b9e949ca7fad717ce358cbb27037b3ab6c4217446ee9d4b42",
+        "type": "QUEST_ADD_CREDIT",
+        "quest": 59949,
+        "object": 167254,
+        "count": 1,
+        "required": 1,
+        "objectiveType": 0,
+        "victim": {
+          "kind": 0,
+          "entry": null
+        },
+        "completePayload": true
+      },
+      "sceneClientEvents": [
+        {
+          "packet": 6326,
+          "recordOffset": 1283393,
+          "elapsedMs": 253754,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 14,
+          "payloadSha256": "a66780aabc0841bcf5cc97e4308d1fd4ec179a94113ea5c54c8361e999e300d0",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 36,
+          "event": "Fire Aura",
+          "completePayload": true
+        },
+        {
+          "packet": 6810,
+          "recordOffset": 1488340,
+          "elapsedMs": 285962,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 19,
+          "payloadSha256": "d2943488e174538055f615bc807f657e90c6b93d677f3e0015db71036ec74a4b",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 36,
+          "event": "Cancel Weather",
+          "completePayload": true
+        },
+        {
+          "packet": 6928,
+          "recordOffset": 1506975,
+          "elapsedMs": 303087,
+          "direction": "CMSG",
+          "opcode": "0x3e00e6",
+          "payloadBytes": 13,
+          "payloadSha256": "1323abdc71bb455544d52250bf996a182bdbfac56cbd5ef9ecfe1a69c2fb27bc",
+          "type": "SCENE_TRIGGER_EVENT",
+          "instance": 36,
+          "event": "Teleport",
+          "completePayload": true
+        }
+      ],
+      "timeline": [
+        {
+          "packet": 6103,
+          "recordOffset": 1251531,
+          "elapsedMs": 244011,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 179,
+          "payloadSha256": "4af6c1e5968cc17856130ecf1e884a34f9e557a6976b9736689da306505b3778",
+          "type": "SPELL_GO",
+          "spell": 322352,
+          "caster": {
+            "kind": 8,
+            "entry": 156900
+          },
+          "hits": [
+            {
+              "kind": 8,
+              "entry": 156900
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6116,
+          "recordOffset": 1252344,
+          "elapsedMs": 244303,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "dd2981b5935758a88828b5148eee6525282c973fdd0d40f00c51d743accd7b31",
+          "type": "AURA_REMOVE",
+          "spell": 321693,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 6118,
+          "recordOffset": 1252413,
+          "elapsedMs": 244303,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "5f55ac46785d5ab202856dbe92de63efb005dec3debb7a2dbe0d48b297283b2c",
+          "type": "AURA_REMOVE",
+          "spell": 321692,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 6120,
+          "recordOffset": 1252482,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "bee89efda809efd7ea54f732ffccd54e9881f8ea96e8f85b16d6fbbcdb57174f",
+          "type": "AURA_REMOVE",
+          "spell": 321691,
+          "slot": 4,
+          "completePayload": true
+        },
+        {
+          "packet": 6122,
+          "recordOffset": 1252551,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "37d2413552f11ff44f6124b6ca371513ebf81baa3fb8be081a56a0b80ce829dc",
+          "type": "AURA_REMOVE",
+          "spell": 321690,
+          "slot": 5,
+          "completePayload": true
+        },
+        {
+          "packet": 6124,
+          "recordOffset": 1252620,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 17,
+          "payloadSha256": "de529e135fd14bfd999d82173069d193fe62fb88cd34f45b147e65f6aa526bf4",
+          "type": "AURA_REMOVE",
+          "spell": 312605,
+          "slot": 15,
+          "completePayload": true
+        },
+        {
+          "packet": 6125,
+          "recordOffset": 1252661,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "6378e912e39cb5804e940920befcfb3dd150f989b1e31101db03597c4fc53de1",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 32,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 6126,
+          "recordOffset": 1252724,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "1ddfb3ccb8cafc81ff05e5373a3dd45c9d6e21e78a12a73988a98274e51eb6f6",
+          "type": "AURA_APPLY",
+          "spell": 321693,
+          "slot": 0,
+          "completePayload": true
+        },
+        {
+          "packet": 6128,
+          "recordOffset": 1252962,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "78f1599bb65b410779aacbce59d53abc545100a1d00b158c4102c1139414df71",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6129,
+          "recordOffset": 1253115,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "0c3f7e9f829e159ef1fd25101c8763ee9e9628222222b40cfa1abb7dd3a36fe0",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 33,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 6130,
+          "recordOffset": 1253178,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "b83d2a33ea34fc703a54496c5a3eefa5b23d34ab4be04a1ddbc5d0b6dd38976e",
+          "type": "AURA_APPLY",
+          "spell": 321691,
+          "slot": 2,
+          "completePayload": true
+        },
+        {
+          "packet": 6132,
+          "recordOffset": 1253416,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "6e7322884cb6075b9cd6468f7b8075fd97afb639816606a8110d19b45197f36c",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6133,
+          "recordOffset": 1253569,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "771e188c4ad3f04b6772d561616dc316145a47e5d47b874c0683a0b619f9237d",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 34,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 6134,
+          "recordOffset": 1253632,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "3539b33a79d3cb25c23ebfae1ee5be018811b777effb28f6fc8217aec76ed734",
+          "type": "AURA_APPLY",
+          "spell": 321690,
+          "slot": 3,
+          "completePayload": true
+        },
+        {
+          "packet": 6136,
+          "recordOffset": 1253870,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "4e4d666dabb2d8f479e7eab403de6f786abeb91f45cd1c51f8b94497ad766e6d",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6137,
+          "recordOffset": 1254023,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "f6e71fec7e2d895adc9b79677b676bdeb592d0db90a85c821b6c83bb5e31a4cf",
+          "type": "PLAY_SCENE",
+          "scene": 2380,
+          "instance": 35,
+          "package": 2773,
+          "completePayload": true
+        },
+        {
+          "packet": 6138,
+          "recordOffset": 1254086,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payloadBytes": 72,
+          "payloadSha256": "a4765729a70d11a01f78d67972d5bbe9983a842f4a3554888e61a6871f9ce61d",
+          "type": "AURA_APPLY",
+          "spell": 312605,
+          "slot": 4,
+          "completePayload": true
+        },
+        {
+          "packet": 6140,
+          "recordOffset": 1254324,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "7ed663eb4e8fd9573ad6a40306e884df7a18e9cb3a168b198b2e96d2c893dc63",
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6142,
+          "recordOffset": 1254619,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "8634018e71c0ab5e092acd7f5a810171573d1f7c857ca5e195333d7f6eb18d59",
+          "type": "SPELL_GO",
+          "spell": 292656,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6144,
+          "recordOffset": 1254800,
+          "elapsedMs": 244304,
+          "direction": "SMSG",
+          "opcode": "0x67000c",
+          "payloadBytes": 18,
+          "payloadSha256": "3b2069adda15717374b8a53a4f6f50b10098c20cf0ec99d1a2896008de504ad1",
+          "type": "QUEST_ADD_CREDIT",
+          "quest": 59949,
+          "object": 156900,
+          "count": 1,
+          "required": 1,
+          "objectiveType": 0,
+          "victim": {
+            "kind": 0,
+            "entry": null
+          },
+          "completePayload": true
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 6160,
+          "recordOffset": 1259559,
+          "elapsedMs": 244304,
+          "guidEntry": 167254,
+          "entry": 167250,
+          "displayId": 96317,
+          "completePacketFraming": true
+        },
+        {
+          "type": "HRUN_REMOVAL",
+          "packet": 6164,
+          "recordOffset": 1260807,
+          "elapsedMs": 244632,
+          "entry": 156900,
+          "event": "outOfRange"
+        },
+        {
+          "type": "DRUID_CREATE",
+          "packet": 6251,
+          "recordOffset": 1273890,
+          "elapsedMs": 250263,
+          "guidEntry": 167254,
+          "entry": 167254,
+          "displayId": 64984,
+          "completePacketFraming": true
+        },
+        {
+          "packet": 6280,
+          "recordOffset": 1278197,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "f05c9128ed595a830f25379ddeb11624f2ae3a944317feaf4c2adaa7c9f526aa",
+          "type": "PLAY_SCENE",
+          "scene": 2491,
+          "instance": 36,
+          "package": 2775,
+          "completePayload": true
+        },
+        {
+          "packet": 6284,
+          "recordOffset": 1278648,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 167,
+          "payloadSha256": "7cdcb0dce1b47c4d2dbe64ea3626191c87e48647315f130bb7fa8885a0857b0d",
+          "type": "SPELL_GO",
+          "spell": 325531,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6293,
+          "recordOffset": 1279115,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "80608714755c2b0549c3d736039b7d0bd85330d9475b37cfafdb0abcec339ab0",
+          "type": "PLAY_SCENE",
+          "scene": 2423,
+          "instance": 37,
+          "package": 2825,
+          "completePayload": true
+        },
+        {
+          "packet": 6296,
+          "recordOffset": 1279416,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "5d95799ca7d7bab3cfbcb2691419f535b3047dc585a1cefc489190c641a4da73",
+          "type": "SPELL_GO",
+          "spell": 321693,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6297,
+          "recordOffset": 1279569,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "ef22f7ab0fff6af579f3e5f3e592214de203aa4e5bbb300155a9a4659d86c7dd",
+          "type": "PLAY_SCENE",
+          "scene": 2421,
+          "instance": 38,
+          "package": 2823,
+          "completePayload": true
+        },
+        {
+          "packet": 6300,
+          "recordOffset": 1279870,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "a74c12beca0e3afc21ed29e595ad39c7417fae913e9b0d7c926dffec58978538",
+          "type": "SPELL_GO",
+          "spell": 321691,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6301,
+          "recordOffset": 1280023,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "914aab94916032c2267f0ec7b5d5b4be249e653ccdc9518141235e6ceb8a3a85",
+          "type": "PLAY_SCENE",
+          "scene": 2420,
+          "instance": 39,
+          "package": 2822,
+          "completePayload": true
+        },
+        {
+          "packet": 6304,
+          "recordOffset": 1280324,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "c7048f0546112bd577c7de985af795398e8038ed6fb23a85a56d015f6b430f41",
+          "type": "SPELL_GO",
+          "spell": 321690,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6305,
+          "recordOffset": 1280477,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x4700e2",
+          "payloadBytes": 39,
+          "payloadSha256": "79dae8fbed5641bf85d82a3ad33a3ec94ecd8141c7ffc775b9374f866fb82337",
+          "type": "PLAY_SCENE",
+          "scene": 2380,
+          "instance": 40,
+          "package": 2773,
+          "completePayload": true
+        },
+        {
+          "packet": 6308,
+          "recordOffset": 1280778,
+          "elapsedMs": 251678,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 129,
+          "payloadSha256": "74e5430dc47f4972d60fab2962c71dabbfc709a31cf32674939c54c8be6fb0cc",
+          "type": "SPELL_GO",
+          "spell": 312605,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        },
+        {
+          "packet": 6330,
+          "recordOffset": 1283698,
+          "elapsedMs": 253927,
+          "direction": "SMSG",
+          "opcode": "0x69002c",
+          "payloadBytes": 166,
+          "payloadSha256": "0666684ab53bc9126bb13d8eaab7be2a76623d930df281b465897f2417b43f88",
+          "type": "SPELL_GO",
+          "spell": 321537,
+          "caster": {
+            "kind": 2,
+            "entry": null
+          },
+          "hits": [
+            {
+              "kind": 2,
+              "entry": null
+            }
+          ],
+          "completePayload": true
+        }
+      ],
+      "auraDecodeErrors": [],
+      "createFramingErrors": 0
+    }
+  ],
+  "conclusion": "Native292656 occurs at the first Hrun/boss objective credit transition, after ritual aura/scene reapplication and before that credit packet and human druid creation. It precedes the escape scene/ride by seconds.",
+  "recommendedHook": "Shared quest_who_lurks_in_the_pit::OnQuestObjectiveChange, data.Boss branch, first oldAmount0 to positive transition; after existing RemoveAura321692/PitUpdatePhases, beforeEnsurePitDruid.",
+  "coreOrdering": "Player::SetQuestObjectiveData stores the objective counter and invokes OnQuestObjectiveChange before caller SendQuestUpdateAddCredit; a triggered cast here can retain native spell-before-credit order.",
+  "limits": [
+    "Native dispatcher implementation is not visible; the hook is chosen by equivalent persistent quest transition and packet ordering.",
+    "Do not bind this effect to scene2379/2491 or ride completion; they occur later.",
+    "Hrun out-of-range/removal is not itself proof of a native JustDied callback.",
+    "No C++/git/production mutation by this audit."
+  ]
+}

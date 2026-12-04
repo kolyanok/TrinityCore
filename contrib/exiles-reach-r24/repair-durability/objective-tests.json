@@ -1,0 +1,27 @@
+{
+  "scope": "Exercise the candidate's complete callbacks through native objective storage.\n\nThe native SetQuestObjectiveData and login-load functions are extracted whole.\nWorld/quest slot storage, DB rows, group dispatch and spawn/scene work are modeled\nboundaries. This does not claim a new client playthrough or server wire test.\n",
+  "candidateSha256": "17add68514ab1ed90ab6f142fada7c8ec9e46ca39cea0333516d7cbc36535ab3",
+  "nativePlayerSourceSha256": "875c3b7e85a6a7206e71d08113b85bea2730706966246d2b216c0a013b58e316",
+  "extracted": [
+    "complete quest_who_lurks_in_the_pit callbacks",
+    "complete player_pit_recovery callbacks",
+    "Player::SetQuestObjectiveData",
+    "Player::_LoadQuestStatusObjectives",
+    "native QuestStatus enum",
+    "actual faction profiles/GetPitData/PitUpdatePhases"
+  ],
+  "compileReturncode": 0,
+  "compileStderr": "",
+  "testReturncode": 0,
+  "testStdout": "{\"passed\":true,\"cases\":35}\n",
+  "testStderr": "",
+  "passed": true,
+  "modeledBoundaries": [
+    "quest slot fields/storage, object manager/script manager routing, DB row access",
+    "scene/conversation/druid world work",
+    "CastSpell output; native spell damage math tested separately against DB2",
+    "group recipient dispatch; no actual group combat simulation",
+    "abandon removes native slot state and fresh acceptance initializes zero counters"
+  ],
+  "cases": 35
+}

@@ -1,0 +1,14 @@
+{
+  "sourceSha256": "17add68514ab1ed90ab6f142fada7c8ec9e46ca39cea0333516d7cbc36535ab3",
+  "worldserverSha256": "63b7e8d383d3244fcf5560e87e43e7dcb83672d6c485762f74e3998df59e2738",
+  "passed": true,
+  "fullWorldserverLink": true,
+  "noPchZoneCompilationWithWerror": true,
+  "codestylePassed": true,
+  "sourceBase": "5a748a80bade7601dea2f857e953f734897c22bc",
+  "changedFiles": [
+    "src/server/scripts/ExilesReach/zone_exiles_reach.cpp"
+  ],
+  "sqlChanged": false,
+  "newClientPlaythroughObserved": false
+}
