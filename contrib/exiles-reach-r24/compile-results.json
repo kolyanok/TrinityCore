@@ -1,0 +1,24 @@
+{
+  "passed": true,
+  "method": "Actual standalone changed translation units; complete fresh master headers; clang++ -fsyntax-only -Werror; PCH removed. Full linking is not claimed by this check.",
+  "results": [
+    {
+      "target": "src/server/scripts/CMakeFiles/scripts.dir/ExilesReach/zone_exiles_reach.cpp.o",
+      "source": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+      "sourceSHA256": "79f7f8c074fc5f5f5382f09c4c9943ab53257cc270b7a1ab9b2fc36c3001a96e",
+      "withoutPCH": true,
+      "Werror": true,
+      "exitCode": 0,
+      "topic": "repair"
+    },
+    {
+      "target": "src/server/scripts/CMakeFiles/scripts.dir/ExilesReach/zone_exiles_reach.cpp.o",
+      "source": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+      "sourceSHA256": "f9e481d97c6fca8e6b4d98e252ee6c45e0653e7dce5a73ced1842085549758e4",
+      "withoutPCH": true,
+      "Werror": true,
+      "exitCode": 0,
+      "topic": "treasure"
+    }
+  ]
+}

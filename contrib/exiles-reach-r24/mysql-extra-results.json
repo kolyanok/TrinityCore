@@ -1,0 +1,284 @@
+{
+  "container": "tc-publish-review-r24",
+  "scope": "Isolated MySQL nativecopy apply/reapply/preserve/restore; repair,treasures,locale.",
+  "upstream": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "tdb": "1210.26091 +104masterupdates",
+  "results": [
+    {
+      "topic": "repair",
+      "sqlSha256": "846f83f935db5e78473b1c3b4f19f8e1497500d2b5d677ed251e5dc555402355",
+      "baseline": {
+        "creature_queststarter": {
+          "count": 12759,
+          "crc32Sum": "27604074374246",
+          "crc32Xor": "4107672824"
+        },
+        "creature_questender": {
+          "count": 23852,
+          "crc32Sum": "51360389561403",
+          "crc32Xor": "748791109"
+        },
+        "quest_template_addon": {
+          "count": 15200,
+          "crc32Sum": "32303846222902",
+          "crc32Xor": "1634850008"
+        },
+        "spell_script_names": {
+          "count": 4179,
+          "crc32Sum": "9038674631928",
+          "crc32Xor": "3083150388"
+        },
+        "creature_template": {
+          "count": 227633,
+          "crc32Sum": "488416747315022",
+          "crc32Xor": "3215534234"
+        }
+      },
+      "nativeBackup": {
+        "creature_queststarter": {
+          "schema": "r24_native_backup",
+          "table": "repair_creature_queststarter",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "creature_questender": {
+          "schema": "r24_native_backup",
+          "table": "repair_creature_questender",
+          "rows": 1,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "quest_template_addon": {
+          "schema": "r24_native_backup",
+          "table": "repair_quest_template_addon",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "spell_script_names": {
+          "schema": "r24_native_backup",
+          "table": "repair_spell_script_names",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "creature_template": {
+          "schema": "r24_native_backup",
+          "table": "repair_creature_template",
+          "rows": 2,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        }
+      },
+      "firstApply": true,
+      "repeatFinalRowsIdentical": true,
+      "unrelatedPreserved": true,
+      "nativeRestoration": true,
+      "checks": {
+        "questAddonBindings": [
+          [
+            "85678",
+            "470045",
+            "quest_repair_yourself"
+          ],
+          [
+            "85679",
+            "470045",
+            "quest_repair_yourself"
+          ]
+        ],
+        "periodicSpellBinding": 1,
+        "nativeGiverEnderPairs": 2,
+        "repairFlagAddedWithoutClearingOthers": true
+      },
+      "unrelatedPreservedAfterRestore": true
+    },
+    {
+      "topic": "treasures",
+      "sqlSha256": "5e03367470a8d699a499bac3981e6e07c0df7aaf6b28e7284c7049a5e35c21ec",
+      "baseline": {
+        "quest_template": {
+          "count": 48464,
+          "crc32Sum": "104109879326431",
+          "crc32Xor": "208563947"
+        },
+        "gameobject_template": {
+          "count": 83021,
+          "crc32Sum": "177661283130924",
+          "crc32Xor": "2367081556"
+        },
+        "gameobject": {
+          "count": 103955,
+          "crc32Sum": "224041351666761",
+          "crc32Xor": "1497644857"
+        },
+        "gameobject_loot_template": {
+          "count": 18793,
+          "crc32Sum": "40320580212450",
+          "crc32Xor": "2315585952"
+        },
+        "conditions": {
+          "count": 17401,
+          "crc32Sum": "37263052792163",
+          "crc32Xor": "3764240621"
+        },
+        "gameobject_template_locale": {
+          "count": 173995,
+          "crc32Sum": "373513104688847",
+          "crc32Xor": "2265784079"
+        }
+      },
+      "nativeBackup": {
+        "quest_template": {
+          "schema": "r24_native_backup",
+          "table": "treasures_quest_template",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "gameobject_template": {
+          "schema": "r24_native_backup",
+          "table": "treasures_gameobject_template",
+          "rows": 2,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "gameobject": {
+          "schema": "r24_native_backup",
+          "table": "treasures_gameobject",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "gameobject_loot_template": {
+          "schema": "r24_native_backup",
+          "table": "treasures_gameobject_loot_template",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "conditions": {
+          "schema": "r24_native_backup",
+          "table": "treasures_conditions",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        },
+        "gameobject_template_locale": {
+          "schema": "r24_native_backup",
+          "table": "treasures_gameobject_template_locale",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        }
+      },
+      "firstApply": true,
+      "repeatFinalRowsIdentical": true,
+      "unrelatedPreserved": true,
+      "nativeRestoration": true,
+      "checks": {
+        "scriptBindings": [
+          [
+            "329918",
+            "go_exiles_reach_treasure",
+            "3752",
+            "97512"
+          ],
+          [
+            "329919",
+            "go_exiles_reach_treasure",
+            "3753",
+            "97514"
+          ]
+        ],
+        "trackingMarkers": [
+          [
+            "56579",
+            "1024"
+          ],
+          [
+            "56581",
+            "1024"
+          ]
+        ],
+        "stolenSuppliesSpawnUnique": true,
+        "quilboarSpawnUnchanged": true,
+        "armorClassConditions": [
+          [
+            "97512",
+            "174803",
+            "400"
+          ],
+          [
+            "97512",
+            "174804",
+            "3592"
+          ],
+          [
+            "97512",
+            "174805",
+            "4164"
+          ],
+          [
+            "97512",
+            "174806",
+            "35"
+          ],
+          [
+            "97514",
+            "174811",
+            "400"
+          ],
+          [
+            "97514",
+            "174812",
+            "3592"
+          ],
+          [
+            "97514",
+            "174813",
+            "4164"
+          ],
+          [
+            "97514",
+            "174814",
+            "35"
+          ]
+        ],
+        "lootRowsPresent": 11,
+        "potionBounds": [
+          [
+            "4",
+            "5"
+          ]
+        ],
+        "ruRULocaleExact": true,
+        "probabilityScope": "Guaranteedrates,classmasks,counterparts,andpotionbounds are explicit completionproposals,notmeasuredRetaildistributions"
+      },
+      "unrelatedPreservedAfterRestore": true
+    },
+    {
+      "topic": "horde-repair-locale",
+      "sqlSha256": "4518b6f7ef20f9b9dee33b47419d2a339ed6685b221f7c8bd8d359fdbadd4aaa",
+      "baseline": {
+        "quest_offer_reward_locale": {
+          "count": 39945,
+          "crc32Sum": "85650513336341",
+          "crc32Xor": "3657359225"
+        }
+      },
+      "nativeBackup": {
+        "quest_offer_reward_locale": {
+          "schema": "r24_native_backup",
+          "table": "horde_repair_locale_quest_offer_reward_locale",
+          "rows": 0,
+          "method": "Native CREATE TABLE LIKE + INSERT SELECT; binaryFLOATvalues never serialized as SQLtext"
+        }
+      },
+      "firstApply": true,
+      "repeatFinalRowsIdentical": true,
+      "unrelatedPreserved": true,
+      "nativeRestoration": true,
+      "checks": {
+        "rewardTextExactOrExistingNonemptyPreserved": true,
+        "quest": 85679,
+        "locale": "ruRU",
+        "otherLocalesPreserved": true
+      },
+      "unrelatedPreservedAfterRestore": true
+    }
+  ],
+  "productionTouched": false,
+  "mysqlVersion": "8.0.46",
+  "passed": true
+}

@@ -1,0 +1,319 @@
+{
+  "scope": "Read-only four native71263 captures. Direct sound starts, matching CHAT and Conversation fields are exactly framed; no client render/audio stream was recorded.",
+  "captures": [
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+      "objectSounds": 10,
+      "npcChats": 8,
+      "ritualConversations": 2,
+      "decodeErrors": [],
+      "conversationErrors": []
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+      "objectSounds": 10,
+      "npcChats": 8,
+      "ritualConversations": 2,
+      "decodeErrors": [],
+      "conversationErrors": []
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+      "objectSounds": 10,
+      "npcChats": 9,
+      "ritualConversations": 2,
+      "decodeErrors": [],
+      "conversationErrors": []
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+      "objectSounds": 4,
+      "npcChats": 3,
+      "ritualConversations": 2,
+      "decodeErrors": [],
+      "conversationErrors": []
+    }
+  ],
+  "verification": {
+    "objectSoundRecords": 34,
+    "allObjectSoundsComplete": true,
+    "objectSourceEqualsTarget": true,
+    "rescuedDirectVoiceRecords": 8,
+    "ritualConversations": 8,
+    "allRitualConversationsPermitBroadcastAudio": true
+  },
+  "rescuedDirectLines": [
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "soundPacket": 15137,
+      "soundMs": 285856,
+      "chatPacket": 15141,
+      "chatMs": 285950,
+      "entry": 153211,
+      "soundKitId": 152953,
+      "broadcastTextId": 177026,
+      "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.20782470703125
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "soundPacket": 17359,
+      "soundMs": 392384,
+      "chatPacket": 17362,
+      "chatMs": 392472,
+      "entry": 153211,
+      "soundKitId": 152954,
+      "broadcastTextId": 177088,
+      "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.29115295410156
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "soundPacket": 16370,
+      "soundMs": 318379,
+      "chatPacket": 16375,
+      "chatMs": 318407,
+      "entry": 167298,
+      "soundKitId": 157187,
+      "broadcastTextId": 196511,
+      "text": "Жаль прерывать такое интересное заклинание. Не подпускай ко мне гарпий!",
+      "source": {
+        "kind": 8,
+        "entry": 167298
+      },
+      "target": {
+        "kind": 8,
+        "entry": 167298
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.1870574951172
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "soundPacket": 18756,
+      "soundMs": 416424,
+      "chatPacket": 18760,
+      "chatMs": 416480,
+      "entry": 167298,
+      "soundKitId": 157190,
+      "broadcastTextId": 196516,
+      "text": "Ха-ха-ха... Свобода! Кхм... Ну что, не пора ли нам удалиться?",
+      "source": {
+        "kind": 8,
+        "entry": 167298
+      },
+      "target": {
+        "kind": 8,
+        "entry": 167298
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.2703857421875
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "soundPacket": 13102,
+      "soundMs": 207762,
+      "chatPacket": 13106,
+      "chatMs": 207869,
+      "entry": 153211,
+      "soundKitId": 152953,
+      "broadcastTextId": 177026,
+      "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.20782470703125
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "soundPacket": 15041,
+      "soundMs": 317740,
+      "chatPacket": 15043,
+      "chatMs": 317856,
+      "entry": 153211,
+      "soundKitId": 152954,
+      "broadcastTextId": 177088,
+      "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.29115295410156
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "soundPacket": 10622,
+      "soundMs": 77635,
+      "chatPacket": 10624,
+      "chatMs": 77735,
+      "entry": 153211,
+      "soundKitId": 152953,
+      "broadcastTextId": 177026,
+      "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.20782470703125
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "soundPacket": 12821,
+      "soundMs": 199859,
+      "chatPacket": 12819,
+      "chatMs": 199859,
+      "entry": 153211,
+      "soundKitId": 152954,
+      "broadcastTextId": 177088,
+      "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+      "source": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "target": {
+        "kind": 8,
+        "entry": 153211
+      },
+      "position": [
+        495.4114685058594,
+        -2354.564208984375,
+        163.29115295410156
+      ],
+      "chatDisplaySeconds": 0.0,
+      "soundDurationMs": null
+    }
+  ],
+  "closestNativePairs": [
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "rescuedEntry": 167298,
+      "rescuedSoundPacket": 16370,
+      "rescuedSoundKit": 157187,
+      "rescuedBroadcastText": 196511,
+      "rescuedSoundMs": 318379,
+      "mobEntry": 155192,
+      "mobKey": "f8e823d22d96",
+      "mobSoundPacket": 16409,
+      "mobSoundKit": 150249,
+      "mobBroadcastText": 176093,
+      "mobSoundMs": 320351,
+      "deltaMs": 1972,
+      "mobVoiceKind": "aggro",
+      "mobCreatePacket": 16371,
+      "mobCreateMs": 318379,
+      "mobAttackStartPacket": 16413,
+      "mobAttackStartMs": 320351
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "rescuedEntry": 153211,
+      "rescuedSoundPacket": 13102,
+      "rescuedSoundKit": 152953,
+      "rescuedBroadcastText": 177026,
+      "rescuedSoundMs": 207762,
+      "mobEntry": 155192,
+      "mobKey": "402ace91c6f7",
+      "mobSoundPacket": 13160,
+      "mobSoundKit": 150255,
+      "mobBroadcastText": 176100,
+      "mobSoundMs": 210685,
+      "deltaMs": 2923,
+      "mobVoiceKind": "death",
+      "mobCreatePacket": 13103,
+      "mobCreateMs": 207762,
+      "mobAttackStartPacket": 13142,
+      "mobAttackStartMs": 210581,
+      "mobAttackStopPacket": 13150,
+      "mobAttackStopMs": 210685
+    }
+  ],
+  "findings": [
+    "Native sends a harpy voice1972ms afterHerbert intro and a harpy death voice2923ms afterMeredy intro. A universal server rule waiting for the entire rescued line before any mobvoice is not established.",
+    "Both rescued NPC and mobs use identical PLAY_OBJECT_SOUND wire shape, with SourceGUID=TargetGUID=the respectiveNPC, positionNPC and a nonzero BroadcastTextID for voiced lines. There is no packet channel/priority/duration field.",
+    "All rescued CHAT displaySeconds are0. They cannot estimate sound length. ObjectSound packets also provide no soundduration.",
+    "All8 ritual help/bossConversations haveDontPlayBroadcastTextSounds0, so the client is allowed to play their BroadcastText sounds. LastLineEndTime and lineStartTime describe scripted conversation timing, not individual file duration.",
+    "Boss kit157698/BroadcastText0 starts inside the bossConversation interval in all4 captures. It has no matchingCHAT; classify it as boss object sound rather than assuming spoken dialog.",
+    "No ordinary harpy sound is captured close after any rescued outro line. The nearest preceding boss sound is17.3–29.2s earlier, which does not explain an outro overlap locally.",
+    "In the Horde closepair harpy aggrosound coincides with ATTACK_START1972ms after spawn. Current scripted immediate AttackStart(owner) at summon can trigger local aggrospeech earlier than this native sample. This is a timing hypothesis requiring motion/contact review, not a reason to postpone the whole wave untilVOends.",
+    "Packet sequencing alone cannot establish simultaneous audible playback, cancellation, ducking or client dialogpriority. Those depend on SoundKit/BroadcastText metadata and the renderer."
+  ],
+  "unresolved": [
+    "Actual ruRU audiofile durations for152953/152954/157187/157190 andharpy150249/150255.",
+    "VoiceOverPriorityID/DialogType/MixGroup/MaxInstances client behavior; no such values inobjectsoundpacket.",
+    "Which Meredy line the user hears overlapping (intro or outro), if reproduction context is not yet available."
+  ],
+  "recommendation": "Preserve native objectSound semantics andBroadcastTextIDs. Verify priority metadata and actual audio before adding a universalvoice delay. Review initial enemyengage timing if localaggro voices trigger atspawn; native closeexample triggers atactualattackstart1972ms later."
+}

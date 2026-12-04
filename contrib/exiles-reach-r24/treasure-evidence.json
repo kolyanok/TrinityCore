@@ -1,0 +1,400 @@
+{
+  "scope": "Shared Quilboar Treasures329918 and Stolen Supplies329919 reward/collection implementation; guessed settings explicitly identified",
+  "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "quilboar": {
+    "build": 71240,
+    "captures": [
+      {
+        "id": "retail-71240-ruRU-1",
+        "sha256": "5bda371d4e7d152cc192fdebacabb871cb58815d57cd61d3da0e79781eb6844b",
+        "bytes": 8148515
+      },
+      {
+        "id": "retail-71240-ruRU-3",
+        "sha256": "5de9a83ca13ec0b378b536495b4dfba7cf4cc38f2acda037c0f5944ec79778a9",
+        "bytes": 7211088
+      }
+    ],
+    "chest_observations": [
+      {
+        "capture": "retail-71240-ruRU-1",
+        "entry": 329918,
+        "loot_packet": {
+          "number": 35800,
+          "record_offset": 7187318,
+          "payload_offset": 7187342,
+          "elapsed_ms": 959957,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payload_bytes": 87,
+          "payload_sha256": "966e0b37d5b687c6fbf9bbbdb4080f2a1286f11d4e41f3d2ad64d9c2a9de46b9"
+        },
+        "coins": 0,
+        "items": [
+          {
+            "id": 169819,
+            "quantity": 1,
+            "modifications": []
+          },
+          {
+            "id": 174805,
+            "quantity": 1,
+            "modifications": [
+              {
+                "type": 28,
+                "value": 683
+              },
+              {
+                "type": 9,
+                "value": 6
+              }
+            ],
+            "context": 0,
+            "bonuses": [
+              6499
+            ]
+          }
+        ],
+        "xp_packet": {
+          "number": 35798,
+          "record_offset": 7187242,
+          "payload_offset": 7187266,
+          "elapsed_ms": 959957,
+          "direction": "SMSG",
+          "opcode": "0x470193",
+          "payload_bytes": 15,
+          "payload_sha256": "c9ab47af16c49c07917d82bae50a9cb4cdc1a210db764143b4a8ce2e2e2143d6"
+        },
+        "xp": {
+          "Original": 480,
+          "Reason": 10,
+          "Amount": 0,
+          "GroupBonus": 1.0
+        },
+        "xp_parse_status": "full_payload_consumed",
+        "attribution_limit": "The XP notification has a zero source GUID; attribution to opening the chest is temporal, not an explicit source entry in the XP payload."
+      },
+      {
+        "capture": "retail-71240-ruRU-3",
+        "entry": 329918,
+        "loot_packet": {
+          "number": 34259,
+          "record_offset": 4404835,
+          "payload_offset": 4404859,
+          "elapsed_ms": 575110,
+          "direction": "SMSG",
+          "opcode": "0x4700c1",
+          "payload_bytes": 89,
+          "payload_sha256": "3813ced200547b661c22d661eefe21744a02aec06a71dfadf1503c951200f06b"
+        },
+        "coins": 0,
+        "items": [
+          {
+            "id": 169819,
+            "quantity": 1,
+            "modifications": []
+          },
+          {
+            "id": 174805,
+            "quantity": 1,
+            "modifications": [
+              {
+                "type": 28,
+                "value": 683
+              },
+              {
+                "type": 9,
+                "value": 4
+              }
+            ],
+            "context": 0,
+            "bonuses": [
+              6499
+            ]
+          }
+        ],
+        "xp_packet": {
+          "number": 34195,
+          "record_offset": 4400075,
+          "payload_offset": 4400099,
+          "elapsed_ms": 575110,
+          "direction": "SMSG",
+          "opcode": "0x470193",
+          "payload_bytes": 15,
+          "payload_sha256": "96c9d1ac76f8a05f74dcd119244e4caaf9666f0cddf369c80a1cd247edcc26a5"
+        },
+        "xp": {
+          "Original": 332,
+          "Reason": 10,
+          "Amount": 0,
+          "GroupBonus": 1.0
+        },
+        "xp_parse_status": "full_payload_consumed",
+        "attribution_limit": "The XP notification has a zero source GUID; attribution to opening the chest is temporal, not an explicit source entry in the XP payload."
+      }
+    ],
+    "active_anniversary_aura_at_chest_xp": [
+      {
+        "capture": "retail-71240-ruRU-1",
+        "spell": 455020,
+        "active_effect_mask": 15,
+        "effect_points": [
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "last_reported_application_before_xp": {
+          "number": 2637,
+          "record_offset": 716558,
+          "payload_offset": 716582,
+          "elapsed_ms": 104883,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payload_bytes": 924,
+          "payload_sha256": "fec972f72394f81dbce8f891db245bb20dabc1ac0e1cd2f0b4906ca437d4eb4d"
+        },
+        "source_report_complete_payload": true
+      },
+      {
+        "capture": "retail-71240-ruRU-3",
+        "spell": 455020,
+        "active_effect_mask": 15,
+        "effect_points": [
+          10.0,
+          10.0,
+          10.0,
+          10.0
+        ],
+        "last_reported_application_before_xp": {
+          "number": 31591,
+          "record_offset": 3945846,
+          "payload_offset": 3945870,
+          "elapsed_ms": 494430,
+          "direction": "SMSG",
+          "opcode": "0x690011",
+          "payload_bytes": 969,
+          "payload_sha256": "842c13c446c3caaea5b57557c5d1e2729443ad9670d20eab67199d4db0f1a537"
+        },
+        "source_report_complete_payload": true
+      }
+    ],
+    "client_db2_export": {
+      "artifact": "client-db2-export-71240",
+      "sha256": "275dfd4ab5842312121790fd2a30d5b8cf22b5960fa738e3849daa76fcb524fa",
+      "selected_rows": [
+        {
+          "line": 67,
+          "text": "SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=6 EffectAmplitude=0 EffectAttributes=0 EffectAura=200 EffectAuraPeriod=0 EffectBasePoints=10 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=0 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=0 GroupSizeBasePointsCoefficient=1 ID=1158106 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=455020 TargetNodeGraph=0 Variance=0"
+        },
+        {
+          "line": 69,
+          "text": "SpellEffect BonusCoefficientFromAP=0 Coefficient=0 DifficultyID=0 Effect=6 EffectAmplitude=0 EffectAttributes=0 EffectAura=291 EffectAuraPeriod=0 EffectBasePoints=10 EffectBonusCoefficient=0 EffectChainAmplitude=1 EffectChainTargets=0 EffectIndex=2 EffectItemType=0 EffectMechanic=0 EffectMiscValue1=0 EffectMiscValue2=0 EffectPointsPerResource=0 EffectPosFacing=0 EffectRadiusIndex1=0 EffectRadiusIndex2=0 EffectRealPointsPerLevel=0 EffectSpellClassMask1=0 EffectSpellClassMask2=0 EffectSpellClassMask3=0 EffectSpellClassMask4=0 EffectTriggerSpell=0 GroupSizeBasePointsCoefficient=1 ID=1158108 ImplicitTarget1=1 ImplicitTarget2=0 PvpMultiplier=1 ResourceCoefficient=0 ScalingClass=0 SpellID=455020 TargetNodeGraph=0 Variance=0"
+        },
+        {
+          "line": 103,
+          "text": "Vignette Flags=0 ID=3752 MaxHeight=30 MinHeight=-30 Name=\"Сокровища свинобразов\" ObjectiveType=0 PlayerConditionID=0 QuestFeedbackEffectID=88 RewardQuestID=0 UiMapPinInfoID=0 UiWidgetSetID=0 VignetteType=0 VisibleTrackingQuestID=56579"
+        },
+        {
+          "line": 108,
+          "text": "QuestXP Difficulty1=0 Difficulty10=0 Difficulty2=75 Difficulty3=150 Difficulty4=305 Difficulty5=455 Difficulty6=605 Difficulty7=755 Difficulty8=910 Difficulty9=1210 ID=4"
+        },
+        {
+          "line": 110,
+          "text": "QuestXP Difficulty1=0 Difficulty10=0 Difficulty2=110 Difficulty3=220 Difficulty4=440 Difficulty5=655 Difficulty6=875 Difficulty7=1095 Difficulty8=1315 Difficulty9=1750 ID=6"
+        }
+      ]
+    },
+    "unresolved": [
+      "Observed frequencies are counts, not Retail drop probabilities; unobserved items remain possible.",
+      "The two chest observations both show items 169819 and 174805 x1; other armor variants and their class conditions were local DB2-based inference.",
+      "The fitted XP rule floor(floor(QuestXP[level].Difficulty[5] / 2) * 1.1) matches 332 and 480 but does not establish the complete Retail formula.",
+      "Anniversary spell 455020 has both general XP aura 200 and quest XP aura 291 at +10%; these captures cannot distinguish which modifier the treasure uses.",
+      "Tracking quest 56579 is inferred from Vignette 3752 VisibleTrackingQuestID in client DB2, not directly observed Retail quest reward state.",
+      "Reopen, restart, account sharing, other classes, and additional levels require independent evidence."
+    ]
+  },
+  "stolenSupplies": {
+    "build": 71263,
+    "entry": 329919,
+    "personalLoot": 97514,
+    "vignette": 3753,
+    "trackingQuest": 56581,
+    "position": [
+      585.4617919921875,
+      -2524.276123046875,
+      157.1179656982422
+    ],
+    "orientation": 0.6474065184593201,
+    "rotation": [
+      0.08806371688842773,
+      -0.08600044250488281,
+      0.3215293884277344,
+      0.9388650371773604
+    ],
+    "captureObservations": [
+      {
+        "faction": "Alliance",
+        "sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "createPacket": 12510,
+        "lootPacket": 13773,
+        "xpPacket": 13770,
+        "potionQuantity": 5,
+        "suppliesQuantity": 1,
+        "armorItem": 174813,
+        "xp": 555,
+        "level": 7
+      },
+      {
+        "faction": "Horde",
+        "sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "createPacket": 13258,
+        "lootPacket": 14098,
+        "xpPacket": 14039,
+        "potionQuantity": 4,
+        "suppliesQuantity": 1,
+        "armorItem": 174813,
+        "xp": 555,
+        "level": 7,
+        "openingGoPackets": [
+          14035,
+          14308
+        ],
+        "secondLootResponse": false,
+        "secondTreasureXP": false
+      }
+    ],
+    "xpModel": {
+      "databaseDifficultyIndex": 5,
+      "rows": {
+        "4": 605,
+        "6": 875,
+        "7": 1010
+      },
+      "observedAwards": {
+        "4": 332,
+        "6": 480,
+        "7": 555
+      },
+      "oldLevelsAreFromDifferentTreasure": [
+        4,
+        6
+      ],
+      "onlyLevel7ObservedFor329919": true,
+      "anniversaryMultiplier": 1.1,
+      "modifierCategoryUnproven": true,
+      "explorationRateChoiceUnproven": true,
+      "nativeGiveXPNotificationReason": 1,
+      "capturedTreasureNotificationReason": 10
+    },
+    "proposals": {
+      "armorVariants": {
+        "174811": 400,
+        "174812": 3592,
+        "174813": 4164,
+        "174814": 35
+      },
+      "onlyObservedArmor": 174813,
+      "itemChances": 100,
+      "potionMin": 4,
+      "potionMax": 5,
+      "respawnSeconds": 7200,
+      "persistenceUsesNativeCharacterTracking": true,
+      "realRelogRestartProof": false
+    },
+    "tests": {
+      "actualCandidateFragmentIncluded": true,
+      "fragmentSha256": "f9b95b9f1467e6c567ae48fdeea253763845a5d59dff13687b27619b584fda3d",
+      "scenarioGroups": 13,
+      "passed": true,
+      "observedLevel7": true,
+      "level4And6TestsExtrapolateFromOtherTreasure": true,
+      "coverage": [
+        "level4/6/7 numeric model",
+        "pending loot reopen",
+        "collected loot blocks",
+        "fresh persistent-marker fixture",
+        "unmodified XP",
+        "dead first interaction",
+        "content tuning maximum",
+        "XP rate",
+        "wrong map",
+        "wrong entry",
+        "unrelated rewarded marker",
+        "missing XP row",
+        "independent player markers"
+      ],
+      "limitations": "Harness stubs engine and persistence interfaces; it does not validate the native XP notification reason, actual database save/relog or live personal loot generation."
+    },
+    "publicationPerformed": false,
+    "rawPlayerIdentitiesOrPrivatePayloadsIncluded": false
+  },
+  "implementation": {
+    "sharedScript": true,
+    "entriesToTrackingQuest": {
+      "329918": 56579,
+      "329919": 56581
+    },
+    "personalLootTables": {
+      "329918": 97512,
+      "329919": 97514
+    },
+    "newQuilboarSpawnOrLocale": false,
+    "quilboarProposals": {
+      "guaranteedItems": [
+        169819,
+        174803,
+        174804,
+        174805,
+        174806
+      ],
+      "onlyObservedArmor": 174805,
+      "classMasks": {
+        "174803": 400,
+        "174804": 3592,
+        "174805": 4164,
+        "174806": 35
+      }
+    },
+    "xpModel": "QuestXP[level].Difficulty[5]/2, integer truncation, general XP aura multiplier and exploration rate",
+    "xpNotificationCategoryMatchesRetail": false,
+    "nativeGiveXPReason": 1,
+    "capturedReason": 10,
+    "persistentCollectionFromVignetteMarkerIsInference": true
+  },
+  "tests": {
+    "passed": true,
+    "branch": "publish/stolen-supplies-r24",
+    "baseRevision": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "sourceSha256": "f9e481d97c6fca8e6b4d98e252ee6c45e0653e7dce5a73ced1842085549758e4",
+    "sqlSha256": "5e03367470a8d699a499bac3981e6e07c0df7aaf6b28e7284c7049a5e35c21ec",
+    "actualExtractedFragmentSha256": "e6b841787fbb286e0096f1bd744a888dcdc623049bf649cb94daef37575d61d8",
+    "scenarioGroups": 28,
+    "coverage": [
+      "both329918/329919 profiles",
+      "observed level4/6 Quilboar and level7 Stolen model",
+      "unobserved level extrapolation labelled",
+      "pending personal loot reopen",
+      "collected marker guard",
+      "independent players",
+      "dead/map/entry guards",
+      "content tuning/rate",
+      "missing XP row and persisted-marker fixture",
+      "same-player cross-chest marker isolation",
+      "exact Quilboar SQL subset first/repeat/preservation fixture"
+    ],
+    "limitations": "Actual complete candidate struct compiled unchanged; engine/loot/persistence interfaces are stubs. No live relog, native personal-loot generation or XP reason10 parity is proved. Only mail armor is observed; other class variants and all guaranteed rates are explicit proposals.",
+    "compilerWarnings": "",
+    "fixtureOutput": "",
+    "exactPreparedCandidateApplied": false,
+    "sharedTreasureFinalScope": true,
+    "upstreamOriginalLinesRemoved": 0,
+    "reverseSourcePatchCheck": true,
+    "diffCheck": true,
+    "productionOrDatabaseMutations": false,
+    "committed": false,
+    "pushed": false
+  },
+  "publicationPerformed": false,
+  "rawPlayerIdentitiesOrPrivatePayloadsIncluded": false
+}

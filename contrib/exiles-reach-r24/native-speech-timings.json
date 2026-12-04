@@ -1,0 +1,1736 @@
+[
+  {
+    "capture": "20261204-042255-70238-5fef4a57.pkt",
+    "sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+    "ritualWindows": [
+      {
+        "line": "start",
+        "chat": {
+          "packet": 15141,
+          "recordOffset": 2014802,
+          "elapsedMs": 285950,
+          "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 15137,
+          "recordOffset": 2014636,
+          "elapsedMs": 285856,
+          "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+          "soundKitId": 152953,
+          "broadcastTextId": 177026,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.20782470703125
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [
+          {
+            "packet": 15144,
+            "elapsedMs": 286216,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 360
+          },
+          {
+            "packet": 15144,
+            "elapsedMs": 286216,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 360
+          },
+          {
+            "packet": 15353,
+            "elapsedMs": 302489,
+            "entry": 169162,
+            "deltaFromRitualSoundMs": 16633
+          },
+          {
+            "packet": 15353,
+            "elapsedMs": 302489,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 16633
+          }
+        ],
+        "conversationsWithin20Seconds": []
+      },
+      {
+        "line": "return",
+        "chat": {
+          "packet": 17362,
+          "recordOffset": 2518179,
+          "elapsedMs": 392472,
+          "payloadSha256": "b5c9dfb3fd517019ce076dca73a0b486d95741ad9120cfa43d665fd8ee7d2ebe",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 17359,
+          "recordOffset": 2517879,
+          "elapsedMs": 392384,
+          "payloadSha256": "387499b3c62532d048737fba9a1f47b45ffdc4c7357ab591b07cf67dac597f74",
+          "soundKitId": 152954,
+          "broadcastTextId": 177088,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.29115295410156
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [],
+        "conversationsWithin20Seconds": []
+      }
+    ],
+    "chats": [
+      {
+        "packet": 11462,
+        "recordOffset": 1212314,
+        "elapsedMs": 128857,
+        "payloadSha256": "f7c40997a029b544bef381c10abe436629de31772c4ccd7c2703e4e85bf26cc4",
+        "sender": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия - призывательница молний",
+        "text": "Так хотелось... попробовать...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 11925,
+        "recordOffset": 1388497,
+        "elapsedMs": 142964,
+        "payloadSha256": "fd9ca5f866878f68eae32ba2e3f195dc2cffdcd925f65abfa220899d01577be3",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Я полакомлюсь твоим мясом!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12240,
+        "recordOffset": 1428713,
+        "elapsedMs": 163492,
+        "payloadSha256": "a6e76516ce0e06878737b61c65fb2db8310fc8ba321fcbadae6bee7bd3e9beb1",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Ты утолишь мой голод!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12241,
+        "recordOffset": 1428880,
+        "elapsedMs": 163492,
+        "payloadSha256": "565d4c3e4c827f7fb52ce273d4ee4cacbbea46084a1052490ab8f968eab06763",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Ужин будет плотный!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 15141,
+        "recordOffset": 2014802,
+        "elapsedMs": 285950,
+        "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 16319,
+        "recordOffset": 2269486,
+        "elapsedMs": 351515,
+        "payloadSha256": "bd4af42f20f395657855e47224a801a1449a6c728c4799e63565643f7dc00526",
+        "sender": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-налетчица",
+        "text": "Мне бы... только... кусочек...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 17362,
+        "recordOffset": 2518179,
+        "elapsedMs": 392472,
+        "payloadSha256": "b5c9dfb3fd517019ce076dca73a0b486d95741ad9120cfa43d665fd8ee7d2ebe",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      }
+    ],
+    "sounds": [
+      {
+        "packet": 11447,
+        "recordOffset": 1211096,
+        "elapsedMs": 128723,
+        "payloadSha256": "92dcd353dc14914c4988eb795d06231c903d3967f4bc7ece05ae1ec72bb89f03",
+        "soundKitId": 150255,
+        "broadcastTextId": 176100,
+        "source": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "position": [
+          433.5104064941406,
+          -2486.916748046875,
+          142.18408203125
+        ]
+      },
+      {
+        "packet": 11914,
+        "recordOffset": 1387421,
+        "elapsedMs": 142854,
+        "payloadSha256": "dc472a17a65f76f5dc4fa8e89923dfcd0165fbe714a97815e4d29127cd8a8fd5",
+        "soundKitId": 150245,
+        "broadcastTextId": 176089,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          463.4930725097656,
+          -2507.791748046875,
+          147.01943969726562
+        ]
+      },
+      {
+        "packet": 12225,
+        "recordOffset": 1427216,
+        "elapsedMs": 163392,
+        "payloadSha256": "c08f60a77187f7f06e2a2baa5b53706406f22a7013ea8de71d6cb0a95f45e601",
+        "soundKitId": 150249,
+        "broadcastTextId": 176093,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          502.4526062011719,
+          -2598.35888671875,
+          156.76803588867188
+        ]
+      },
+      {
+        "packet": 12234,
+        "recordOffset": 1428105,
+        "elapsedMs": 163392,
+        "payloadSha256": "42fc0ded8d7d14041d7e2a7cedcae710d092805f5682c0d8689124a37125858c",
+        "soundKitId": 150248,
+        "broadcastTextId": 176092,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          505.4477844238281,
+          -2598.638916015625,
+          156.82562255859375
+        ]
+      },
+      {
+        "packet": 15137,
+        "recordOffset": 2014636,
+        "elapsedMs": 285856,
+        "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+        "soundKitId": 152953,
+        "broadcastTextId": 177026,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.20782470703125
+        ]
+      },
+      {
+        "packet": 16308,
+        "recordOffset": 2268622,
+        "elapsedMs": 351332,
+        "payloadSha256": "b39a0289585be35c4f5c459a0ef877b1d68a8053fd19512b1d926a4f616a0422",
+        "soundKitId": 150252,
+        "broadcastTextId": 176097,
+        "source": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "target": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "position": [
+          498.7851257324219,
+          -2358.41943359375,
+          161.0399932861328
+        ]
+      },
+      {
+        "packet": 17359,
+        "recordOffset": 2517879,
+        "elapsedMs": 392384,
+        "payloadSha256": "387499b3c62532d048737fba9a1f47b45ffdc4c7357ab591b07cf67dac597f74",
+        "soundKitId": 152954,
+        "broadcastTextId": 177088,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.29115295410156
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "capture": "20261204-050615-72797-ed23093e.pkt",
+    "sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+    "ritualWindows": [
+      {
+        "line": "start",
+        "chat": {
+          "packet": 16375,
+          "recordOffset": 2410227,
+          "elapsedMs": 318407,
+          "payloadSha256": "ed4ff0fda36fbb37056dae189d4ed716b818e7ff3a601297dbce51bc0efebf40",
+          "sender": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Герберт Темный Взрыв",
+          "text": "Жаль прерывать такое интересное заклинание. Не подпускай ко мне гарпий!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 16370,
+          "recordOffset": 2408156,
+          "elapsedMs": 318379,
+          "payloadSha256": "4a274dae1887c4643ee4eba12eca54d6c2ece7ff7b9b73321968c95b97525c65",
+          "soundKitId": 157187,
+          "broadcastTextId": 196511,
+          "source": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "target": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.1870574951172
+          ]
+        },
+        "combatSpeechWithin15Seconds": [
+          {
+            "packet": 16409,
+            "recordOffset": 2413585,
+            "elapsedMs": 320351,
+            "payloadSha256": "3ac8518496a99b7561248b46508cb5f186be01513bb65c4d29aaebb57c313fe0",
+            "soundKitId": 150249,
+            "broadcastTextId": 176093,
+            "source": {
+              "kind": 8,
+              "entry": 155192
+            },
+            "target": {
+              "kind": 8,
+              "entry": 155192
+            },
+            "position": [
+              498.75946044921875,
+              -2357.985107421875,
+              161.19981384277344
+            ],
+            "deltaFromRitualSoundMs": 1972
+          }
+        ],
+        "waveCreatesWithin20Seconds": [
+          {
+            "packet": 16371,
+            "elapsedMs": 318379,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 0
+          },
+          {
+            "packet": 16371,
+            "elapsedMs": 318379,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 0
+          },
+          {
+            "packet": 16655,
+            "elapsedMs": 334633,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 16254
+          },
+          {
+            "packet": 16655,
+            "elapsedMs": 334633,
+            "entry": 169162,
+            "deltaFromRitualSoundMs": 16254
+          }
+        ],
+        "conversationsWithin20Seconds": []
+      },
+      {
+        "line": "return",
+        "chat": {
+          "packet": 18760,
+          "recordOffset": 2920751,
+          "elapsedMs": 416480,
+          "payloadSha256": "6556eae8c2b9240c3eb0032970f384b745a67a5ed94dc500e40b8be0c966bcc3",
+          "sender": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Герберт Темный Взрыв",
+          "text": "Ха-ха-ха... Свобода! Кхм... Ну что, не пора ли нам удалиться?",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 18756,
+          "recordOffset": 2920481,
+          "elapsedMs": 416424,
+          "payloadSha256": "26993f6c8fae82596d1dc42dc54fee290a019f0c20b6efc1dbdb903d686246c3",
+          "soundKitId": 157190,
+          "broadcastTextId": 196516,
+          "source": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "target": {
+            "kind": 8,
+            "entry": 167298
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.2703857421875
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [],
+        "conversationsWithin20Seconds": []
+      }
+    ],
+    "chats": [
+      {
+        "packet": 12807,
+        "recordOffset": 1672207,
+        "elapsedMs": 178463,
+        "payloadSha256": "c194cf65478ef3ca5f21ec171f05745606c6a216fc61a903ed5e338093f08bc5",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "А вот и ужин!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12908,
+        "recordOffset": 1681161,
+        "elapsedMs": 183310,
+        "payloadSha256": "9a3dd7cea4e0bc5307c8d932299c3775803454625a3b48ceaec00b644fe0fd96",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Мне бы... хоть кусочек...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 14494,
+        "recordOffset": 1996873,
+        "elapsedMs": 254511,
+        "payloadSha256": "ef1b09e0dc1c3c5781343a2171cc149430a3a8f8dcdfa9cccc858f83a839ba8d",
+        "sender": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Огр-надсмотрщик",
+        "text": "Притащу тебя к боссу!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 14551,
+        "recordOffset": 2002317,
+        "elapsedMs": 255805,
+        "payloadSha256": "a04f45550b9d2a71517f447dff4d4ee9ed3f7bef6159cd72e9b838474fe00f44",
+        "sender": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Огр-надсмотрщик",
+        "text": "Босс... рассчитывает... на меня...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 16375,
+        "recordOffset": 2410227,
+        "elapsedMs": 318407,
+        "payloadSha256": "ed4ff0fda36fbb37056dae189d4ed716b818e7ff3a601297dbce51bc0efebf40",
+        "sender": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Герберт Темный Взрыв",
+        "text": "Жаль прерывать такое интересное заклинание. Не подпускай ко мне гарпий!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 16419,
+        "recordOffset": 2414485,
+        "elapsedMs": 320471,
+        "payloadSha256": "856e672fea4830df06be9be245dcdb7beb97ef9f0c4231b78e5af167fe5fa596",
+        "sender": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-налетчица",
+        "text": "Ты утолишь мой голод!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 18760,
+        "recordOffset": 2920751,
+        "elapsedMs": 416480,
+        "payloadSha256": "6556eae8c2b9240c3eb0032970f384b745a67a5ed94dc500e40b8be0c966bcc3",
+        "sender": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Герберт Темный Взрыв",
+        "text": "Ха-ха-ха... Свобода! Кхм... Ну что, не пора ли нам удалиться?",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      }
+    ],
+    "sounds": [
+      {
+        "packet": 12798,
+        "recordOffset": 1671525,
+        "elapsedMs": 178404,
+        "payloadSha256": "161f61d4a16078d3671247a96a6c69872f63682618212ecd463d25f8903abcd4",
+        "soundKitId": 150246,
+        "broadcastTextId": 176090,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          502.0766296386719,
+          -2589.4853515625,
+          156.3822784423828
+        ]
+      },
+      {
+        "packet": 12882,
+        "recordOffset": 1679376,
+        "elapsedMs": 183141,
+        "payloadSha256": "bfd179863b34056f2befd42ff7c84e63dd87ab7c9f542512e69e5f0b0685fec5",
+        "soundKitId": 150254,
+        "broadcastTextId": 176099,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          499.458251953125,
+          -2583.14013671875,
+          156.40750122070312
+        ]
+      },
+      {
+        "packet": 14482,
+        "recordOffset": 1995719,
+        "elapsedMs": 254321,
+        "payloadSha256": "c62c8d23ee237c8957c60db80166bd33a8582dc3a51cdfd74ec04f5a7bb80079",
+        "soundKitId": 150270,
+        "broadcastTextId": 178953,
+        "source": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "target": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "position": [
+          515.7589721679688,
+          -2472.9267578125,
+          151.18283081054688
+        ]
+      },
+      {
+        "packet": 14542,
+        "recordOffset": 2001129,
+        "elapsedMs": 255702,
+        "payloadSha256": "7bb9c69e510fab4af15655c832d56441e7630382e460537490c9b0bc9eb0cd53",
+        "soundKitId": 150272,
+        "broadcastTextId": 178954,
+        "source": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "target": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "position": [
+          520.9058837890625,
+          -2479.800048828125,
+          151.02923583984375
+        ]
+      },
+      {
+        "packet": 16370,
+        "recordOffset": 2408156,
+        "elapsedMs": 318379,
+        "payloadSha256": "4a274dae1887c4643ee4eba12eca54d6c2ece7ff7b9b73321968c95b97525c65",
+        "soundKitId": 157187,
+        "broadcastTextId": 196511,
+        "source": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "target": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.1870574951172
+        ]
+      },
+      {
+        "packet": 16409,
+        "recordOffset": 2413585,
+        "elapsedMs": 320351,
+        "payloadSha256": "3ac8518496a99b7561248b46508cb5f186be01513bb65c4d29aaebb57c313fe0",
+        "soundKitId": 150249,
+        "broadcastTextId": 176093,
+        "source": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "target": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "position": [
+          498.75946044921875,
+          -2357.985107421875,
+          161.19981384277344
+        ]
+      },
+      {
+        "packet": 18756,
+        "recordOffset": 2920481,
+        "elapsedMs": 416424,
+        "payloadSha256": "26993f6c8fae82596d1dc42dc54fee290a019f0c20b6efc1dbdb903d686246c3",
+        "soundKitId": 157190,
+        "broadcastTextId": 196516,
+        "source": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "target": {
+          "kind": 8,
+          "entry": 167298
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.2703857421875
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "capture": "20261204-062316-78989-ed760939.pkt",
+    "sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+    "ritualWindows": [
+      {
+        "line": "start",
+        "chat": {
+          "packet": 13106,
+          "recordOffset": 1586750,
+          "elapsedMs": 207869,
+          "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 13102,
+          "recordOffset": 1584697,
+          "elapsedMs": 207762,
+          "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+          "soundKitId": 152953,
+          "broadcastTextId": 177026,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.20782470703125
+          ]
+        },
+        "combatSpeechWithin15Seconds": [
+          {
+            "packet": 13160,
+            "recordOffset": 1591879,
+            "elapsedMs": 210685,
+            "payloadSha256": "cffd152bbc220d170aa975914d57db8cd00eb6897ae17ad6e57c61f6d405d278",
+            "soundKitId": 150255,
+            "broadcastTextId": 176100,
+            "source": {
+              "kind": 8,
+              "entry": 155192
+            },
+            "target": {
+              "kind": 8,
+              "entry": 155192
+            },
+            "position": [
+              489.4726867675781,
+              -2357.681884765625,
+              162.1456756591797
+            ],
+            "deltaFromRitualSoundMs": 2923
+          }
+        ],
+        "waveCreatesWithin20Seconds": [
+          {
+            "packet": 13103,
+            "elapsedMs": 207762,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 0
+          },
+          {
+            "packet": 13103,
+            "elapsedMs": 207762,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 0
+          },
+          {
+            "packet": 13323,
+            "elapsedMs": 225447,
+            "entry": 169162,
+            "deltaFromRitualSoundMs": 17685
+          },
+          {
+            "packet": 13323,
+            "elapsedMs": 225447,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 17685
+          }
+        ],
+        "conversationsWithin20Seconds": []
+      },
+      {
+        "line": "return",
+        "chat": {
+          "packet": 15043,
+          "recordOffset": 2059847,
+          "elapsedMs": 317856,
+          "payloadSha256": "c09fcb0c4ed0e0d85eab984fdd8836e7b455813409b1a565aeb20df5abc34794",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 15041,
+          "recordOffset": 2059677,
+          "elapsedMs": 317740,
+          "payloadSha256": "2eaf7ea1eb28ddd4b1030b8889962283c280b07ab4d92a058c646390ccfe8605",
+          "soundKitId": 152954,
+          "broadcastTextId": 177088,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.29115295410156
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [],
+        "conversationsWithin20Seconds": []
+      }
+    ],
+    "chats": [
+      {
+        "packet": 10159,
+        "recordOffset": 1003204,
+        "elapsedMs": 66812,
+        "payloadSha256": "10340fbb24906ce099761e5e99df9aeb037f4f658ba8f50ac211892307f22461",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Я полакомлюсь твоим мясом!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 10634,
+        "recordOffset": 1064277,
+        "elapsedMs": 96473,
+        "payloadSha256": "6a00cce6b36a3ddd6935b4ff9b2fa477afa9ba9406bdcc91bbd02e53079620b4",
+        "sender": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-похитительница",
+        "text": "Свежее мясо!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 11436,
+        "recordOffset": 1273077,
+        "elapsedMs": 126691,
+        "payloadSha256": "4adce9c0eee18db44c50cedb6efa925c2088d94916881025167139052f989dd8",
+        "sender": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Огр-надсмотрщик",
+        "text": "Притащу тебя к боссу!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 11574,
+        "recordOffset": 1288349,
+        "elapsedMs": 132618,
+        "payloadSha256": "3cb4c07aa944888e5abebeee40bbaa378e08c350caae09c9e0b2308f9a7bd47d",
+        "sender": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Огр-надсмотрщик",
+        "text": "Босс... рассчитывает... на меня...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12901,
+        "recordOffset": 1562011,
+        "elapsedMs": 185658,
+        "payloadSha256": "18e450efead2a1c1b5418f25eb984814b62eb6c46075e1a94c62ffcd7c7b4320",
+        "sender": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия - призывательница молний",
+        "text": "Мне бы... хоть кусочек...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 13106,
+        "recordOffset": 1586750,
+        "elapsedMs": 207869,
+        "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 13168,
+        "recordOffset": 1592529,
+        "elapsedMs": 210787,
+        "payloadSha256": "bc7cbfc2218c11f1ae0c0553d51b3e70414a7c2434e67eef5fea0285657beba5",
+        "sender": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-налетчица",
+        "text": "Так хотелось... попробовать...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 13375,
+        "recordOffset": 1611119,
+        "elapsedMs": 227887,
+        "payloadSha256": "234ccaa15219027f6aff7b5fca591eeb4dbbaadedd1ab4a1444c2b53829a3de7",
+        "sender": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-налетчица",
+        "text": "Мне бы... хоть кусочек...",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 15043,
+        "recordOffset": 2059847,
+        "elapsedMs": 317856,
+        "payloadSha256": "c09fcb0c4ed0e0d85eab984fdd8836e7b455813409b1a565aeb20df5abc34794",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      }
+    ],
+    "sounds": [
+      {
+        "packet": 10148,
+        "recordOffset": 1002129,
+        "elapsedMs": 66672,
+        "payloadSha256": "908dd7522a71ff5ea6b041e658d998c31f0706c088ac84b19f417104a573f2bc",
+        "soundKitId": 150245,
+        "broadcastTextId": 176089,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          433.5104064941406,
+          -2486.916748046875,
+          142.18408203125
+        ]
+      },
+      {
+        "packet": 10622,
+        "recordOffset": 1063439,
+        "elapsedMs": 96367,
+        "payloadSha256": "2c8fc4697ccd9f168fce41b78af223b737b617843fc289d423524a1340c6d027",
+        "soundKitId": 150250,
+        "broadcastTextId": 176094,
+        "source": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152571
+        },
+        "position": [
+          500.1533203125,
+          -2593.36474609375,
+          156.41671752929688
+        ]
+      },
+      {
+        "packet": 11427,
+        "recordOffset": 1272246,
+        "elapsedMs": 126467,
+        "payloadSha256": "40093572c9655ce74a85cdb550378e6f38ddbc744e9e17e5cef0e7d24568f93a",
+        "soundKitId": 150270,
+        "broadcastTextId": 178953,
+        "source": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "target": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "position": [
+          521.2567749023438,
+          -2516.388671875,
+          153.3950653076172
+        ]
+      },
+      {
+        "packet": 11560,
+        "recordOffset": 1286245,
+        "elapsedMs": 132511,
+        "payloadSha256": "2ee9e98306429de5bf66e24fecc9581bbb1fb3439c06c3f71bfc5b79d72db1dd",
+        "soundKitId": 150272,
+        "broadcastTextId": 178954,
+        "source": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "target": {
+          "kind": 8,
+          "entry": 156986
+        },
+        "position": [
+          520.95458984375,
+          -2533.52587890625,
+          155.3773193359375
+        ]
+      },
+      {
+        "packet": 12895,
+        "recordOffset": 1561467,
+        "elapsedMs": 185463,
+        "payloadSha256": "a1f14140c9d4af2bb2f7c273c9bea491dc7b0b854b650c77e029bedd014f93b5",
+        "soundKitId": 150254,
+        "broadcastTextId": 176099,
+        "source": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "target": {
+          "kind": 8,
+          "entry": 152843
+        },
+        "position": [
+          484.2364196777344,
+          -2449.12109375,
+          151.70228576660156
+        ]
+      },
+      {
+        "packet": 13102,
+        "recordOffset": 1584697,
+        "elapsedMs": 207762,
+        "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+        "soundKitId": 152953,
+        "broadcastTextId": 177026,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.20782470703125
+        ]
+      },
+      {
+        "packet": 13160,
+        "recordOffset": 1591879,
+        "elapsedMs": 210685,
+        "payloadSha256": "cffd152bbc220d170aa975914d57db8cd00eb6897ae17ad6e57c61f6d405d278",
+        "soundKitId": 150255,
+        "broadcastTextId": 176100,
+        "source": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "target": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "position": [
+          489.4726867675781,
+          -2357.681884765625,
+          162.1456756591797
+        ]
+      },
+      {
+        "packet": 13368,
+        "recordOffset": 1610540,
+        "elapsedMs": 227728,
+        "payloadSha256": "c3f8f58dacdcb85f97f0bcc36c7bb3efeef0c6f0c23ee5bcfe04e81cefeb59ec",
+        "soundKitId": 150254,
+        "broadcastTextId": 176099,
+        "source": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "target": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "position": [
+          492.8992614746094,
+          -2353.05224609375,
+          161.51547241210938
+        ]
+      },
+      {
+        "packet": 15041,
+        "recordOffset": 2059677,
+        "elapsedMs": 317740,
+        "payloadSha256": "2eaf7ea1eb28ddd4b1030b8889962283c280b07ab4d92a058c646390ccfe8605",
+        "soundKitId": 152954,
+        "broadcastTextId": 177088,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.29115295410156
+        ]
+      }
+    ],
+    "errors": []
+  },
+  {
+    "capture": "20261204-075542-84236-f4c004ae.pkt",
+    "sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+    "ritualWindows": [
+      {
+        "line": "start",
+        "chat": {
+          "packet": 10624,
+          "recordOffset": 1067145,
+          "elapsedMs": 77735,
+          "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 10622,
+          "recordOffset": 1067046,
+          "elapsedMs": 77635,
+          "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+          "soundKitId": 152953,
+          "broadcastTextId": 177026,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.20782470703125
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [
+          {
+            "packet": 10626,
+            "elapsedMs": 77998,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 363
+          },
+          {
+            "packet": 10626,
+            "elapsedMs": 77998,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 363
+          },
+          {
+            "packet": 11127,
+            "elapsedMs": 95516,
+            "entry": 169162,
+            "deltaFromRitualSoundMs": 17881
+          },
+          {
+            "packet": 11127,
+            "elapsedMs": 95516,
+            "entry": 155192,
+            "deltaFromRitualSoundMs": 17881
+          }
+        ],
+        "conversationsWithin20Seconds": []
+      },
+      {
+        "line": "return",
+        "chat": {
+          "packet": 12819,
+          "recordOffset": 1556831,
+          "elapsedMs": 199859,
+          "payloadSha256": "3d9b323f4237f4d8793d18a775467614e3e583bb03bf0e900caa0ad83085513c",
+          "sender": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "ints": [
+            50790407,
+            50725045,
+            0,
+            0
+          ],
+          "name": "Мереди Крепкая Охота",
+          "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+          "broadcastText": null,
+          "slashcmd": 12,
+          "language": 0,
+          "displaySeconds": 0.0,
+          "spell": 0
+        },
+        "sound": {
+          "packet": 12821,
+          "recordOffset": 1557120,
+          "elapsedMs": 199859,
+          "payloadSha256": "5c08ae60616773fc71a5d44ef992a3ec3d071bd838f7392fc729a56033574064",
+          "soundKitId": 152954,
+          "broadcastTextId": 177088,
+          "source": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "target": {
+            "kind": 8,
+            "entry": 153211
+          },
+          "position": [
+            495.4114685058594,
+            -2354.564208984375,
+            163.29115295410156
+          ]
+        },
+        "combatSpeechWithin15Seconds": [],
+        "waveCreatesWithin20Seconds": [],
+        "conversationsWithin20Seconds": []
+      }
+    ],
+    "chats": [
+      {
+        "packet": 10624,
+        "recordOffset": 1067145,
+        "elapsedMs": 77735,
+        "payloadSha256": "e1ebf20eaafedac185b8ca056317c7052854f3cca2b6afdfbe464e4536cc4e88",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12281,
+        "recordOffset": 1492609,
+        "elapsedMs": 170127,
+        "payloadSha256": "2a34e0037b38842574bd6b799056ac2873538ad74487d88f035537937fb53d7d",
+        "sender": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Гарпия-налетчица",
+        "text": "Я полакомлюсь твоим мясом!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      },
+      {
+        "packet": 12819,
+        "recordOffset": 1556831,
+        "elapsedMs": 199859,
+        "payloadSha256": "3d9b323f4237f4d8793d18a775467614e3e583bb03bf0e900caa0ad83085513c",
+        "sender": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "ints": [
+          50790407,
+          50725045,
+          0,
+          0
+        ],
+        "name": "Мереди Крепкая Охота",
+        "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+        "broadcastText": null,
+        "slashcmd": 12,
+        "language": 0,
+        "displaySeconds": 0.0,
+        "spell": 0
+      }
+    ],
+    "sounds": [
+      {
+        "packet": 10622,
+        "recordOffset": 1067046,
+        "elapsedMs": 77635,
+        "payloadSha256": "8f59a275a048afaa08f64c177dbfce14f5a123ecec92a85722b6836e54f60699",
+        "soundKitId": 152953,
+        "broadcastTextId": 177026,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.20782470703125
+        ]
+      },
+      {
+        "packet": 12254,
+        "recordOffset": 1490467,
+        "elapsedMs": 170026,
+        "payloadSha256": "846d4771a589a37a9cd5d9cae58c77e6219061bb89106fccc1ea163fbf5e356f",
+        "soundKitId": 150245,
+        "broadcastTextId": 176089,
+        "source": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "target": {
+          "kind": 8,
+          "entry": 155192
+        },
+        "position": [
+          494.8642578125,
+          -2361.36865234375,
+          162.36671447753906
+        ]
+      },
+      {
+        "packet": 12821,
+        "recordOffset": 1557120,
+        "elapsedMs": 199859,
+        "payloadSha256": "5c08ae60616773fc71a5d44ef992a3ec3d071bd838f7392fc729a56033574064",
+        "soundKitId": 152954,
+        "broadcastTextId": 177088,
+        "source": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "target": {
+          "kind": 8,
+          "entry": 153211
+        },
+        "position": [
+          495.4114685058594,
+          -2354.564208984375,
+          163.29115295410156
+        ]
+      }
+    ],
+    "errors": []
+  }
+]

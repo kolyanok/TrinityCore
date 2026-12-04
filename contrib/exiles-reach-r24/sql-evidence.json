@@ -1,0 +1,950 @@
+{
+  "captureBuild": 71263,
+  "locale": "ruRU",
+  "scope": "Harpy Roost scripts and data throughr24; no raw captures, player identities, audio resources, character backups or machinepaths are included.",
+  "loot": {
+    "observations": [
+      {
+        "entry": 152571,
+        "responses": 9,
+        "itemlessResponses": 5,
+        "coinsObserved": [
+          3,
+          4,
+          8,
+          10,
+          11,
+          12,
+          13,
+          15,
+          16
+        ],
+        "itemObservations": [
+          {
+            "item": 4775,
+            "quantity": 1,
+            "responseCount": 3
+          },
+          {
+            "item": 4776,
+            "quantity": 1,
+            "responseCount": 1
+          }
+        ],
+        "exactDropProbabilitiesKnown": false
+      },
+      {
+        "entry": 152843,
+        "responses": 3,
+        "itemlessResponses": 2,
+        "coinsObserved": [
+          5,
+          11,
+          14
+        ],
+        "itemObservations": [
+          {
+            "item": 4775,
+            "quantity": 1,
+            "responseCount": 1
+          }
+        ],
+        "exactDropProbabilitiesKnown": false
+      },
+      {
+        "entry": 152998,
+        "responses": 24,
+        "itemlessResponses": 0,
+        "coinsObserved": [
+          0
+        ],
+        "itemObservations": [
+          {
+            "item": 3299,
+            "quantity": 1,
+            "responseCount": 24
+          }
+        ],
+        "exactDropProbabilitiesKnown": false
+      },
+      {
+        "entry": 156986,
+        "responses": 2,
+        "itemlessResponses": 0,
+        "coinsObserved": [
+          5,
+          10
+        ],
+        "itemObservations": [
+          {
+            "item": 175240,
+            "quantity": 1,
+            "responseCount": 2
+          }
+        ],
+        "exactDropProbabilitiesKnown": false
+      },
+      {
+        "entry": 329919,
+        "responses": 2,
+        "itemlessResponses": 0,
+        "coinsObserved": [
+          0
+        ],
+        "itemObservations": [
+          {
+            "item": 174813,
+            "quantity": 1,
+            "responseCount": 2
+          },
+          {
+            "item": 175241,
+            "quantity": 4,
+            "responseCount": 1
+          },
+          {
+            "item": 175241,
+            "quantity": 5,
+            "responseCount": 1
+          },
+          {
+            "item": 175242,
+            "quantity": 1,
+            "responseCount": 2
+          }
+        ],
+        "exactDropProbabilitiesKnown": false
+      }
+    ],
+    "newSourceItemPairs": [],
+    "moneyEnvelopes": [
+      {
+        "entry": 152571,
+        "goldMin": 3,
+        "goldMax": 16
+      },
+      {
+        "entry": 152843,
+        "goldMin": 5,
+        "goldMax": 14
+      },
+      {
+        "entry": 156986,
+        "goldMin": 5,
+        "goldMax": 10
+      }
+    ],
+    "newestCapture": {
+      "sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+      "responses": [
+        {
+          "packet": 10466,
+          "ownerEntry": 152998,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3299,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "exactKilledOwnerPackets": [
+            10432
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3299,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                10481
+              ],
+              "matchingItemPushPackets": []
+            }
+          ]
+        },
+        {
+          "packet": 10467,
+          "ownerEntry": 152998,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3299,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "exactKilledOwnerPackets": [
+            10351
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3299,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                10482
+              ],
+              "matchingItemPushPackets": []
+            }
+          ]
+        },
+        {
+          "packet": 10469,
+          "ownerEntry": 152998,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3299,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "exactKilledOwnerPackets": [
+            10272
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3299,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                10483
+              ],
+              "matchingItemPushPackets": []
+            }
+          ]
+        },
+        {
+          "packet": 10471,
+          "ownerEntry": 152998,
+          "coins": 0,
+          "items": [
+            {
+              "id": 3299,
+              "modifications": [],
+              "quantity": 1,
+              "loot_slot": 0,
+              "loot_item_type": 0,
+              "flags": 32
+            }
+          ],
+          "exactKilledOwnerPackets": [
+            10394
+          ],
+          "awardCorrelations": [
+            {
+              "item": 3299,
+              "quantity": 1,
+              "exactLootObjectSlotRemovalPackets": [
+                10484
+              ],
+              "matchingItemPushPackets": []
+            }
+          ]
+        }
+      ],
+      "aggregateItemPush": {
+        "packet": 10485,
+        "item": 3299,
+        "quantity": 4,
+        "removalPackets": [
+          10481,
+          10482,
+          10483,
+          10484
+        ],
+        "allFourAwardsReconciled": true
+      }
+    },
+    "probabilitiesMeasured": false,
+    "globalMoneyBoundsMeasured": false,
+    "retainedLocalProposal": "25% each exclusiveSnatcher4775/4776 and25%Boltcaller4775;100%Worg3299 andOgre175240. These pre-existing local completionparameters are explicitly proposed, not measuredRetailchances.",
+    "chestScope": "No new chestloot or itemstackchanges in replay. Previouslypublishedchest issue32177 is separate."
+  },
+  "totemLocales": [
+    {
+      "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+      "packet": 10636,
+      "opcode": "0x4b0007",
+      "payloadBytes": 248,
+      "payloadSha256": "aa30110d7b20ee4eea97971349ae2016c46fd321503b54a5047ebde8e89f48ea",
+      "completePayload": true,
+      "entry": 327146,
+      "locale": "ruRU",
+      "name": "Тотем гарпий",
+      "castBarCaption": "Поджигание"
+    },
+    {
+      "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+      "packet": 11448,
+      "opcode": "0x4b0007",
+      "payloadBytes": 248,
+      "payloadSha256": "46d3c3ca53809569b9f69b7e606a30d0017231019aac11adb55315b3cb7654c6",
+      "completePayload": true,
+      "entry": 350803,
+      "locale": "ruRU",
+      "name": "Тотем гарпий",
+      "castBarCaption": "Поджигание"
+    }
+  ],
+  "speechBindings": [
+    {
+      "creatureId": 152571,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Я полакомлюсь твоим мясом!",
+      "nativeEnglish": "I will savor your flesh!",
+      "soundKitId": 150245,
+      "broadcastTextId": 176089,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 10159,
+          "soundPacket": 10148,
+          "soundPrecedesChatMs": 140
+        },
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 11925,
+          "soundPacket": 11914,
+          "soundPrecedesChatMs": 110
+        }
+      ]
+    },
+    {
+      "creatureId": 152571,
+      "groupId": 0,
+      "textId": 1,
+      "text": "Свежее мясо!",
+      "nativeEnglish": "Fresh meat!",
+      "soundKitId": 150250,
+      "broadcastTextId": 176094,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 10634,
+          "soundPacket": 10622,
+          "soundPrecedesChatMs": 106
+        }
+      ]
+    },
+    {
+      "creatureId": 152571,
+      "groupId": 0,
+      "textId": 2,
+      "text": "Ты утолишь мой голод!",
+      "nativeEnglish": "You will sate my hunger!",
+      "soundKitId": 150249,
+      "broadcastTextId": 176093,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 12240,
+          "soundPacket": 12225,
+          "soundPrecedesChatMs": 100
+        }
+      ]
+    },
+    {
+      "creatureId": 152571,
+      "groupId": 0,
+      "textId": 3,
+      "text": "Ужин будет плотный!",
+      "nativeEnglish": "We feast well tonight!",
+      "soundKitId": 150248,
+      "broadcastTextId": 176092,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 12241,
+          "soundPacket": 12234,
+          "soundPrecedesChatMs": 100
+        }
+      ]
+    },
+    {
+      "creatureId": 152571,
+      "groupId": 0,
+      "textId": 4,
+      "text": "А вот и ужин!",
+      "nativeEnglish": "More for dinner!",
+      "soundKitId": 150246,
+      "broadcastTextId": 176090,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 12807,
+          "soundPacket": 12798,
+          "soundPrecedesChatMs": 59
+        }
+      ]
+    },
+    {
+      "creatureId": 152571,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Мне бы... хоть кусочек...",
+      "nativeEnglish": "Just... a nibble...",
+      "soundKitId": 150254,
+      "broadcastTextId": 176099,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 12908,
+          "soundPacket": 12882,
+          "soundPrecedesChatMs": 169
+        }
+      ]
+    },
+    {
+      "creatureId": 152843,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Мне бы... хоть кусочек...",
+      "nativeEnglish": "Just... a nibble...",
+      "soundKitId": 150254,
+      "broadcastTextId": 176099,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 12901,
+          "soundPacket": 12895,
+          "soundPrecedesChatMs": 195
+        }
+      ]
+    },
+    {
+      "creatureId": 152843,
+      "groupId": 1,
+      "textId": 1,
+      "text": "Так хотелось... попробовать...",
+      "nativeEnglish": "You... would've been... delicious...",
+      "soundKitId": 150255,
+      "broadcastTextId": 176100,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 11462,
+          "soundPacket": 11447,
+          "soundPrecedesChatMs": 134
+        }
+      ]
+    },
+    {
+      "creatureId": 153211,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Я освобожусь с помощью магии. Вы только гарпий отгоняйте!",
+      "nativeEnglish": "I'll cast a spell tae get meself outta here. Keep the harpies off of me!",
+      "soundKitId": 152953,
+      "broadcastTextId": 177026,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 13106,
+          "soundPacket": 13102,
+          "soundPrecedesChatMs": 107
+        },
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 15141,
+          "soundPacket": 15137,
+          "soundPrecedesChatMs": 94
+        }
+      ]
+    },
+    {
+      "creatureId": 153211,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Ха! Вот так! Идем, надо поскорее убираться отсюда!",
+      "nativeEnglish": "Hah! There! Come on, let's get outta here while we can!",
+      "soundKitId": 152954,
+      "broadcastTextId": 177088,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 15043,
+          "soundPacket": 15041,
+          "soundPrecedesChatMs": 116
+        },
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 17362,
+          "soundPacket": 17359,
+          "soundPrecedesChatMs": 88
+        }
+      ]
+    },
+    {
+      "creatureId": 155192,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Ты утолишь мой голод!",
+      "nativeEnglish": "You will sate my hunger!",
+      "soundKitId": 150249,
+      "broadcastTextId": 176093,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 16419,
+          "soundPacket": 16409,
+          "soundPrecedesChatMs": 120
+        }
+      ]
+    },
+    {
+      "creatureId": 155192,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Так хотелось... попробовать...",
+      "nativeEnglish": "You... would've been... delicious...",
+      "soundKitId": 150255,
+      "broadcastTextId": 176100,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 13168,
+          "soundPacket": 13160,
+          "soundPrecedesChatMs": 102
+        }
+      ]
+    },
+    {
+      "creatureId": 155192,
+      "groupId": 1,
+      "textId": 1,
+      "text": "Мне бы... хоть кусочек...",
+      "nativeEnglish": "Just... a nibble...",
+      "soundKitId": 150254,
+      "broadcastTextId": 176099,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 13375,
+          "soundPacket": 13368,
+          "soundPrecedesChatMs": 159
+        }
+      ]
+    },
+    {
+      "creatureId": 155192,
+      "groupId": 1,
+      "textId": 2,
+      "text": "Мне бы... только... кусочек...",
+      "nativeEnglish": "I only... wanted... a bite...",
+      "soundKitId": 150252,
+      "broadcastTextId": 176097,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 16319,
+          "soundPacket": 16308,
+          "soundPrecedesChatMs": 183
+        }
+      ]
+    },
+    {
+      "creatureId": 156833,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Мы с Кии-Ла пойдем вперед. Встретимся к северу отсюда у логова гарпий.",
+      "nativeEnglish": "Kee-La and I will scout ahead. We'll meet you to the north, just outside the harpy den.",
+      "soundKitId": 153031,
+      "broadcastTextId": 178840,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+          "chatPacket": 10128,
+          "soundPacket": 10126,
+          "soundPrecedesChatMs": 137
+        }
+      ]
+    },
+    {
+      "creatureId": 156986,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Притащу тебя к боссу!",
+      "nativeEnglish": "Me gonna bring you to boss!",
+      "soundKitId": 150270,
+      "broadcastTextId": 178953,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 11436,
+          "soundPacket": 11427,
+          "soundPrecedesChatMs": 224
+        },
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 14494,
+          "soundPacket": 14482,
+          "soundPrecedesChatMs": 190
+        }
+      ]
+    },
+    {
+      "creatureId": 156986,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Босс... рассчитывает... на меня...",
+      "nativeEnglish": "Boss... counting... on me...",
+      "soundKitId": 150272,
+      "broadcastTextId": 178954,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+          "chatPacket": 11574,
+          "soundPacket": 11560,
+          "soundPrecedesChatMs": 107
+        },
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 14551,
+          "soundPacket": 14542,
+          "soundPrecedesChatMs": 103
+        }
+      ]
+    },
+    {
+      "creatureId": 167290,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Я отправлюсь к Бо, на север, где живут гарпии. Встретимся там.",
+      "nativeEnglish": "I will join Bo farther north, where the harpies roost. Meet me there.",
+      "soundKitId": 157157,
+      "broadcastTextId": 196484,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 11025,
+          "soundPacket": 11023,
+          "soundPrecedesChatMs": 196
+        }
+      ]
+    },
+    {
+      "creatureId": 167298,
+      "groupId": 0,
+      "textId": 0,
+      "text": "Жаль прерывать такое интересное заклинание. Не подпускай ко мне гарпий!",
+      "nativeEnglish": "A shame I must break such a fascinating spell. Keep the harpies away from me!",
+      "soundKitId": 157187,
+      "broadcastTextId": 196511,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 16375,
+          "soundPacket": 16370,
+          "soundPrecedesChatMs": 28
+        }
+      ]
+    },
+    {
+      "creatureId": 167298,
+      "groupId": 1,
+      "textId": 0,
+      "text": "Ха-ха-ха... Свобода! Кхм... Ну что, не пора ли нам удалиться?",
+      "nativeEnglish": "I'm free! Hahaha! Ahem. Let's make ourselves scarce, shall we?",
+      "soundKitId": 157190,
+      "broadcastTextId": 196516,
+      "localeBuild": 69587,
+      "englishBuild": 69497,
+      "nativeSoundMatchesCaptured": true,
+      "nativeRuMatchesCaptured": true,
+      "observations": [
+        {
+          "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+          "chatPacket": 18760,
+          "soundPacket": 18756,
+          "soundPrecedesChatMs": 56
+        }
+      ]
+    }
+  ],
+  "speechProbabilityScope": "The14 combatrow identities/sound/text are captured. Aggro/deathcallback chances and equalgroupweights are serverplayability choices, not inferredRetailprobabilities.",
+  "phaseObjectiveCompletionEffects": [
+    389775,
+    389603,
+    389809,
+    397282,
+    397284,
+    397286
+  ],
+  "reset": {
+    "questIds": [
+      55763,
+      55764,
+      55881
+    ],
+    "captureSha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+    "removeQuestSlotPackets": [
+      {
+        "packet": 9649,
+        "opcode": "0x3f00d3",
+        "questLogSlot": 2,
+        "completePayload": true
+      },
+      {
+        "packet": 9666,
+        "opcode": "0x3f00d3",
+        "questLogSlot": 1,
+        "completePayload": true
+      },
+      {
+        "packet": 9684,
+        "opcode": "0x3f00d3",
+        "questLogSlot": 0,
+        "completePayload": true
+      }
+    ],
+    "accepts": [
+      {
+        "packet": 10007,
+        "recordOffset": 972243,
+        "elapsedMs": 56997,
+        "opcode": "0x3f002f",
+        "payloadBytes": 20,
+        "payloadSha256": "31f9e55fdb8b3985e12903c67470151725c81f7f42195cd6b345a99710ee4eee",
+        "questId": 55763,
+        "giverEntry": 156859,
+        "startCheat": false,
+        "completePayload": true
+      },
+      {
+        "packet": 10031,
+        "recordOffset": 981270,
+        "elapsedMs": 57681,
+        "opcode": "0x3f002f",
+        "payloadBytes": 20,
+        "payloadSha256": "1b0c5713b791735226dfd0df153683113b651424fdf9220fed9a4139492f73ff",
+        "questId": 55881,
+        "giverEntry": 156859,
+        "startCheat": false,
+        "completePayload": true
+      },
+      {
+        "packet": 10052,
+        "recordOffset": 989141,
+        "elapsedMs": 60039,
+        "opcode": "0x3f002f",
+        "payloadBytes": 19,
+        "payloadSha256": "0d65c9106ce459e41605239218400f8cc86acd7cb871832c91dc3d5524a2cd8a",
+        "questId": 55764,
+        "giverEntry": 156860,
+        "startCheat": false,
+        "completePayload": true
+      }
+    ],
+    "databaseScope": "Existing QuestScriptbindings and native spawn_tracking quest-objective records. No newcharacter table/counter and no character-data migration.",
+    "implementationScope": "Cancel pendingmissiondepartures idempotently for anytrioquestabandonment; detachattempt beforedespawncallbacks; nativequestabandon handlesobjective/trackingreset. These are C++lifecyclechanges."
+  },
+  "herbertDuration": {
+    "soundKitId": 157187,
+    "broadcastTextId": 196511,
+    "fileDataId": 3587584,
+    "locale": "ruRU",
+    "durationSamples": 230654,
+    "sampleRate": 22050,
+    "durationMs": 10460.498866213153,
+    "proposedDurationMs": 10461,
+    "sha256": "357161581abc44ee89146aa2b9d687b7aa78942dcf91549c597dd34e1f7b4faa",
+    "sameBytesInClientBuilds": [
+      70961,
+      71263
+    ],
+    "provenance": "Locale-verified complete localCASCresources measured byVorbisstream timing. No audioasset is redistributed. Proposedrow is derivedservermetadata, not a capturednativeBroadcastTextDurationrow.",
+    "englishDuration": "unknown"
+  },
+  "alreadyPublished": [
+    {
+      "topic": "pit",
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32185",
+      "number": 32185,
+      "type": "prs",
+      "statusAtPreviousPublication": "published"
+    },
+    {
+      "topic": "camp",
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32186",
+      "number": 32186,
+      "type": "prs",
+      "statusAtPreviousPublication": "published"
+    },
+    {
+      "topic": "spider-loot",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32187",
+      "number": 32187,
+      "type": "issues",
+      "statusAtPreviousPublication": "published"
+    },
+    {
+      "topic": "class-quest",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32188",
+      "number": 32188,
+      "type": "issues",
+      "statusAtPreviousPublication": "published"
+    },
+    {
+      "topic": "new-locales",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32189",
+      "number": 32189,
+      "type": "issues",
+      "statusAtPreviousPublication": "published"
+    },
+    {
+      "topic": "Scripts/ExilesReach: finish the Alliance Giant Boar handoff and cleanup",
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32180",
+      "number": 32180,
+      "type": "prs",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "Scripts/ExilesReach: preserve the Resizer's second-hit explosion target",
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32179",
+      "number": 32179,
+      "type": "prs",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "Core/Quest: implement quest-item interaction queries",
+      "url": "https://github.com/TrinityCore/TrinityCore/pull/32178",
+      "number": 32178,
+      "type": "prs",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/Loot: allow observed lower coin amounts on three Exile's Reach creatures",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32182",
+      "number": 32182,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/Loot: Missing Exile's Reach loot for Wandering Boar, Plains Doe and Plains Stag",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32181",
+      "number": 32181,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/Gameobject: Add the missing Quilboar Treasures spawn on Exile's Reach",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32177",
+      "number": 32177,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/Creature: Restore repair service for Exile's Reach quartermasters",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32176",
+      "number": 32176,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/Locale: Add missing ruRU Exile's Reach quest text and Torgok dialogue",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32175",
+      "number": 32175,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    },
+    {
+      "topic": "DB/ExilesReach: Configure explicit ride spells for scout and Giant Boar summons",
+      "url": "https://github.com/TrinityCore/TrinityCore/issues/32174",
+      "number": 32174,
+      "type": "issues",
+      "statusAtPreviousPublication": "recorded in earlier publication manifest"
+    }
+  ],
+  "publicationCaveats": [
+    "AllocationIDs and actualschemas must be checked against the latest targetbaseline.",
+    "The oldlocal custom-world slot17 crossed into thehotfixes database; theproposal is a separatehotfixes migration.",
+    "The guardedhotfix insert preserves anyexisting196511ruRUduration and anyIDcollision; a skippedinsert must be surfaced duringvalidation.",
+    "Loot25/100% values remain maintainerreview proposals.",
+    "No publish orpush is performed bythis preparation."
+  ]
+}

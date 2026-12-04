@@ -1,0 +1,53 @@
+{
+  "quest": 85679,
+  "locale": "ruRU",
+  "field": "quest_offer_reward_locale.RewardText",
+  "retailBuild": 71263,
+  "giverEntry": 167212,
+  "captureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+  "observations": [
+    {
+      "packet": 10234,
+      "recordOffset": 1060685,
+      "elapsedMs": 53057,
+      "direction": "SMSG",
+      "opcode": "0x670014",
+      "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+      "payloadBytes": 574,
+      "payloadSha256": "127294079f54e23d84209476541c86323b68f8895a6018a1ddc710952317c789",
+      "completePayload": true
+    },
+    {
+      "packet": 10635,
+      "recordOffset": 1101161,
+      "elapsedMs": 79795,
+      "direction": "SMSG",
+      "opcode": "0x670014",
+      "type": "QUEST_GIVER_OFFER_REWARD_MESSAGE",
+      "payloadBytes": 574,
+      "payloadSha256": "127294079f54e23d84209476541c86323b68f8895a6018a1ddc710952317c789",
+      "completePayload": true
+    }
+  ],
+  "text": "Если хочешь добиться чести и славы в Орде, не забывай вовремя чинить снаряжение.",
+  "utf8Sha256": "8c61b804a1bc3af72e690deb0533032ba66febdbd98a2ed2783791bbbab4d5d3",
+  "normalization": "CRLF to LF only",
+  "relatedIssue": "https://github.com/TrinityCore/TrinityCore/issues/32189",
+  "counterpartAlreadyInIssue": 85678,
+  "validation": {
+    "passed": true,
+    "scenarios": [
+      "absent row",
+      "NULL field",
+      "empty field",
+      "same existing nonempty text",
+      "different existing nonempty text"
+    ],
+    "reapplicationUnchanged": true,
+    "otherQuestAndLocalePreserved": true,
+    "scope": "SQLite equivalent INSERT OR IGNORE/guarded UPDATE fixture; native MySQL validation handled by parent",
+    "sqlSha256": "4518b6f7ef20f9b9dee33b47419d2a339ed6685b221f7c8bd8d359fdbadd4aaa",
+    "exactMigration10RewardTextPreserved": true
+  },
+  "rawPlayerIdentitiesIncluded": false
+}

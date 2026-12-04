@@ -1,0 +1,89 @@
+{
+  "retailBuild": 71263,
+  "quests": [
+    {
+      "quest": 85678,
+      "giverAndEnder": 245394,
+      "objective": 455347,
+      "type": 0,
+      "object": 156800,
+      "amount": 1,
+      "storageIndex": 2,
+      "acceptPacket": 11085,
+      "sourceAuraPacket": 11106,
+      "repairAllPacket": 11273,
+      "creditPacket": 11278
+    },
+    {
+      "quest": 85679,
+      "giverAndEnder": 167212,
+      "objective": 455351,
+      "type": 0,
+      "object": 167213,
+      "amount": 1,
+      "storageIndex": 1,
+      "acceptPackets": [
+        9824,
+        10417
+      ],
+      "sourceAuraPackets": [
+        9849,
+        10438
+      ],
+      "repairAllPackets": [
+        9936
+      ],
+      "creditPackets": [
+        9942,
+        10446
+      ],
+      "rewardPacket": 10687,
+      "rewardXP": 825,
+      "rewardCopper": 760
+    }
+  ],
+  "sourceSpellDB2": {
+    "id": 470045,
+    "effectIndex": 0,
+    "effect": 6,
+    "aura": 23,
+    "periodMs": 500,
+    "trigger": 0,
+    "durabilityDamage": false
+  },
+  "vendorRepairFlag": 4096,
+  "capturedHordeVendorFlags": {
+    "entry": 167213,
+    "flags": 4736,
+    "packet": 9394,
+    "fullyFramed": true
+  },
+  "hordeCaptureSha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+  "harness": {
+    "actualProductionFragmentIncluded": true,
+    "fragmentSha256": "a523f098913843aae738125e9c761ce0afa649e70aec1bb8ecc44c1d50b10393",
+    "cases": 21,
+    "passed": true,
+    "output": "21 actual periodic repair script cases passed",
+    "coverage": [
+      "Alliance and Horde exact objective credits",
+      "both active profiles",
+      "all equipment/backpack/bag positions",
+      "bank and buyback excluded",
+      "zero durability items ignored",
+      "empty inventory inferred satisfied",
+      "damaged inventory blocks",
+      "none/complete/rewarded quests never credit",
+      "already-repaired reacceptance",
+      "effect0 periodic-trigger hook matches DB2 period500ms",
+      "abandonment cleanup",
+      "active-only login restore",
+      "nonplayer safety",
+      "no duplicate aura or credit"
+    ],
+    "limitations": "Inventory/world/AuraScript interfaces are stubbed; actual production fragment is compiled unchanged. Full server build and SQL validation handled independently. Empty repair inventory is an explicit implementation inference."
+  },
+  "sourceLogicTokensMatchHarness": true,
+  "noRawPlayerIdentitiesOrPayloadsIncluded": true,
+  "publicationPerformed": false
+}

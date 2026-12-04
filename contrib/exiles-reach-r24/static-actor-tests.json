@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "cases": 13,
+  "sourceSha256": "89c45d12bf7f97f94612512c1a0f33e804689dd8482f294cd17d8b121345d5e7",
+  "resolverSha256": "6d7321ae8478d171e22fee1097dc0b8ea94373652e951c484a7834386c29680a",
+  "findCreatureOptionsSha256": "b0f41a5cb5731a61398169c97a265f6cf603f30ea92870e013d0a41fbec14211",
+  "actualSourceExtracted": [
+    "HarpyStaticActor",
+    "FindCreatureOptions",
+    "FindCreatureAliveState"
+  ],
+  "boundary": "Loaded-cell grid lookup and world objects modeled; no full server/runtime claim.",
+  "checks": [
+    "unique static role",
+    "cross-phase",
+    "entry mismatch",
+    "role mismatch",
+    "private clone excluded",
+    "dynamic spawn excluded",
+    "out-of-world excluded",
+    "duplicates fail closed",
+    "missing role",
+    "outside radius",
+    "radius boundary",
+    "empty role skips query",
+    "spawn GUID independence"
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "scope": "Four nativecaptures, eight ritualhelper GUIDinstances. Exact CREATEHPbaseline,88 sparseHPupdates,81 full incomingcombatlogs, and17 helperaura packets. Different earlierBo GUIDexcluded.",
+  "helperRows": [
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "entry": 155199,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 186,
+      "minimumObservedPercent": 61.794019933554814,
+      "lastObservedHealth": 186,
+      "hpUpdates": 6,
+      "damageLogs": 5,
+      "direct317561Damage": [
+        79
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 16088,
+          "elapsedMs": 335101,
+          "modeledAfterLoggedDamage": 295,
+          "observed": 301,
+          "difference": 6
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "entry": 155197,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 188,
+      "minimumObservedPercent": 62.458471760797345,
+      "lastObservedHealth": 188,
+      "hpUpdates": 16,
+      "damageLogs": 15,
+      "direct317561Damage": [
+        78
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        11
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 16079,
+          "elapsedMs": 334282,
+          "modeledAfterLoggedDamage": 296,
+          "observed": 301,
+          "difference": 5
+        },
+        {
+          "packet": 16715,
+          "elapsedMs": 370406,
+          "modeledAfterLoggedDamage": 230,
+          "observed": 301,
+          "difference": 71
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "entry": 167300,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 175,
+      "minimumObservedPercent": 58.13953488372093,
+      "lastObservedHealth": 175,
+      "hpUpdates": 8,
+      "damageLogs": 7,
+      "direct317561Damage": [
+        78
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 17992,
+          "elapsedMs": 391960,
+          "modeledAfterLoggedDamage": 289,
+          "observed": 301,
+          "difference": 12
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "entry": 167301,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 175,
+      "minimumObservedPercent": 58.13953488372093,
+      "lastObservedHealth": 175,
+      "hpUpdates": 8,
+      "damageLogs": 7,
+      "direct317561Damage": [
+        79
+      ],
+      "periodic317561Ticks": [
+        11,
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 17502,
+          "elapsedMs": 367534,
+          "modeledAfterLoggedDamage": 291,
+          "observed": 301,
+          "difference": 10
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "entry": 155199,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 187,
+      "minimumObservedPercent": 62.12624584717608,
+      "lastObservedHealth": 187,
+      "hpUpdates": 15,
+      "damageLogs": 14,
+      "direct317561Damage": [
+        78
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 14317,
+          "elapsedMs": 286427,
+          "modeledAfterLoggedDamage": 232,
+          "observed": 301,
+          "difference": 69
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "entry": 155197,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 61,
+      "minimumObservedPercent": 20.26578073089701,
+      "lastObservedHealth": 61,
+      "hpUpdates": 9,
+      "damageLogs": 9,
+      "direct317561Damage": [
+        78,
+        78
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        12,
+        12,
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "entry": 155199,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 187,
+      "minimumObservedPercent": 62.12624584717608,
+      "lastObservedHealth": 187,
+      "hpUpdates": 10,
+      "damageLogs": 9,
+      "direct317561Damage": [
+        79
+      ],
+      "periodic317561Ticks": [
+        12,
+        11,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 12412,
+          "elapsedMs": 175242,
+          "modeledAfterLoggedDamage": 263,
+          "observed": 301,
+          "difference": 38
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "entry": 155197,
+      "spawnHealth": 301,
+      "maxHealth": 301,
+      "minimumObservedHealth": 186,
+      "minimumObservedPercent": 61.794019933554814,
+      "lastObservedHealth": 186,
+      "hpUpdates": 16,
+      "damageLogs": 15,
+      "direct317561Damage": [
+        79
+      ],
+      "periodic317561Ticks": [
+        12,
+        12,
+        12
+      ],
+      "healthRestorationsToFull": [
+        {
+          "packet": 12151,
+          "elapsedMs": 154051,
+          "modeledAfterLoggedDamage": 217,
+          "observed": 301,
+          "difference": 84
+        }
+      ],
+      "unexplainedHealthDecreases": [],
+      "damageAtOrAboveHealth": [],
+      "hpZeroCount": 0,
+      "instakillCount": 0
+    }
+  ],
+  "bleedLifecycle": [
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "entry": 155199,
+      "bleedApplications": [
+        {
+          "packet": 17107,
+          "elapsedMs": 381278,
+          "afterWinMs": -10061,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 17357,
+          "elapsedMs": 392384,
+          "afterWinMs": 1045
+        }
+      ]
+    },
+    {
+      "capture": "20261204-042255-70238-5fef4a57.pkt",
+      "entry": 155197,
+      "bleedApplications": [
+        {
+          "packet": 17109,
+          "elapsedMs": 381278,
+          "afterWinMs": -10061,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 17352,
+          "elapsedMs": 391948,
+          "afterWinMs": 609
+        }
+      ]
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "entry": 167300,
+      "bleedApplications": [
+        {
+          "packet": 18200,
+          "elapsedMs": 402867,
+          "afterWinMs": -11984,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 18727,
+          "elapsedMs": 414851,
+          "afterWinMs": 0
+        }
+      ]
+    },
+    {
+      "capture": "20261204-050615-72797-ed23093e.pkt",
+      "entry": 167301,
+      "bleedApplications": [
+        {
+          "packet": 18199,
+          "elapsedMs": 402867,
+          "afterWinMs": -11984,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 18729,
+          "elapsedMs": 414851,
+          "afterWinMs": 0
+        }
+      ]
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "entry": 155199,
+      "bleedApplications": [
+        {
+          "packet": 14871,
+          "elapsedMs": 307321,
+          "afterWinMs": -9008,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 15037,
+          "elapsedMs": 316855,
+          "afterWinMs": 526
+        }
+      ]
+    },
+    {
+      "capture": "20261204-062316-78989-ed760939.pkt",
+      "entry": 155197,
+      "bleedApplications": [
+        {
+          "packet": 14709,
+          "elapsedMs": 295365,
+          "afterWinMs": -20964,
+          "durationMs": 12000
+        },
+        {
+          "packet": 14869,
+          "elapsedMs": 307321,
+          "afterWinMs": -9008,
+          "durationMs": 12048
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 15039,
+          "elapsedMs": 317339,
+          "afterWinMs": 1010
+        }
+      ]
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "entry": 155199,
+      "bleedApplications": [
+        {
+          "packet": 12611,
+          "elapsedMs": 189517,
+          "afterWinMs": -8705,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 12812,
+          "elapsedMs": 198834,
+          "afterWinMs": 612
+        }
+      ]
+    },
+    {
+      "capture": "20261204-075542-84236-f4c004ae.pkt",
+      "entry": 155197,
+      "bleedApplications": [
+        {
+          "packet": 12609,
+          "elapsedMs": 189517,
+          "afterWinMs": -8705,
+          "durationMs": 12000
+        }
+      ],
+      "bleedRemovals": [
+        {
+          "packet": 12815,
+          "elapsedMs": 199346,
+          "afterWinMs": 1124
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "All8 ritualhelpers spawn301/301HP. NativeBo reaches175HP(58.14%) after direct31756178damage and4bleedticks12damage; no observeddamage is clipped to a survivalfloor.",
+    "The minimumacrossall8 isHenry61/301(20.27%) in062316. Two317561hits78 plus7ticks12 subtract exactly240HP. No laterdamage occurs at61HP; the repeated61update is postwinstate, not a plateauundercontinueddamage.",
+    "All88 sparseHPupdates reconcile with81 incomingcombatlogs and8positiveHPresets/gains to301. There are no unexplainedHPdecreases, no observedhit withdamage>=modeledcurrentHP, nooverkill, noHP0 andnohelperinstakill/dead-victimATTACK_STOP.",
+    "Two zero-damagemeelerounds are ordinary MISS andPARRY results. They do not establishimmortality or a healthcap.",
+    "Native317561bleed is removed from everyhelper atwin..win+1124ms. InAlliance it is removedbefore its remaining12secondresource duration expires; fresh0755 permits one lasttickatwin+197ms beforecleanup.",
+    "Nativehealth restores to301 betweenvictims/waves andbeforeboss, but retains finaldamagedHP aftervictory untildeparture/despawn. Packetvalues establishthegains; they do not identify whether serverAIreset,regenorothermechanismcausesthem.",
+    "Nativeunitflags showIMMUNE_TO_PC onmeleehelpers only, noIMMUNE_TO_NPC. Flags2REGENERATE_POWER is not NPCdamageimmunity. Server-onlyUnkillable/Sparringthresholds are not exposed by these flags.",
+    "The captures never produce alethaltestcase. No observeddeath alone cannot determine anundying rule,1HPfloor orpercentagefloor."
+  ],
+  "recommendation": {
+    "immediateNativeLifecycle": "Remove317561 when enteringpostvictoryreturn without cancelling apendingheal; nativecleans thebleed shortlyaftervictory. ConfirmlocalhelperHP atbossstart againstnative301/301 andcheckbetweenwavehealthreset/regenbehavior.",
+    "survivalPolicy": "A nonlethalstory-NPC safeguard may be a local requirement, but chooseandlabelit asimplementationpolicy unless additionalnative evidence establishesitsfloor. Do not infer exact1HPor20% solelyfromthesecaptures.",
+    "forbiddenInference": "Do notaddNPCimmunity asareconstructionofnativeflags; helpers areactivelydamageableandparticipateinNPCcombat."
+  },
+  "limitations": {
+    "startupRefresh": "Four fullinitialVALUESrefreshes have newerbit314/dynamicfieldlayout andwereexplicitlynotsemanticallydecoded; alloccurbeforeobservedcombat. CREATEbaselineisindependently301/301, andthecompletecombatHPsequence reconcileswithoutgaps.",
+    "schema": "Native71263earlyHPprefix usesanexplicitcheckedzeroextensionbyte plusclosest1215fieldordering. CREATEafterVirtualItemscontains13explicitopaqueextensionbytes; theseoccurafterthehealthprefix.",
+    "causation": "Neither nativeclip/no-death nor screenshotalone identifiesa localdeathcause. Residualbleedandcumulativewavehealth are concretebehaviorstoscompare."
+  },
+  "verification": {
+    "captures": 4,
+    "ritualHelperInstances": 8,
+    "hpUpdateRecords": 88,
+    "incomingCombatLogRecords": 81,
+    "auraPacketRecords": 17,
+    "combatFramingErrors": 0,
+    "healthPrefixErrors": 0,
+    "auraFramingErrors": 0,
+    "damageRequiringFloor": 0,
+    "unexplainedHealthDecreases": 0
+  }
+}
