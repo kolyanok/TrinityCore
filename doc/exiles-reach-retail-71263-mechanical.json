@@ -1,0 +1,80 @@
+{
+  "baseline_git_head": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "mechanical_predicate": {
+    "types": "Existing BEAST remains valid; MECHANICAL newly valid only with family154.",
+    "family": "NONE rejected; family154 requires mechanical capability regardless of creature type.",
+    "tameable_bit": "Existing CreatureDifficulty.TypeFlags TAMEABLE bit is still required.",
+    "exotic_bit": "Existing TAMEABLE_EXOTIC restriction retained.",
+    "null_difficulty": "Rejected safely."
+  },
+  "affected_lifecycle": [
+    "Tame Beast CheckCast",
+    "Pet DB load",
+    "Call Pet spell validation and exotic-error fallback",
+    "both stable activation directions",
+    "GM npc tame command",
+    "new Pet focus/class/gender/rename/abandon initialization"
+  ],
+  "source_files": {
+    "src/server/game/Entities/Creature/CreatureData.h": {
+      "baseline_sha256": "a2a1f3d8da0d00919654c7a28cd74baa516265ec58bb2e48f4d3c3c431a44bea",
+      "candidate_sha256": "f4e5612f297c43b142ada7e0448c023db1701af5d648b625b18672c7bb7fcb93"
+    },
+    "src/server/game/Entities/Player/Player.h": {
+      "baseline_sha256": "4bfc1ef2b61e2bfb9d42feeff16ff6cb1310d5ba7a612d6e63371e0ff8d47b50",
+      "candidate_sha256": "f5b1c74a84cded45d951d2853971b812d4032a71d465fdd4c9f190b524ae6628"
+    },
+    "src/server/game/Entities/Player/Player.cpp": {
+      "baseline_sha256": "875c3b7e85a6a7206e71d08113b85bea2730706966246d2b216c0a013b58e316",
+      "candidate_sha256": "27d7854516406739cfe04a550213c7ca13042e4eea578163a5e90cab99713b7c"
+    },
+    "src/server/game/Entities/Pet/Pet.cpp": {
+      "baseline_sha256": "5c61b91278815e5f093f3d9aa73e2d58cce7a39be7f4967b993d45913df692c4",
+      "candidate_sha256": "e440273764a69b7a11040e20f6841968d56c241c952c83225ccc1be861e98e97"
+    },
+    "src/server/game/Spells/Spell.cpp": {
+      "baseline_sha256": "78046cc15083ab5fd57eb69f9c7808eda466186fbc4249e6eaadf474214ffab9",
+      "candidate_sha256": "757b13dcb32f14f2de93f4c0c4d7c20f38aa7ad96b0a4921a72603f93d91b055"
+    },
+    "src/server/scripts/Spells/spell_hunter.cpp": {
+      "baseline_sha256": "bb8c389b10328dfabebbf10009e60062237014ac6485e70ce95ad3b9a2860cb4",
+      "candidate_sha256": "5a0c72fefb1c0c68645d1001dabaf7fe6cc69bd00db390a68d7746726020e576"
+    },
+    "src/server/scripts/Commands/cs_npc.cpp": {
+      "baseline_sha256": "100b02ab0de533d23173c2a7b0f9c1cdb8c9b8b3cbebd3a74a61281c0c83df0f",
+      "candidate_sha256": "b2a0cc45c4144dab361dfd20661c62e494967f4159a1d633ea9355b6bfc29b4b"
+    }
+  },
+  "permission": "IsGameMaster() OR native innate GNOME/GOBLIN/MECHAGNOME OR HasSpell(205154). No TrackMechanicals229533 capability shortcut.",
+  "source_patch_sha256": "afec17754fc181925148eecfe1e9f0f93eea0f1988270f430f9ba583fa6ed69a",
+  "native_permission_proof": {
+    "native-db2.txt": {
+      "sha256": "83a0ed7f3da1cab26b98b3809691d2a90d7ad3f2ef785b41480d17c653594078"
+    },
+    "matrix-item-proof.txt": {
+      "sha256": "0483fbc024d5c8a24748c98df08c57b08446c21755bbaea05baf2a4b374a42b6"
+    },
+    "conclusion": "Item134125 learns205154 via ItemEffect27813 TriggerType6;205209 is unrelated DeathKnight Chill of Grave and is not used by candidate."
+  },
+  "capture_evidence": "Capture94 has successful1515\u219213481 on167337, but native known-spell snapshots omit205154, matching innate Gnome capability rather than mandatory learned matrix.",
+  "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+  "checks": {
+    "mechanical_actual_code": 1462,
+    "cooldown_actual_code": 73,
+    "native_header_compile": "passed",
+    "live_client_playthrough": "pending"
+  },
+  "cooldown_policy": {
+    "camp_rejection": "refund only321164 and keep13706",
+    "outside_camp_rejection": "retain cooldown, no hunt, no camp-specific line",
+    "accepted_cast": "retain cooldown"
+  },
+  "native_matrix_learning": {
+    "item": 134125,
+    "generic_learn_spell": 483,
+    "learned_permission_spell": 205154,
+    "permission_effect": 27813,
+    "trigger_type": 6,
+    "separate_tracking_spell": 229533
+  }
+}
