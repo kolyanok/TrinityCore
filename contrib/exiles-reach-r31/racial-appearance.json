@@ -1,0 +1,736 @@
+{
+  "schema_version": 1,
+  "client_build": 71263,
+  "kind": "racial_trap_appearance_capture_evidence",
+  "race_context": "The two targeted captures are identified as Dwarf by the development session; this audit does not newly decode the player race field.",
+  "trap_stalker_creates": [
+    {
+      "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+      "packet": 15426,
+      "elapsed_ms": 297680,
+      "block": 5,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 0,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "2d7188380cacda00e6d51f87dc24227b9f6041efd7bf3998112820614e6d6ddc",
+      "payload_sha256": "21d12d576a69b26cbf3457ebc3287b8e1bc79eefb42f74c850eb4095e9615f49"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 39704,
+      "elapsed_ms": 1277178,
+      "block": 2,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 0,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "4620dcb84b75ae4deed5e557e9284468efa941839440e66e640ad8f56683c75a",
+      "payload_sha256": "abc9134f1da9094a0963feb9c7068458d3d4665cfc470ccfc0003c6a092d8503"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 40788,
+      "elapsed_ms": 1320566,
+      "block": 0,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 536870912,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "ad3207f4cf822c12fe976ef38de81445c6028ff49110d70954e1d8bee581e024",
+      "payload_sha256": "418053e1a1f15e739b5b8fec212dd721521f167ec96ff6bae898ec2552717e9b"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 41227,
+      "elapsed_ms": 1353024,
+      "block": 2,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 0,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "4620dcb84b75ae4deed5e557e9284468efa941839440e66e640ad8f56683c75a",
+      "payload_sha256": "559ed09998b54b091941a9d9bb8c2206503ae2a3d8d856df8a3f6b5b21735246"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 43434,
+      "elapsed_ms": 1471659,
+      "block": 2,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 536870912,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "ad3207f4cf822c12fe976ef38de81445c6028ff49110d70954e1d8bee581e024",
+      "payload_sha256": "3b3523a77df5615d92c6d04d00dc6a3ea618795414efa3ae605a1c159c37b957"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 45117,
+      "elapsed_ms": 1548149,
+      "block": 1,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 0,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "4620dcb84b75ae4deed5e557e9284468efa941839440e66e640ad8f56683c75a",
+      "payload_sha256": "9fec98412e831f5bf5b4f180c01d00f70d119e0e26f9ee8671cdc8ef3bfdf576"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 46383,
+      "elapsed_ms": 1591564,
+      "block": 10,
+      "guid_entry": 164990,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 377,
+      "max_health": 377,
+      "faction_template": 35,
+      "unit_flags": 0,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 661,
+      "prefix_consumed": 479,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 458,
+        "native_display_id": 463
+      },
+      "fields_sha256": "4620dcb84b75ae4deed5e557e9284468efa941839440e66e640ad8f56683c75a",
+      "payload_sha256": "1671cf61346b328e26bc7e40458b33cea5cecd58cc06f2820af9a7a7f83b1238"
+    }
+  ],
+  "practice_creates": [
+    {
+      "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+      "packet": 16799,
+      "elapsed_ms": 368867,
+      "block": 0,
+      "guid_entry": 167375,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 141482,
+      "max_health": 141482,
+      "faction_template": 7,
+      "unit_flags": 33554432,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 654,
+      "prefix_consumed": 472,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 451,
+        "native_display_id": 456
+      },
+      "fields_sha256": "9189342724f0e844f1b693093d14745c3dd056192b539d16a9ad20041620adbc",
+      "payload_sha256": "e7fac94a4503ac0bb539bdf3b10d44ca1fd02dfa2752808a930809f65fed0f93"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 48077,
+      "elapsed_ms": 1670939,
+      "block": 1,
+      "guid_entry": 167375,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 141482,
+      "max_health": 141482,
+      "faction_template": 7,
+      "unit_flags": 33554432,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 654,
+      "prefix_consumed": 472,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 451,
+        "native_display_id": 456
+      },
+      "fields_sha256": "b17101630619c2f06999b67b31d711cae3cffab2bd44e4709744e4c4dd282405",
+      "payload_sha256": "313e30c6a6b75f54619c68fc557c5025ab8ad79db54ed1ff84570a8bd3d76f2a"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 49376,
+      "elapsed_ms": 1727354,
+      "block": 0,
+      "guid_entry": 167375,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 141482,
+      "max_health": 141482,
+      "faction_template": 7,
+      "unit_flags": 33554432,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 654,
+      "prefix_consumed": 472,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 451,
+        "native_display_id": 456
+      },
+      "fields_sha256": "b17101630619c2f06999b67b31d711cae3cffab2bd44e4709744e4c4dd282405",
+      "payload_sha256": "ab9c614b372156ef012e96ed97fd1f3a8c6a19fd67eabe5f823b8bcd8dfb092c"
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "packet": 52264,
+      "elapsed_ms": 1869687,
+      "block": 0,
+      "guid_entry": 167375,
+      "object_entry": 167375,
+      "display_id": 707,
+      "native_display_id": 707,
+      "creature_family": 0,
+      "health": 141482,
+      "max_health": 141482,
+      "faction_template": 7,
+      "unit_flags": 33554432,
+      "unit_flags2": 2048,
+      "display_scale": 1.0,
+      "native_scale": 1.0,
+      "mount_display": 0,
+      "cosmetic_mount_display": 0,
+      "override_creature_type": 0,
+      "field_bytes": 654,
+      "prefix_consumed": 472,
+      "opaque_tail_bytes": 182,
+      "field_offsets": {
+        "display_id": 17,
+        "creature_family": 451,
+        "native_display_id": 456
+      },
+      "fields_sha256": "b17101630619c2f06999b67b31d711cae3cffab2bd44e4709744e4c4dd282405",
+      "payload_sha256": "4d9eb6fd107000cc25f7a5a7df29de2f5cd8715e87a0d6ad8a1f16aff5780200"
+    }
+  ],
+  "appearance_sequences": [
+    {
+      "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+      "create_packet": 15426,
+      "create_elapsed_ms": 297680,
+      "preceding_spell_go": [
+        {
+          "packet": 15414,
+          "elapsed_ms": 297286,
+          "spell_id": 325749,
+          "delta_to_create_ms": 394
+        },
+        {
+          "packet": 15416,
+          "elapsed_ms": 297286,
+          "spell_id": 321175,
+          "delta_to_create_ms": 394
+        },
+        {
+          "packet": 15418,
+          "elapsed_ms": 297286,
+          "spell_id": 321176,
+          "delta_to_create_ms": 394
+        },
+        {
+          "packet": 15422,
+          "elapsed_ms": 297286,
+          "spell_id": 321174,
+          "delta_to_create_ms": 394
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 15428,
+        "elapsed_ms": 297680,
+        "aura_count": 1,
+        "auras": [
+          {
+            "packet": 15428,
+            "elapsed_ms": 297680,
+            "spell_id": 59224
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 39704,
+      "create_elapsed_ms": 1277178,
+      "preceding_spell_go": [
+        {
+          "packet": 39691,
+          "elapsed_ms": 1276777,
+          "spell_id": 325749,
+          "delta_to_create_ms": 401
+        },
+        {
+          "packet": 39693,
+          "elapsed_ms": 1276777,
+          "spell_id": 321175,
+          "delta_to_create_ms": 401
+        },
+        {
+          "packet": 39695,
+          "elapsed_ms": 1276777,
+          "spell_id": 321176,
+          "delta_to_create_ms": 401
+        },
+        {
+          "packet": 39699,
+          "elapsed_ms": 1276777,
+          "spell_id": 321174,
+          "delta_to_create_ms": 401
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 39706,
+        "elapsed_ms": 1277179,
+        "aura_count": 1,
+        "auras": [
+          {
+            "packet": 39706,
+            "elapsed_ms": 1277179,
+            "spell_id": 59224
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 40788,
+      "create_elapsed_ms": 1320566,
+      "preceding_spell_go": [
+        {
+          "packet": 40779,
+          "elapsed_ms": 1320566,
+          "spell_id": 325749,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 40781,
+          "elapsed_ms": 1320566,
+          "spell_id": 321175,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 40783,
+          "elapsed_ms": 1320566,
+          "spell_id": 321176,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 40787,
+          "elapsed_ms": 1320566,
+          "spell_id": 321174,
+          "delta_to_create_ms": 0
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 40793,
+        "elapsed_ms": 1320566,
+        "aura_count": 2,
+        "auras": [
+          {
+            "packet": 40793,
+            "elapsed_ms": 1320566,
+            "spell_id": 59224
+          },
+          {
+            "packet": 40793,
+            "elapsed_ms": 1320566,
+            "spell_id": 321177
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 41227,
+      "create_elapsed_ms": 1353024,
+      "preceding_spell_go": [
+        {
+          "packet": 41217,
+          "elapsed_ms": 1352580,
+          "spell_id": 325749,
+          "delta_to_create_ms": 444
+        },
+        {
+          "packet": 41219,
+          "elapsed_ms": 1352580,
+          "spell_id": 321175,
+          "delta_to_create_ms": 444
+        },
+        {
+          "packet": 41221,
+          "elapsed_ms": 1352580,
+          "spell_id": 321176,
+          "delta_to_create_ms": 444
+        },
+        {
+          "packet": 41225,
+          "elapsed_ms": 1352580,
+          "spell_id": 321174,
+          "delta_to_create_ms": 444
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 41229,
+        "elapsed_ms": 1353024,
+        "aura_count": 1,
+        "auras": [
+          {
+            "packet": 41229,
+            "elapsed_ms": 1353024,
+            "spell_id": 59224
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 43434,
+      "create_elapsed_ms": 1471659,
+      "preceding_spell_go": [
+        {
+          "packet": 43420,
+          "elapsed_ms": 1471659,
+          "spell_id": 325749,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 43422,
+          "elapsed_ms": 1471659,
+          "spell_id": 321175,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 43424,
+          "elapsed_ms": 1471659,
+          "spell_id": 321176,
+          "delta_to_create_ms": 0
+        },
+        {
+          "packet": 43428,
+          "elapsed_ms": 1471659,
+          "spell_id": 321174,
+          "delta_to_create_ms": 0
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 43439,
+        "elapsed_ms": 1471659,
+        "aura_count": 2,
+        "auras": [
+          {
+            "packet": 43439,
+            "elapsed_ms": 1471659,
+            "spell_id": 59224
+          },
+          {
+            "packet": 43439,
+            "elapsed_ms": 1471659,
+            "spell_id": 321177
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 45117,
+      "create_elapsed_ms": 1548149,
+      "preceding_spell_go": [
+        {
+          "packet": 45106,
+          "elapsed_ms": 1547747,
+          "spell_id": 325749,
+          "delta_to_create_ms": 402
+        },
+        {
+          "packet": 45108,
+          "elapsed_ms": 1547747,
+          "spell_id": 321175,
+          "delta_to_create_ms": 402
+        },
+        {
+          "packet": 45110,
+          "elapsed_ms": 1547747,
+          "spell_id": 321176,
+          "delta_to_create_ms": 402
+        },
+        {
+          "packet": 45114,
+          "elapsed_ms": 1547747,
+          "spell_id": 321174,
+          "delta_to_create_ms": 402
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 45119,
+        "elapsed_ms": 1548149,
+        "aura_count": 1,
+        "auras": [
+          {
+            "packet": 45119,
+            "elapsed_ms": 1548149,
+            "spell_id": 59224
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    },
+    {
+      "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "create_packet": 46383,
+      "create_elapsed_ms": 1591564,
+      "preceding_spell_go": [
+        {
+          "packet": 46369,
+          "elapsed_ms": 1591215,
+          "spell_id": 325749,
+          "delta_to_create_ms": 349
+        },
+        {
+          "packet": 46371,
+          "elapsed_ms": 1591215,
+          "spell_id": 321175,
+          "delta_to_create_ms": 349
+        },
+        {
+          "packet": 46373,
+          "elapsed_ms": 1591215,
+          "spell_id": 321176,
+          "delta_to_create_ms": 349
+        },
+        {
+          "packet": 46377,
+          "elapsed_ms": 1591215,
+          "spell_id": 321174,
+          "delta_to_create_ms": 349
+        }
+      ],
+      "first_full_aura_snapshot": {
+        "packet": 46385,
+        "elapsed_ms": 1591565,
+        "aura_count": 1,
+        "auras": [
+          {
+            "packet": 46385,
+            "elapsed_ms": 1591565,
+            "spell_id": 59224
+          }
+        ]
+      },
+      "observed_slot_update_spell_ids": [
+        59224,
+        321177
+      ]
+    }
+  ],
+  "facts": {
+    "trap_instances": 7,
+    "practice_instances": 4,
+    "guid_entry_trap": 164990,
+    "viewer_object_entry_trap": 167375,
+    "display_id": 707,
+    "native_display_id": 707,
+    "family": 0,
+    "trap_health": 377,
+    "trap_faction": 35,
+    "practice_health": 141482,
+    "practice_faction": 7,
+    "common_initial_aura_spell": 59224,
+    "only_other_observed_aura_spell": 321177,
+    "frozen_already_in_first_snapshot_instances": 2
+  },
+  "native_mechanism": {
+    "entry_view": "UF::ObjectData::EntryIDTag returns TempSummon::GetCreatureIdVisibleToSummoner for the summoner receiver; real creature/GUID entry remains independent.",
+    "display_view": "UF::UnitData::DisplayIDTag can return GetDisplayIdVisibleToSummoner for the summoner receiver. This viewer override alone does not set NativeDisplayID.",
+    "initialization": "TempSummon::InitStats initializes both viewer overrides from per-entry creature_summoned_data for a player summoner; the current fields are private and have no public setters.",
+    "native_display": "Unit::SetDisplayId(display,true) also stores the native display, suitable for the observed707/707 pair when applied only to the personal summon.",
+    "race_selection": "The visible entry167375 is present in the first CREATE, before the first observed aura snapshot. The captured spell sequence alone does not establish which server script or metadata selects it.",
+    "safe_scope": "An explicit validated viewer-appearance setter plus per-race template model selection can preserve real entry164990, AI, owner lookup, health377 and faction35. Replacing the whole creature template with practice167375 would import unrelated stats/faction."
+  },
+  "validation": {
+    "update_object_envelopes_fully_consumed": 11,
+    "all_create_payload_hashes_match_index": true,
+    "all_prefixes_crosschecked_existing_emote_decoder": true,
+    "appearance_fields": "Reference field semantics in the bounded runtime-compatible CREATE prefix; no new full UnitData runtime proof is claimed.",
+    "opaque_suffixes_preserved": true,
+    "shared_index_writes": false,
+    "docker_used": false,
+    "other_race_direct_evidence": "Not established by this audit."
+  },
+  "references": {
+    "trinitycore_commit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "files": [
+      "src/server/game/Entities/Object/Updates/UpdateFields.cpp",
+      "src/server/game/Entities/Object/Updates/ViewerDependentValues.h",
+      "src/server/game/Entities/Creature/TemporarySummon.cpp",
+      "src/server/game/Entities/Creature/TemporarySummon.h",
+      "src/server/game/Entities/Unit/Unit.h"
+    ]
+  }
+}

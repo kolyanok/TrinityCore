@@ -1,0 +1,5 @@
+Strictouterrestriction follows the currentmarkedQuestPOI as requested. One recordedRetailcast completed59356 outside thatpolygon; the exactRetailserverboundary is not proven.
+The existing22yardcamp exclusion remains an explicitfittedpolicy.
+Dwarfappearance is directlyobserved in7trapCREATErecords. Other6race variants reuse the existingstartermapping.
+The newcoreAPI changes summoner-view identity/model; theprivateAI applies nativeDisplay separately. Real164990AI,health,faction,andcredit are retained.
+Latestclientretest is pending; localfullLinuxbuild and upstreamCI are recorded separately.

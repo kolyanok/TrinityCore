@@ -1,0 +1,39 @@
+{
+  "source_sha256": {
+    "src/server/scripts/ExilesReach/zone_exiles_reach.cpp": "c6fd5f3e03eb86ce8e5cd04867300b25a61f0e41180d4ec32753f83a529fd863",
+    "src/server/game/Entities/Creature/TemporarySummon.h": "79e2ddf430027e47821621111c164c5ee873c32eac5e8b58b390008228c93afb",
+    "src/server/game/Entities/Creature/TemporarySummon.cpp": "fb6e5d001ed17eac607e62b1997c9e1241787787a5b459c4982be9d7ccce37e2"
+  },
+  "native_syntax": [
+    {
+      "passed": true,
+      "path": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+      "source_sha256": "c6fd5f3e03eb86ce8e5cd04867300b25a61f0e41180d4ec32753f83a529fd863",
+      "scope": "Whole-source syntax-only C++23 Werror withoutPCH, genuine staged repository headers"
+    },
+    {
+      "passed": true,
+      "path": "src/server/game/Entities/Creature/TemporarySummon.cpp",
+      "source_sha256": "fb6e5d001ed17eac607e62b1997c9e1241787787a5b459c4982be9d7ccce37e2",
+      "scope": "Whole-source syntax-only C++23 Werror withoutPCH, genuine staged repository headers"
+    }
+  ],
+  "racial_checks": 170,
+  "polygon_checks": 67,
+  "client_retest_performed": false,
+  "local_full_linux_build": "in progress",
+  "current_upstream_ci": "pending",
+  "runtime_source_sha256": "000d3110e3bba203eff4e0f4d454c65841e17f7886caecbfae5909b1b5098788",
+  "live_quest_poi_exact_match": true,
+  "source_only_update": true,
+  "sql_migrations": [],
+  "mechanism": {
+    "owner_wire_entry": "Sharedrace selector plus nativeTempSummon viewer-entry/display fields",
+    "real_hunt_entry": 164990,
+    "dwarf_visible_entry": 167375,
+    "dwarf_display_and_native_display": 707,
+    "server_role_stats_ai_and_credit": "unchanged",
+    "first_create": "Configure inInitializeAI beforevisibility CREATE; IsSummonedBy validates/fallsback",
+    "view_api": "New setter changes onlyvisibleentry/display andforcesfieldnotification; privateAI separatelyupdatesdisplay/native"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "quest_id": 59356,
+  "objective_index": 0,
+  "quest_objective_id": 396417,
+  "quest_object_id": 164990,
+  "map_id": 2175,
+  "ui_map_id": 1409,
+  "flags": 2,
+  "points": [
+    [
+      248,
+      -2337,
+      0
+    ],
+    [
+      274,
+      -2334,
+      0
+    ],
+    [
+      274,
+      -2303,
+      0
+    ],
+    [
+      274,
+      -2283,
+      0
+    ],
+    [
+      253,
+      -2251,
+      0
+    ],
+    [
+      224,
+      -2223,
+      0
+    ],
+    [
+      204,
+      -2226,
+      0
+    ],
+    [
+      170,
+      -2237,
+      0
+    ],
+    [
+      159,
+      -2260,
+      0
+    ],
+    [
+      159,
+      -2280,
+      0
+    ],
+    [
+      173,
+      -2303,
+      0
+    ],
+    [
+      227,
+      -2334,
+      0
+    ]
+  ],
+  "source_packets": [
+    {
+      "capture_id": 91,
+      "packet": 14375,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 39029,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 40366,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 41095,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 41934,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 44424,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    },
+    {
+      "capture_id": 93,
+      "packet": 46192,
+      "payload_sha256": "f9daa9d40c7856a05062fc5948f40af2bf5e352a4d9850c4b52bc3aca71e4524"
+    }
+  ],
+  "wire_reference": "TC QueryPackets.cpp QuestPOIData serialization; WPP V9_0_1 QuestPOIQueryResponse; full consumption of25boundedframes.",
+  "live_geometry_matches": true,
+  "implementation": "Read the same currentQuestPOIData objectivepolygon that is served to the client; no frozen outerradius",
+  "policy": "Closedpolygonedges andvertices are allowed. Outside points and missing/ambiguous/degenerate geometry reject and immediatelyrefund321164; camp13706restriction remains.",
+  "counterexample": {
+    "capture_id": 93,
+    "cast_packet": 39644,
+    "trap_create_packet": 39646,
+    "destination": [
+      160.6364288330078,
+      -2340.62841796875
+    ],
+    "credit_packet": 39889,
+    "quest_complete_packet": 39890,
+    "interpretation": "A recorded Retail success is outside the markedUIpolygon. StrictUIalignment is the requested serverpolicy; this is not proof that Retail enforces the exactPOIboundary."
+  }
+}

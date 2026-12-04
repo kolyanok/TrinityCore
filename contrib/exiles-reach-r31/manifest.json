@@ -1,0 +1,25 @@
+{
+  "files": [
+    {
+      "file": "limits.txt",
+      "sha256": "980644fc6639d8dd64edb5e9d8a59cd43c8968266b90ef4e91f5dc4a275a8adf",
+      "bytes": 596
+    },
+    {
+      "file": "quest-area.json",
+      "sha256": "b23afce54fd0877a9172d17131711402a964ec0ad62da9ebcee1f39caa1cdf2a",
+      "bytes": 2726
+    },
+    {
+      "file": "racial-appearance.json",
+      "sha256": "1a4e1f0aa668059d9bc862c0927f42f5fe3b46487a4916f32eb1cc30aaa7de2e",
+      "bytes": 22194
+    },
+    {
+      "file": "validation.json",
+      "sha256": "8f5d80405c8dab9be327eeac50f71b3a68f0095cad76a1e5810a64553686f1b9",
+      "bytes": 1902
+    }
+  ],
+  "privacy": "Explicit curated fields; no rawcaptures/playeridentities/privatepaths/clientassets/deploymentrecords"
+}
