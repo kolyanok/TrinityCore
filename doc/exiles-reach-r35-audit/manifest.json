@@ -1,0 +1,2062 @@
+{
+  "schema_version": 1,
+  "captured_build": 71263,
+  "review_base_commit": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "created_at": "2026-12-05T23:25:30.732968+03:00",
+  "scope": {
+    "captures": 19,
+    "packets": 393528,
+    "quest_capture_pairs": 97,
+    "source_file": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp"
+  },
+  "findings": {
+    "combat_speech": "152843 speaks Fresh meat after engage and before death; five additional variants are outside the old bound pools.",
+    "rescued_emotes": "Thirty exact-actor EMOTE/CHAT pairs establish eight line-group emotes; female Ralia self-reference is distinct.",
+    "fade": "One-second departure FadeObject directives:60 observations in15 locally handled entries. Public harpy routes mark15 segments; Lindie/stalker live in hunter PR.",
+    "lindie": "Reference capture94 starts first route4258ms after jump, supersedes after1213ms; final path4333ms and fade1000ms. Capture88 has a different2026ms retarget interval; no universal-timer claim.",
+    "hunter": "Teaching intervals7321/7298ms;7300ms is a nominal capture-based setting, not a measured voice duration or all-locale claim.",
+    "gender_gossip": "Prepare native menu then resolve only ruRU/menu24886/order2 using player native gender; preserve all fields and other locales.",
+    "locales": "Eight missing ruRU quest strings and gender-sensitive gossip;59949 log names Breka although its current and captured turn-in creature167212 is Thrall."
+  },
+  "native_text_inputs": {
+    "expected": {
+      "harpy_rows": [
+        {
+          "CreatureID": 152843,
+          "GroupID": 0,
+          "ID": 0,
+          "BroadcastTextId": 176094
+        },
+        {
+          "CreatureID": 152571,
+          "GroupID": 1,
+          "ID": 1,
+          "BroadcastTextId": 176100
+        },
+        {
+          "CreatureID": 152843,
+          "GroupID": 1,
+          "ID": 2,
+          "BroadcastTextId": 176098
+        },
+        {
+          "CreatureID": 155192,
+          "GroupID": 0,
+          "ID": 1,
+          "BroadcastTextId": 176090
+        },
+        {
+          "CreatureID": 155192,
+          "GroupID": 0,
+          "ID": 2,
+          "BroadcastTextId": 176091
+        },
+        {
+          "CreatureID": 155192,
+          "GroupID": 0,
+          "ID": 3,
+          "BroadcastTextId": 176089
+        }
+      ],
+      "pit_emotes": [
+        {
+          "CreatureID": 160964,
+          "GroupID": 1,
+          "ID": 0,
+          "Emote": 4
+        },
+        {
+          "CreatureID": 160964,
+          "GroupID": 2,
+          "ID": 0,
+          "Emote": 66
+        },
+        {
+          "CreatureID": 160964,
+          "GroupID": 3,
+          "ID": 0,
+          "Emote": 3
+        },
+        {
+          "CreatureID": 160964,
+          "GroupID": 4,
+          "ID": 0,
+          "Emote": 5
+        },
+        {
+          "CreatureID": 167244,
+          "GroupID": 1,
+          "ID": 0,
+          "Emote": 4
+        },
+        {
+          "CreatureID": 167244,
+          "GroupID": 2,
+          "ID": 0,
+          "Emote": 4
+        },
+        {
+          "CreatureID": 167244,
+          "GroupID": 3,
+          "ID": 0,
+          "Emote": 4
+        },
+        {
+          "CreatureID": 167244,
+          "GroupID": 4,
+          "ID": 0,
+          "Emote": 4
+        }
+      ],
+      "quest_locales": [
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 55764,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Теперь наш лагерь какое-то время в безопасности. Нам нужно поторопиться и остановить огров, что бы они там ни задумали.",
+          "evidence": [
+            {
+              "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+              "capture_id": 86,
+              "packet_number": 15622,
+              "elapsed_ms": 352157,
+              "record_offset": 2256365,
+              "payload_sha256": "de6f1672428876d5cd6777de35aef53a0e1fe19d7cb32ed1c365e4d71e29814c",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 9960,
+              "elapsed_ms": 41282,
+              "record_offset": 823191,
+              "payload_sha256": "f0b34b5acf53714a888f2265244d5ef3f43220193d32788e8daac5acc2ae0edd",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 35570,
+              "elapsed_ms": 1115544,
+              "record_offset": 6479208,
+              "payload_sha256": "f0b34b5acf53714a888f2265244d5ef3f43220193d32788e8daac5acc2ae0edd",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 58856,
+              "elapsed_ms": 1528651,
+              "record_offset": 10314064,
+              "payload_sha256": "1bc38018b6b9a8a347857ace174aef510283bfe30c63a90e8f5d2912c719ed8b",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 55881,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Я чувствую, как слабеет темная магия. Думаю, на какое-то время мы в безопасности.",
+          "evidence": [
+            {
+              "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+              "capture_id": 86,
+              "packet_number": 15406,
+              "elapsed_ms": 348748,
+              "record_offset": 2098359,
+              "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+              "capture_id": 87,
+              "packet_number": 9966,
+              "elapsed_ms": 33066,
+              "record_offset": 991003,
+              "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 9637,
+              "elapsed_ms": 35850,
+              "record_offset": 791578,
+              "payload_sha256": "b0aa8b1383629bc09f54f5eaa42ccf76717484f75f75d66417f8e2135feaa1cf",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 25991,
+              "elapsed_ms": 675064,
+              "record_offset": 4342647,
+              "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 28181,
+              "elapsed_ms": 751885,
+              "record_offset": 4750453,
+              "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 35177,
+              "elapsed_ms": 1110327,
+              "record_offset": 6439490,
+              "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 58355,
+              "elapsed_ms": 1523655,
+              "record_offset": 10135564,
+              "payload_sha256": "4cad1c55586a52867bbf77473eaf51d838186b03018e7c56ebced44b265f7206",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 55882,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Хорошо, что ты $gспас:спасла; Мереди. И жизнь ей $gсохранил:сохранила;, и у огров жертву $gотобрал:отобрала;.\r\n\r\nМы с ней разработаем план действий.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 11190,
+              "elapsed_ms": 105930,
+              "record_offset": 1156720,
+              "payload_sha256": "8a54d402dd030537fc4422102a12c1a7f1eff24a106c7bb62b166dc10074d032",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 37007,
+              "elapsed_ms": 1165835,
+              "record_offset": 6961309,
+              "payload_sha256": "8a54d402dd030537fc4422102a12c1a7f1eff24a106c7bb62b166dc10074d032",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 59938,
+              "elapsed_ms": 1582548,
+              "record_offset": 10506822,
+              "payload_sha256": "fa1a9bbfb21e16b7a430e625a097a4207724e3cb0a7e7a0b67c63efb7be96090",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 59355,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Из этих компонентов несложно сделать ловушку. \r\n\r\nБыть $gохотником:охотницей; – это еще и умение сделать что угодно из подручного материала.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 13811,
+              "elapsed_ms": 227832,
+              "record_offset": 1799472,
+              "payload_sha256": "37c09ae50d5b0aef36bff157b6c9f817e5c344d2c6de2bcfddd631589a2e5c18",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 38742,
+              "elapsed_ms": 1242775,
+              "record_offset": 7387905,
+              "payload_sha256": "37c09ae50d5b0aef36bff157b6c9f817e5c344d2c6de2bcfddd631589a2e5c18",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 61270,
+              "elapsed_ms": 1638395,
+              "record_offset": 10888939,
+              "payload_sha256": "190f29169df96d14cd262e45665f731103486be35033ec9d0cd9d53b40612389",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 59356,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Спасибо за помощь, $n. Я поделюсь с тобой еще одним умением – призывать другого питомца.\r\n\r\nНа этом острове полно диких зверей. Поищи тех, которых сумеешь приручить.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 15814,
+              "elapsed_ms": 328347,
+              "record_offset": 2393058,
+              "payload_sha256": "019e9f2bc99dacef276440fe4a7088b2db5527aa35acc9ca5c22938faffed9fd",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 47576,
+              "elapsed_ms": 1651935,
+              "record_offset": 9409326,
+              "payload_sha256": "019e9f2bc99dacef276440fe4a7088b2db5527aa35acc9ca5c22938faffed9fd",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 62851,
+              "elapsed_ms": 1693947,
+              "record_offset": 11218097,
+              "payload_sha256": "3d81a2913a939c4d1365381946a054fd6e1c012aa7eb3eda36cbcc94f5b47fd9",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_offer_reward_locale",
+          "key": {
+            "ID": 60168,
+            "locale": "ruRU"
+          },
+          "field": "RewardText",
+          "text": "Великолепно, $n. Тебе больше не нужен учитель.\r\n\r\nПриручай столько диких животных, сколько захочешь. Только остерегайся огров, которые жаждут убить нас.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 18205,
+              "elapsed_ms": 429806,
+              "record_offset": 2923350,
+              "payload_sha256": "679742f470f5244c25e809edd5af7589223d0b276d1c3adc1748744909134214",
+              "build": 71263,
+              "event_type": "QUEST_REWARD_OFFER",
+              "field": "RewardText"
+            }
+          ]
+        },
+        {
+          "table": "quest_request_items_locale",
+          "key": {
+            "ID": 59355,
+            "locale": "ruRU"
+          },
+          "field": "CompletionText",
+          "text": "Ты $gпринес:принесла; компоненты? Частица льда у Мереди, еще две детали где-то поблизости.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 13753,
+              "elapsed_ms": 225808,
+              "record_offset": 1793164,
+              "payload_sha256": "8d2c90427d2e820be2ecccd37d5201ba7cf628a72e7a845819ee72e85ac96ea7",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 38458,
+              "elapsed_ms": 1227557,
+              "record_offset": 7339919,
+              "payload_sha256": "5c155c838cb2ab08ecf21a5dfbd48cb15ca0971f6a83884850b923f376ff33e8",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 38692,
+              "elapsed_ms": 1240027,
+              "record_offset": 7383359,
+              "payload_sha256": "8d2c90427d2e820be2ecccd37d5201ba7cf628a72e7a845819ee72e85ac96ea7",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            },
+            {
+              "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+              "capture_id": 94,
+              "packet_number": 61254,
+              "elapsed_ms": 1636797,
+              "record_offset": 10887611,
+              "payload_sha256": "da36b5b5f8315af23e196523884289fde9103265f65a7d11229db09ba1a820a2",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            }
+          ]
+        },
+        {
+          "table": "quest_request_items_locale",
+          "key": {
+            "ID": 60168,
+            "locale": "ruRU"
+          },
+          "field": "CompletionText",
+          "text": "Отпусти своего питомца, прежде чем мы начнем. А если он ранен, примени \"Воскрешение питомца\", чтобы поставить его на ноги.",
+          "evidence": [
+            {
+              "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+              "capture_id": 91,
+              "packet_number": 17627,
+              "elapsed_ms": 407006,
+              "record_offset": 2737388,
+              "payload_sha256": "6d53a30836271f3b80797fa2c42a06189838623b46e21629fc572734a12e5a9f",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            },
+            {
+              "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+              "capture_id": 93,
+              "packet_number": 51521,
+              "elapsed_ms": 1831799,
+              "record_offset": 10668497,
+              "payload_sha256": "6081d879c6560acea68f2b81b2cf730ff5d97cf086a2d8b5e8b02440d6ba6c46",
+              "build": 71263,
+              "event_type": "QUEST_REQUEST_ITEMS",
+              "field": "CompletionText"
+            }
+          ]
+        }
+      ]
+    },
+    "female_variant": {
+      "group": 5,
+      "entry": 160964,
+      "selector": "NPC me->GetGender()==GENDER_FEMALE; never observing player sex",
+      "native_exact_BroadcastText_pair_found": false,
+      "base_and_other_locales": "Clone Group2 verbatim; no invented enUS capture claim",
+      "ruRU": "Я думала, что мне конец! Пожалуйста, спаси Ралию Мечтательницу. Она внизу."
+    },
+    "english_request_proposal": {
+      "ID": 60168,
+      "CompletionText": "Dismiss your pet before we begin. If your pet is injured, use Revive Pet to get it back on its feet.",
+      "basis": "Semantic translation of Retail ruRU request60168; no enUS capture in corpus"
+    },
+    "gender_gossip": {
+      "text": "Я $gготов:готова; приручить питомца. Зови его!",
+      "basis": "Both rendered forms observed. Root composes a native server helper that resolves this exact template using the observing player gender before packet send; no client conditional-token assumption."
+    },
+    "policies": [
+      "Existing creature_text probability weights and all callback trigger chances are preserved by SQL.",
+      "New combat alternatives receive weight100, matching existing ordinary-harpy weights. Equal choice is an explicit implementation policy, not measured Retail odds.",
+      "New GroupID/ID allocation is explicit and guarded. An occupied foreign key/BroadcastText binding is preserved rather than replaced."
+    ]
+  },
+  "packet_references": {
+    "boltcaller-aggro-current-proof.json": [
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54356,
+        "payload_sha256": "582ab69ad61b491b21dff3b42c9ea1f6a16eb66f58bd3ade173144a7f0f28e9b",
+        "elapsed_ms": 1385230,
+        "entry_id": 152843,
+        "event_type": "OBJECT_CREATE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54436,
+        "payload_sha256": "89caa563d73ab91911f7831a88e05c22bfbd8b1b321b8de0803650a733f299d8",
+        "elapsed_ms": 1390150,
+        "event_type": "AI_REACTION"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54438,
+        "payload_sha256": "26f24da623aad8f04c61fd22b452ee507160e95c0ca48430010e4682f7abbb8b",
+        "elapsed_ms": 1390150,
+        "event_type": "HIGHEST_THREAT_UPDATE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54439,
+        "payload_sha256": "deb390a5182603b4d75be1ee55d1ca6889bdfa46cdae31d4a8e6242533c9f2ee",
+        "elapsed_ms": 1390150,
+        "event_type": "HIGHEST_THREAT_UPDATE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54440,
+        "payload_sha256": "8972dc5c77f87765a59682a65450a5ae5256bab91ffd2d9214d4bf4b0c56d686",
+        "elapsed_ms": 1390150,
+        "event_type": "THREAT_UPDATE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54446,
+        "payload_sha256": "7f8c1c6142035580b1949bd431f71e51370b078748e347ed2249d5fe827c0c75",
+        "elapsed_ms": 1390258,
+        "event_type": "NPC_TEXT"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54473,
+        "payload_sha256": "4ac4eafdeadf292106b21f0ddfc473e35c4796e8385cfd8a6f3839d2204550d0",
+        "elapsed_ms": 1391085,
+        "event_type": "PARTY_KILL_LOG"
+      }
+    ],
+    "combat-speech-pools-current-proof.json": [
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 19758,
+        "payload_sha256": "12e5dca8d0a716da8bba2e76bd42da716a97d91f866d45a361b0897368b5f62d",
+        "elapsed_ms": 390489,
+        "entry_id": 152571,
+        "event_type": "NPC_TEXT"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 54495,
+        "payload_sha256": "6005c743fe0380e855f7fd21a4aa3a4e944e0d98d921add5a646d45eb9414faa",
+        "elapsed_ms": 1391237,
+        "entry_id": 152843,
+        "event_type": "NPC_TEXT"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 28823,
+        "payload_sha256": "94c70433eb92eed21eb943ec1759b9be53da44f05ae9b56b1f6b1421c47de1f9",
+        "elapsed_ms": 776493,
+        "entry_id": 155192,
+        "event_type": "NPC_TEXT"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 24936,
+        "payload_sha256": "520393ff6ce003b69e846139c1cf9f0c23984f96a05b104564d5628b5fe764c2",
+        "elapsed_ms": 641585,
+        "entry_id": 155192,
+        "event_type": "NPC_TEXT"
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 12281,
+        "payload_sha256": "2a34e0037b38842574bd6b799056ac2873538ad74487d88f035537937fb53d7d",
+        "elapsed_ms": 170127,
+        "entry_id": 155192,
+        "event_type": "NPC_TEXT"
+      }
+    ],
+    "freed-member-oneshot-proof.json": [
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 11747,
+        "payload_sha256": "fcdfa6dbc1114db5b9521c69b7a47ac8b4d0a1538a4380d2f2af04ad174f6d4d",
+        "elapsed_ms": 81757
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 11750,
+        "payload_sha256": "0f5ff1067bf5e4c59000b81256dd3a2c56b628bbd12d74eeb2139039d8e772af",
+        "elapsed_ms": 81803
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 10967,
+        "payload_sha256": "50576bdccf6f1bdcdcbd0aa4ebdc3495a0cd21944d90a7f54b3de95adb4e65d4",
+        "elapsed_ms": 72675
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 10972,
+        "payload_sha256": "8ff5b13fd79eb700aeb857a2f08c5f7a797a5ef9e6f9938345cbee436fe6855b",
+        "elapsed_ms": 72849
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 1166,
+        "payload_sha256": "79361e5f4c15530f360e61093d4a2efdb87f51e414942da1703f9d5248c5490c",
+        "elapsed_ms": 34357
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 1168,
+        "payload_sha256": "da6ddbc77f82a98575edaed4b9404fab33b1fb901442862ee93d88b9db29aa37",
+        "elapsed_ms": 34444
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 10683,
+        "payload_sha256": "9deb8769c66ba6642b72971e5c6075985683f88123cd1ede9836396ff59eceb3",
+        "elapsed_ms": 67953
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 10694,
+        "payload_sha256": "f979416ebe6857e18ec1eeccd6930b35995e792270606c6863de7049fe29df55",
+        "elapsed_ms": 68103
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 42721,
+        "payload_sha256": "3ccd04dc712292004b8fc1ecbbf0e2aba5b95182b06bfc5be17dd06cd6641185",
+        "elapsed_ms": 857277
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 42726,
+        "payload_sha256": "31cd6eab0dc4cffa608196f1c625ef2b942d3c0a8e044670ebcf51503b7257d3",
+        "elapsed_ms": 857491
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 10369,
+        "payload_sha256": "752bb1a1dd487bda46b52e98690ea3a6a9e3647971690e281b90b03181d3f726",
+        "elapsed_ms": 52497
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 10378,
+        "payload_sha256": "0f829ad5502f4c3359076177039840384cbfc0c13195c094beaaf94ae9145847",
+        "elapsed_ms": 52708
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 45913,
+        "payload_sha256": "b0172b9ff818b1bd0c9fe26e049e1cdf5da54963c3523d999dbcb0e9e6606eee",
+        "elapsed_ms": 1031398
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 45917,
+        "payload_sha256": "8078de57938166d82ce131ddf59a1d3d7dae47b567c87c41c13dce2c6b531911",
+        "elapsed_ms": 1031560
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 13273,
+        "payload_sha256": "cf9ea0adc3cf32b274f8e221df8ad15f5035c588b54a3a09809a4e9f4ee723c1",
+        "elapsed_ms": 127801
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 13277,
+        "payload_sha256": "0b46b6185bc40fa380f0e25961749e9a0bae871c9dfc7a509c9a9c21cb579432",
+        "elapsed_ms": 127944
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 11426,
+        "payload_sha256": "53fcb46c5e875b15d88e1a0f251c36434527854b62dede3f7d4c49480b4f97de",
+        "elapsed_ms": 93883
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 11432,
+        "payload_sha256": "607bfb913c07a16402440299e485822f1ea6d381071c7968a6e001e57316ddeb",
+        "elapsed_ms": 93913
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 43722,
+        "payload_sha256": "aa063c378d61d8417821d52890f074ab534b78e7684d6ec5d49398f5cb7d044f",
+        "elapsed_ms": 908130
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 43725,
+        "payload_sha256": "47f79cd4e4f85897433c272d4c59a9adbda4bf513e45049aed7fade8ad95e978",
+        "elapsed_ms": 908347
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 14636,
+        "payload_sha256": "d00be5d6ec0d5895bfd680ff4d8dac60586b4a77192812f13804adb6c8baaf53",
+        "elapsed_ms": 159460
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 14639,
+        "payload_sha256": "2d12a50f00ce575aedf7a1741d589dd2aa17f8774714736cd5bc313665b2bf49",
+        "elapsed_ms": 159607
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 12830,
+        "payload_sha256": "7f5cd6cc7f592b8a9f2dac7b1c3544a46929e172651aacf717ab9d22c174fb0b",
+        "elapsed_ms": 136289
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 12834,
+        "payload_sha256": "76d3afb94ab0057a3684f2cc19dc95a0553de7de751bd5100e03916a58aca8cc",
+        "elapsed_ms": 136376
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 2511,
+        "payload_sha256": "aa21d306a8f74e61b783f1de46e93396e30002e589fdc68f919668d0da65b421",
+        "elapsed_ms": 74850
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 2514,
+        "payload_sha256": "acae4d2e7c87b971e9ef0aceb0610152c9681e5545894cf509f9e7595ffb2c09",
+        "elapsed_ms": 75002
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 12219,
+        "payload_sha256": "711a123b78f39853a7bd17b89c69147fefaf5c506a43ea4e6da3aee037aca4be",
+        "elapsed_ms": 113795
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 12222,
+        "payload_sha256": "885b15e66669ed9f331cb552c80d19a02dfac52483b6f11e916e4d7cd4fda85f",
+        "elapsed_ms": 113942
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 13181,
+        "payload_sha256": "bf10ed19fe3f803197c02daed49c2a48300b9847b33cc158c31952811ea24933",
+        "elapsed_ms": 130314
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 13183,
+        "payload_sha256": "1fff79911afb77e9d793357866eb032d62922784ac0bf6d9e639ee8cdcea44c4",
+        "elapsed_ms": 130413
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 46912,
+        "payload_sha256": "77fbec399a50268a1d68adf961f16159f441cad1e761945a650a118cdbef2ba0",
+        "elapsed_ms": 1062546
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 46924,
+        "payload_sha256": "4d6803fa57246846e0085f5ab60d15ba063e60562054fe3d98a87abc1f0a343f",
+        "elapsed_ms": 1062720
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 15356,
+        "payload_sha256": "078e325d2660062ca5bb528e1cb1477f6d0b6cf3f660f2db39c89dd33d8469ca",
+        "elapsed_ms": 191071
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 15360,
+        "payload_sha256": "294a02ed8856c488183eeb463c90017958c541dc6dc93b9720b1434286618d52",
+        "elapsed_ms": 191333
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 13874,
+        "payload_sha256": "d9ecc506ba6514b6c67125665ef23bbee817471466c1cb635f4858f87f92a02d",
+        "elapsed_ms": 180219
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 13879,
+        "payload_sha256": "9e05c75d5153442342b08a6b0f2b89a6bcdb255a3bf97337082facf4db7608e1",
+        "elapsed_ms": 180393
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 3091,
+        "payload_sha256": "a60e9bde9442a837e23875d1dddb1aa226ec1842254c20dc2da7ff347bbae09c",
+        "elapsed_ms": 95697
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 3096,
+        "payload_sha256": "1e7b9531e84f6d2f1944a133bdc0c63145bfab3689936a19771138fdac1d737e",
+        "elapsed_ms": 95853
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 12809,
+        "payload_sha256": "553d4b47ef71d446d14c84f0b87afccc3d2620c9834c2f4ec0880be2bb799bac",
+        "elapsed_ms": 141838
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 12812,
+        "payload_sha256": "a306ce3391f9f111289102313dc635938ff0d921555b7c480c0055105bc62553",
+        "elapsed_ms": 141920
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 13741,
+        "payload_sha256": "44374b225b49e6111a86b4665460409218cf1c864558f90df47f1a11423fb3bc",
+        "elapsed_ms": 152091
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 13743,
+        "payload_sha256": "3b308c60072be0344cd1eadcb8f880cee144250b1d6e1b3f886e800c7c7d2a48",
+        "elapsed_ms": 152332
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 47202,
+        "payload_sha256": "3406eb057ab6c9e61eb81bfd0585052f1e427f81a4662ce8b1f09e8b1062a365",
+        "elapsed_ms": 1079154
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 47210,
+        "payload_sha256": "a43429ab96bbb1b06b6835c59f1a483512b6a4aaeb0679e8802248da13dca675",
+        "elapsed_ms": 1079331
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 2483,
+        "payload_sha256": "51c78b287641d0108f59b8cb7e9b413520f5ba353ee2047dc4968682f9ac74be",
+        "elapsed_ms": 93906
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 2489,
+        "payload_sha256": "e38696a551f1772c490fad1e522d96628378be88e3709e07d75b3003487a596e",
+        "elapsed_ms": 93972
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 3509,
+        "payload_sha256": "6e0c5ea894aae8ea08a97368e3a2f092213e6d36c817fa3ea79b7bb9f4366d6a",
+        "elapsed_ms": 131236
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 3512,
+        "payload_sha256": "f4eed231a851d7689f8eec2e411cedd0860572e8cd9f72589964c89a43f84b26",
+        "elapsed_ms": 131373
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 3875,
+        "payload_sha256": "e7218f7db484bfb7ffa74afca044b2f4c0c87e09887d0f6d2ce7e706f6305af7",
+        "elapsed_ms": 150801
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 3878,
+        "payload_sha256": "bd81a54f849d727b86d047465f524b339cb681c8ca031737d6eb98e5aef80951",
+        "elapsed_ms": 150979
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 4487,
+        "payload_sha256": "d127e26f6f363ceaca201e3abab61426e626a5edc24222e62802441540c6cde0",
+        "elapsed_ms": 169127
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 4490,
+        "payload_sha256": "9c3a6a11f6a917a1d636503fb5a4c302cc302320f8f7ce236837857e61eeb717",
+        "elapsed_ms": 169328
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 12227,
+        "payload_sha256": "c7e06fc8aba347130863505f5b9c116e26d8c9e46bfc6e6ba76d6609271773ac",
+        "elapsed_ms": 110920
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 12232,
+        "payload_sha256": "ed550988fd721cabc83ed81b285a04cc474dbaef9acbc738d060c88da0255438",
+        "elapsed_ms": 111123
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 1743,
+        "payload_sha256": "6b0343bb8a0611d0c1f5cd22500130c61a2922eba37106123828ba232e5cd9d8",
+        "elapsed_ms": 54923
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 1746,
+        "payload_sha256": "d36d09ac78107360831de4525579beed9a73cf70e9610955a6d6fd748f2a7014",
+        "elapsed_ms": 55073
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 12249,
+        "payload_sha256": "bb633a7ca3b66d9d54da99a8b61141a1f1cbc9f4b3a77faa8ae0e430827cd6c8",
+        "elapsed_ms": 103888
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 12254,
+        "payload_sha256": "af2c4ca653680a6972cb8b0b09e7a7bb46f74a4a7b297106ce246981aee31469",
+        "elapsed_ms": 104090
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 46609,
+        "payload_sha256": "bd804aa27426a90e32a92f7663fc9a52d6b2c84c92a76ba1bb02985c5ce57efc",
+        "elapsed_ms": 1048691
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 46612,
+        "payload_sha256": "f4ced091e7b2dab42390b950b0782333d3efdbf5b618e53c3e3dcdcc47ad95fd",
+        "elapsed_ms": 1048878
+      }
+    ],
+    "quest59949-current-proof.json": [
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 8362,
+        "payload_sha256": "c8681cc6ca13609ad2330f0ec4b8ecc11c09664231a424dd1192a3af685a322c",
+        "elapsed_ms": 346537,
+        "entry_id": 167212,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 9627,
+        "payload_sha256": "6aba8aaf50f264f048218f882cb5708a08a760c2b878e0d7be25363d5925b63a",
+        "elapsed_ms": 32165,
+        "entry_id": 167212,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 1965,
+        "payload_sha256": "df6d19ef82491004474171bf076b48ba5a35341e7bc81488f99bf48b4c7fa93d",
+        "elapsed_ms": 71829,
+        "event_type": "QUEST_DETAILS"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 1975,
+        "payload_sha256": "ff93e15581fc90903845e53b0fb448f9904f145b0c47073cdbfc8aa7d8960508",
+        "elapsed_ms": 72117,
+        "event_type": "QUEST_QUERY"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 8362,
+        "payload_sha256": "c8681cc6ca13609ad2330f0ec4b8ecc11c09664231a424dd1192a3af685a322c",
+        "elapsed_ms": 346537,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 9627,
+        "payload_sha256": "6aba8aaf50f264f048218f882cb5708a08a760c2b878e0d7be25363d5925b63a",
+        "elapsed_ms": 32165,
+        "event_type": "QUEST_REWARD_OFFER"
+      }
+    ],
+    "current-confirmed-data-findings.json": [
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 15622,
+        "payload_sha256": "de6f1672428876d5cd6777de35aef53a0e1fe19d7cb32ed1c365e4d71e29814c",
+        "elapsed_ms": 352157,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 9960,
+        "payload_sha256": "f0b34b5acf53714a888f2265244d5ef3f43220193d32788e8daac5acc2ae0edd",
+        "elapsed_ms": 41282,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 35570,
+        "payload_sha256": "f0b34b5acf53714a888f2265244d5ef3f43220193d32788e8daac5acc2ae0edd",
+        "elapsed_ms": 1115544,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 58856,
+        "payload_sha256": "1bc38018b6b9a8a347857ace174aef510283bfe30c63a90e8f5d2912c719ed8b",
+        "elapsed_ms": 1528651,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 15406,
+        "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+        "elapsed_ms": 348748,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 9966,
+        "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+        "elapsed_ms": 33066,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 9637,
+        "payload_sha256": "b0aa8b1383629bc09f54f5eaa42ccf76717484f75f75d66417f8e2135feaa1cf",
+        "elapsed_ms": 35850,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 25991,
+        "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+        "elapsed_ms": 675064,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 28181,
+        "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+        "elapsed_ms": 751885,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 35177,
+        "payload_sha256": "87323e45272600d21c1178fb64554d2129492aa18d3816d8f79969887382e796",
+        "elapsed_ms": 1110327,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 58355,
+        "payload_sha256": "4cad1c55586a52867bbf77473eaf51d838186b03018e7c56ebced44b265f7206",
+        "elapsed_ms": 1523655,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 11190,
+        "payload_sha256": "8a54d402dd030537fc4422102a12c1a7f1eff24a106c7bb62b166dc10074d032",
+        "elapsed_ms": 105930,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 37007,
+        "payload_sha256": "8a54d402dd030537fc4422102a12c1a7f1eff24a106c7bb62b166dc10074d032",
+        "elapsed_ms": 1165835,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 59938,
+        "payload_sha256": "fa1a9bbfb21e16b7a430e625a097a4207724e3cb0a7e7a0b67c63efb7be96090",
+        "elapsed_ms": 1582548,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 13811,
+        "payload_sha256": "37c09ae50d5b0aef36bff157b6c9f817e5c344d2c6de2bcfddd631589a2e5c18",
+        "elapsed_ms": 227832,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 38742,
+        "payload_sha256": "37c09ae50d5b0aef36bff157b6c9f817e5c344d2c6de2bcfddd631589a2e5c18",
+        "elapsed_ms": 1242775,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 61270,
+        "payload_sha256": "190f29169df96d14cd262e45665f731103486be35033ec9d0cd9d53b40612389",
+        "elapsed_ms": 1638395,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 15814,
+        "payload_sha256": "019e9f2bc99dacef276440fe4a7088b2db5527aa35acc9ca5c22938faffed9fd",
+        "elapsed_ms": 328347,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 47576,
+        "payload_sha256": "019e9f2bc99dacef276440fe4a7088b2db5527aa35acc9ca5c22938faffed9fd",
+        "elapsed_ms": 1651935,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 62851,
+        "payload_sha256": "3d81a2913a939c4d1365381946a054fd6e1c012aa7eb3eda36cbcc94f5b47fd9",
+        "elapsed_ms": 1693947,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 18205,
+        "payload_sha256": "679742f470f5244c25e809edd5af7589223d0b276d1c3adc1748744909134214",
+        "elapsed_ms": 429806,
+        "event_type": "QUEST_REWARD_OFFER"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 13753,
+        "payload_sha256": "8d2c90427d2e820be2ecccd37d5201ba7cf628a72e7a845819ee72e85ac96ea7",
+        "elapsed_ms": 225808,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 38458,
+        "payload_sha256": "5c155c838cb2ab08ecf21a5dfbd48cb15ca0971f6a83884850b923f376ff33e8",
+        "elapsed_ms": 1227557,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 38692,
+        "payload_sha256": "8d2c90427d2e820be2ecccd37d5201ba7cf628a72e7a845819ee72e85ac96ea7",
+        "elapsed_ms": 1240027,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 61254,
+        "payload_sha256": "da36b5b5f8315af23e196523884289fde9103265f65a7d11229db09ba1a820a2",
+        "elapsed_ms": 1636797,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 17627,
+        "payload_sha256": "6d53a30836271f3b80797fa2c42a06189838623b46e21629fc572734a12e5a9f",
+        "elapsed_ms": 407006,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 51521,
+        "payload_sha256": "6081d879c6560acea68f2b81b2cf730ff5d97cf086a2d8b5e8b02440d6ba6c46",
+        "elapsed_ms": 1831799,
+        "event_type": "QUEST_REQUEST_ITEMS"
+      }
+    ],
+    "movement": [
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 10203,
+        "payload_sha256": "97efb3ea06c088f620a0faadbdd66844cd194521e36f9f6499abb0c6ab9f5a20",
+        "elapsed_ms": 68181,
+        "entry_id": 156833,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 10219,
+        "payload_sha256": "e0137afde33f77e671339132f87f89d6a3308f2c249027aefe0b6539fa5c12ce",
+        "elapsed_ms": 69424,
+        "entry_id": 156804,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 11291,
+        "payload_sha256": "37c7839cca57b3a53857ca51e1cd1f8960f5d2ea4d31cc031df365b6f351e0bb",
+        "elapsed_ms": 117022,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 11311,
+        "payload_sha256": "61c4723f2f60a98656cae2ee9b1b30fae70609cfdd3ba366a8a6a1b8660df529",
+        "elapsed_ms": 119459,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 17435,
+        "payload_sha256": "30c08046334fee38cb665c6605662d5a9676ec8040221c0663ae2ad479724812",
+        "elapsed_ms": 400067,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 17437,
+        "payload_sha256": "fea07b3d42a515794847e5476801f82a6e71a9534ac1a68caf2d9ae4d6842b88",
+        "elapsed_ms": 400067,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "76738036fe5dac4d86c3b6efc4a21fa99c494398ede7c772921d46eec4fc1f56",
+        "packet_number": 17445,
+        "payload_sha256": "c545e4dca446c2afaef14a5eaa057805dc7d4367851e722cc3e5b973ee12813a",
+        "elapsed_ms": 400880,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 12097,
+        "payload_sha256": "ad0bceba20ac59bf12ff38601585544cc7ec13fe5cb93bcaf227e8d0f850255a",
+        "elapsed_ms": 149432,
+        "entry_id": 167300,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 12231,
+        "payload_sha256": "d32a7300b1fd8d7ce66c6aa3178fc9633e50a7813a67d08bf45c472e605776a1",
+        "elapsed_ms": 156373,
+        "entry_id": 167291,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 12272,
+        "payload_sha256": "edd19f34279142cfdac512934458d1eb453c6aca47cdbc97107f1784128dfef3",
+        "elapsed_ms": 159617,
+        "entry_id": 167290,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 18837,
+        "payload_sha256": "8330952ed522a37795ce4501bfa99a62b4c157551930d13228ecfbf3a0c1afa8",
+        "elapsed_ms": 423764,
+        "entry_id": 167301,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 18865,
+        "payload_sha256": "0375dfa662c612012fa79f754e840f91eb7a6a37d04512f8eb4d465e350decdb",
+        "elapsed_ms": 424901,
+        "entry_id": 167298,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "b39c19f974c2d4cbe535dc3300a77e5401e0236884f8c8adae1fe2c512f2f9c3",
+        "packet_number": 18884,
+        "payload_sha256": "83c906f88864cb0d5b38dff4bb8d017de7bcf39f1e328c8192bf7a05f2778255",
+        "elapsed_ms": 426124,
+        "entry_id": 167300,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 10176,
+        "payload_sha256": "2fc63977a6c985495176fb45342c1d0c6c5a7c8880cedd2b86aefd4fb62f02c7",
+        "elapsed_ms": 67485,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 10252,
+        "payload_sha256": "a939185b05ff5e1428aeed41caf794e3240b470c136d651387624d7c891f9382",
+        "elapsed_ms": 69929,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 15101,
+        "payload_sha256": "8bd0f71ab91ebe0e13c1768e9a98a70ce82d287c59a4204d1316dfcf674d8305",
+        "elapsed_ms": 324327,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 15115,
+        "payload_sha256": "68be70af1c5bebd043a06597185b28b10c662317b9f0d7783481f184623c12a0",
+        "elapsed_ms": 325898,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "f7e62495ca13e74ff8785188edff365df94e6554c830f6913800e9efda9ccaae",
+        "packet_number": 15125,
+        "payload_sha256": "2f2402039b15c173e86efeddd44b93f3562e82ef728788246871c55261853f6b",
+        "elapsed_ms": 326691,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 10059,
+        "payload_sha256": "e59296b693a1ac113491a85e154a81d4f3fd2726d40f30588c453c03aa220f5a",
+        "elapsed_ms": 40603,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 10083,
+        "payload_sha256": "2c837f0f805f9d144b925b1a1bcead70e8dfdda2559b06423a9d7b2ba4d5c491",
+        "elapsed_ms": 43033,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 13058,
+        "payload_sha256": "8c5750079fa79e6568fca7d2fb4d3f0e886fad782b1f55df4374365110ed114c",
+        "elapsed_ms": 206611,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 13164,
+        "payload_sha256": "52f2ae845f0cd738907c0b4fa068faa438242042634b0cb50a20611f6a763cb4",
+        "elapsed_ms": 208225,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "02786100f3c027c8d30b42ae09efafee52419f1fb25d9a2c6703e2fd4c377aa2",
+        "packet_number": 13176,
+        "payload_sha256": "858ad165c323a6747fe2172257654c26c1378c597a3142b6d04fefff8e17433e",
+        "elapsed_ms": 209046,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32265,
+        "payload_sha256": "30dd3a023ad63518ddda85d7250b1fff92bcd6c46d5efebcbeb4f73e4229a368",
+        "elapsed_ms": 509914,
+        "entry_id": 154301,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 10521,
+        "payload_sha256": "19bbe22b8c606d850253a8bc96c603864cb0fe72ba8134475ac7f8e042ef5bac",
+        "elapsed_ms": 58379,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 10522,
+        "payload_sha256": "abb01fbc5e95492e4095f83513f8daa9e4e57dbed0f3becfdea81b33ed58250f",
+        "elapsed_ms": 58379,
+        "entry_id": 156882,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 10537,
+        "payload_sha256": "15cdadf8d4c56bebdcafb001f5b336fd59dc8c3e7551c64beaf6b3576ccdcaeb",
+        "elapsed_ms": 59183,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6607bf3419655f5e5e74f714c9be94bd67f73aa380a74ad30a95538efb953d45",
+        "packet_number": 15622,
+        "payload_sha256": "aae0524efae1098a6a21697fddf1fdd1f43a6000b8d1c2f9194b3c84470082f8",
+        "elapsed_ms": 314552,
+        "entry_id": 164990,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 19183,
+        "payload_sha256": "0e8a11d46c6a60c15cd72a42797e8bcc063d0b6e7fdbc4c18175ed1b55944163",
+        "elapsed_ms": 358233,
+        "entry_id": 156833,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 19193,
+        "payload_sha256": "7a8f7242170eef438f918e02214354a3c32506bbebd4d6bc02a4daff8926626e",
+        "elapsed_ms": 359488,
+        "entry_id": 156804,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 19767,
+        "payload_sha256": "a402009ac3cdb706eb98358321dadd70fe38c73ea5263ee6ff8f801ddb909771",
+        "elapsed_ms": 390893,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 19854,
+        "payload_sha256": "343148753646e881a93e63287096e7f6a17dcf111de89f0eefeeabb0427ba27b",
+        "elapsed_ms": 394470,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 26142,
+        "payload_sha256": "887209fdcc4864f00ebfb2b029d4302a2c02d271af35126cde3a5d5dbac29aab",
+        "elapsed_ms": 681892,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 26198,
+        "payload_sha256": "6902606f696e68f7323a8d076c997af76fb296d6d374bfc88f1b6c562eea1ebc",
+        "elapsed_ms": 685549,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 27870,
+        "payload_sha256": "08f65af28a5b1674bb28265c7ef56eaba998ddfdd70fa24feaf9d68cbaf93ca6",
+        "elapsed_ms": 733846,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 27871,
+        "payload_sha256": "02429c724ef9884e6aedaca57764aa2f0d1fdf04da783d6e753bdd8356e32983",
+        "elapsed_ms": 733846,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 27872,
+        "payload_sha256": "6604472eefafbf8187c2d2b6717a4aef7612e5ef95f164e9808f60de1f111d23",
+        "elapsed_ms": 733846,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 28341,
+        "payload_sha256": "85f3a7ecab6b25db17bdbb11aef7a1bed5ed8cdbe6c9f2d7d676bea99f9381cf",
+        "elapsed_ms": 759235,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 28414,
+        "payload_sha256": "b1a3d3c6e42a7206f224ba3cf47fb3dfb1ebb2bf45c5cd6abe63ff082caac2b2",
+        "elapsed_ms": 762442,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 34889,
+        "payload_sha256": "a765a18a1aa75f31b0f508d4e19c84487d6ce19238cd7c6e9dd3d1a3e11645fb",
+        "elapsed_ms": 1092425,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 34890,
+        "payload_sha256": "8cc33df7e230c7e3faee66704d69536c4779eb5df11e251692f6e22f832442d0",
+        "elapsed_ms": 1092425,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 34907,
+        "payload_sha256": "01a260e237016283e479779d96d7fcc9887730b6de2a52fbe3fbdc9e1440db8a",
+        "elapsed_ms": 1093630,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 35988,
+        "payload_sha256": "e0d3b1118bdd3258b6f038460c115409f1361194fce6774d8495f5598b7f721d",
+        "elapsed_ms": 1130926,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 36017,
+        "payload_sha256": "482097afb4635f79de586cadc3014d9b729f32c88736f9cd3ae98ed715ddb663",
+        "elapsed_ms": 1132133,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 36018,
+        "payload_sha256": "b9debfd8c0943d3143b8a947e83ef26358745aefe8dedcbbe3261d51a117aa56",
+        "elapsed_ms": 1132133,
+        "entry_id": 156882,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 40032,
+        "payload_sha256": "7f5e7ff67844e20d4dbedddfb67d63d52cbbc0e55ebc2d31a3d094764a4add90",
+        "elapsed_ms": 1295366,
+        "entry_id": 164990,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 41414,
+        "payload_sha256": "6ff958315565874c48511d53890b76b094008ee7a34033a2878f3971a722150e",
+        "elapsed_ms": 1369995,
+        "entry_id": 164990,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 43653,
+        "payload_sha256": "f0fed56bd2e8752a58edad9172b3246c58a9cf6ba7c226963f8d3008744e5657",
+        "elapsed_ms": 1481007,
+        "entry_id": 164990,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 45679,
+        "payload_sha256": "93c9889f3c17f45a00cc64fc3d349a771f1fd255406edbca0954941da7b4f6df",
+        "elapsed_ms": 1565172,
+        "entry_id": 164990,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35335,
+        "payload_sha256": "128b0ff5037584e55b646276c437ac85be704da845f6a1d48f912b7151a0fed1",
+        "elapsed_ms": 661113,
+        "entry_id": 154301,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 51416,
+        "payload_sha256": "480f5a18dce4ac5445edf93154c81f83b9ac131c375178d00bf46a5bf074df4e",
+        "elapsed_ms": 1267287,
+        "entry_id": 156833,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 51434,
+        "payload_sha256": "0a18624427a4ddf920c19cc7f614a75d85393e284f59039d0e0af7b3d7593574",
+        "elapsed_ms": 1268488,
+        "entry_id": 156804,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 52205,
+        "payload_sha256": "fbafb9791343ffc0b75c23b147882ddb7e031d68844d576ad54055747869aed4",
+        "elapsed_ms": 1298727,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 52218,
+        "payload_sha256": "075ef5a7f4175bc2bfd21e12f00a3cec9344f530720489974ec52832e3500be1",
+        "elapsed_ms": 1299946,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 57601,
+        "payload_sha256": "824bd585e7a228f9c5ecef5b1790c698baa9a238cb5a6b93f4d2019cb1248818",
+        "elapsed_ms": 1493665,
+        "entry_id": 155197,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 57659,
+        "payload_sha256": "fc77e5a21ef95e9be742723dba4f69d1aa3566c944dd98cb9ea95c1da2923bee",
+        "elapsed_ms": 1496367,
+        "entry_id": 153211,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 57660,
+        "payload_sha256": "7ddcffdca9c4b30a2be63eb4289ac8839a1549d1c00f78aa77b40e1bf9143855",
+        "elapsed_ms": 1496367,
+        "entry_id": 155199,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 59360,
+        "payload_sha256": "54dc43149abd1671992009dbee3b60a65baffe652b80083da8bab5add7513dc5",
+        "elapsed_ms": 1545121,
+        "entry_id": 156859,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 59361,
+        "payload_sha256": "dc9bc8722d9d99134d120df66ad16f61b83bfffb7b6cdc50093e18f67d99bfd2",
+        "elapsed_ms": 1545121,
+        "entry_id": 156860,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 59362,
+        "payload_sha256": "1b9f243441448e25f22b1e07a6bc72f6e18f32cfd7889a1a8d526ede98bf08af",
+        "elapsed_ms": 1545121,
+        "entry_id": 156882,
+        "sequence": 0
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32007,
+        "payload_sha256": "240875202cfbea50a769e0edae6d4e5974a22c2599fd95827256568e54ee7d98",
+        "elapsed_ms": 502318,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32058,
+        "payload_sha256": "2d71eefbff04b87ae8096c57b9774388591d2ffb28c48c77cdd2e71fbfafbd83",
+        "elapsed_ms": 502318,
+        "entry_id": 151091,
+        "sequence": 0,
+        "type": "QUEST_CREDIT"
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32059,
+        "payload_sha256": "8f3d95b79ed70f57e6fa475ddc5344fe1428f9766d1bf12dec610d137b7414b3",
+        "elapsed_ms": 502318,
+        "entry_id": null,
+        "sequence": 0,
+        "type": "QUEST_COMPLETE"
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32243,
+        "payload_sha256": "fde6f459697e6d281c7f93dcbad63c49f1639251420d45defb8dfe80b8fdc455",
+        "elapsed_ms": 507888,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32265,
+        "payload_sha256": "30dd3a023ad63518ddda85d7250b1fff92bcd6c46d5efebcbeb4f73e4229a368",
+        "elapsed_ms": 509914,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6fcdd48829cb4819a71436a5fdcb75d9fda3913e56c22d8e6ad55441649fa772",
+        "packet_number": 32856,
+        "payload_sha256": "95c597256a5f632480a9fa51ab349b63aa07ff8202b292ccc49161549a855977",
+        "elapsed_ms": 512759,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "OBJECT_REMOVE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35192,
+        "payload_sha256": "64d423a99c2ed47e8d33c4a0d5e709b874e0af1ecd066f1755b6532f9c31f318",
+        "elapsed_ms": 655642,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35197,
+        "payload_sha256": "3788b8fbad2e103581f73ddf5677b7c914c85744bc4030c1c2d2f8d61f212367",
+        "elapsed_ms": 655643,
+        "entry_id": 151091,
+        "sequence": 0,
+        "type": "QUEST_CREDIT"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35198,
+        "payload_sha256": "8f3d95b79ed70f57e6fa475ddc5344fe1428f9766d1bf12dec610d137b7414b3",
+        "elapsed_ms": 655643,
+        "entry_id": null,
+        "sequence": 0,
+        "type": "QUEST_COMPLETE"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35301,
+        "payload_sha256": "ed5e21068892bceeca3cf0b8ee00b7d96f22bf73dece0343dcb496170b0ddcd1",
+        "elapsed_ms": 659900,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35335,
+        "payload_sha256": "128b0ff5037584e55b646276c437ac85be704da845f6a1d48f912b7151a0fed1",
+        "elapsed_ms": 661113,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 35389,
+        "payload_sha256": "97d2c7ece1f2e612c43353f5f70813115c58ef199d43a7f683e7c86734ca8bdc",
+        "elapsed_ms": 664785,
+        "entry_id": 154301,
+        "sequence": 0,
+        "type": "OBJECT_REMOVE"
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 28380,
+        "payload_sha256": "0ff2df90e87c1d18c4ca8d9abec304831c9363399af52ffd73aa185f3ed062d7",
+        "elapsed_ms": 358452,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 28391,
+        "payload_sha256": "93bcb13f65258750d4b6bfaf930bcf61543c0f656d53e09a9641446564871628",
+        "elapsed_ms": 359265,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 28394,
+        "payload_sha256": "27e0d5727c1e03fae5336dc02e19d549529183802185378a0ab7249622470347",
+        "elapsed_ms": 359675,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+        "packet_number": 28399,
+        "payload_sha256": "753b7678959b9ecc25bb158dc71b4789c9cce2653df04bd87e92758f1af01187",
+        "elapsed_ms": 360153,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 6179,
+        "payload_sha256": "483a79587cd98afb1f80529bd1b946e351c03ba8f086088a900b56884a88d7c9",
+        "elapsed_ms": 245475,
+        "entry_id": 167254,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 6193,
+        "payload_sha256": "0808befd3acf2388035ffa0bdb802e40115e6c2c438eb4583723ee78880b011a",
+        "elapsed_ms": 246278,
+        "entry_id": 167254,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 6199,
+        "payload_sha256": "d3a48075056bb84e23c416f17a5373858037b134c434f480a7cefd80ca8e53ce",
+        "elapsed_ms": 246686,
+        "entry_id": 167254,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+        "packet_number": 6204,
+        "payload_sha256": "21c58d010b3f92c1fdee4b523e5d6f91d2b71f1f0dccbd0d1df1e4faa30e5deb",
+        "elapsed_ms": 247007,
+        "entry_id": 167254,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 16244,
+        "payload_sha256": "087c20219955a755db52e1438012f4e6d13dd7aa5f512a6784495c6413650af1",
+        "elapsed_ms": 262275,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 16274,
+        "payload_sha256": "ef72b8dc4e94db08d94271f301af2613640e75d6f1a4e607db88a7f55f49a9c7",
+        "elapsed_ms": 263166,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 16279,
+        "payload_sha256": "b773f0d583393774b54ea0469a3c7f7fb3441c6ba4a31fd4e62bd86605e1381b",
+        "elapsed_ms": 263411,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+        "packet_number": 16283,
+        "payload_sha256": "30cad4b8082f5cb4b9b26b67cd3675936be69597943c7f420655c602964a406c",
+        "elapsed_ms": 263884,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 4129,
+        "payload_sha256": "0e52758f07726dbfaddd59ef39a8b6d1cb144cce4d89ea547ec5c12cba152eb0",
+        "elapsed_ms": 140262,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 4138,
+        "payload_sha256": "d3959713f5508118e3ec4e642085a9b9b6b97743062ece4f5cbe2af13ce3b9f0",
+        "elapsed_ms": 140982,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 4146,
+        "payload_sha256": "e99cdc9e022c2c5df93a48b30ab046f9e43cae0a7384e1d8f08f392098baf17e",
+        "elapsed_ms": 141391,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+        "packet_number": 4151,
+        "payload_sha256": "3243116aa018fbe657203bfd8567276ff000913fa58ec40bf0a4e152bbde7514",
+        "elapsed_ms": 141839,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 16574,
+        "payload_sha256": "428298ba604a97dbb0cb11130b9da09ec0ad807310fcdb93a307e763e343cddb",
+        "elapsed_ms": 305941,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 16586,
+        "payload_sha256": "94ef42e7eb5812d7adc39de241b445fe1382856e8c06ff9ff623632285e55eda",
+        "elapsed_ms": 306717,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+        "packet_number": 16595,
+        "payload_sha256": "43fe7cc3b41c57d1ce7897a2301b348626f7cc48e7af7bf6afa5b49c7206ae76",
+        "elapsed_ms": 307519,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 15620,
+        "payload_sha256": "0b1e3b271bcdd02e466e3c5e45e3298ce41d12f9ba750e5659afb7b8d685c444",
+        "elapsed_ms": 216827,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 15630,
+        "payload_sha256": "2e9e2c3370870f50803fcbf1166e6b57d9f578d7785a3f8c54412dca3f743fde",
+        "elapsed_ms": 217542,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 15636,
+        "payload_sha256": "11fe775c7015bba200965cacd437646f3c6ee3bec2de28f4b956752d4483d916",
+        "elapsed_ms": 217970,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+        "packet_number": 15639,
+        "payload_sha256": "23e8008610a92b5989bd9cdf0069d55440673d5392b77d333450faf4c71afe1f",
+        "elapsed_ms": 218396,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 48553,
+        "payload_sha256": "07cdcc8b4deea7860fae2d1d9af4e2766d7185ca603a32ab714c348902bffa21",
+        "elapsed_ms": 1143989,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 48565,
+        "payload_sha256": "8a9a17d2d32394199173ae6849acff48f179f1c2e6920d2a3a70d5c2584cb620",
+        "elapsed_ms": 1144794,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 48574,
+        "payload_sha256": "839c7a42f4206540c10b4b2d081d8a12d1193fb6455f672f934af734ca69c13d",
+        "elapsed_ms": 1145173,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_PATH"
+      },
+      {
+        "capture_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+        "packet_number": 48580,
+        "payload_sha256": "20057e05ca254e96c199f9f87576ea7aac3bd07c37fe2eae603f327d0c03f9db",
+        "elapsed_ms": 1145558,
+        "entry_id": 156929,
+        "sequence": 0,
+        "type": "MOVEMENT_STOP"
+      }
+    ]
+  },
+  "implementation_split": "Public harpy update uses native SmartAI with guarded prerequisite and keeps configured caster/custom AIs. The integrated local image retains its existing private handler; both paths are checked separately.",
+  "excluded": [
+    "Unproven relog ambience issue",
+    "Druid final replan",
+    "Scene2341 target-content choice",
+    "Stable menu25563 pending path"
+  ],
+  "limits": [
+    "Raw PKT/client files and private paths are omitted.",
+    "New text weights and ordinary voice chances are implementation policy, not measured Retail probabilities.",
+    "No new in-client replay is claimed."
+  ]
+}
