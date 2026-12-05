@@ -1,0 +1,2061 @@
+{
+  "schema_version": 1,
+  "scope": "Hrun the Exiled entry 156900, retail 71263; selected spell observations in 19 canonical indexed captures, not a complete observation of every fight or server AI.",
+  "counts": [
+    {
+      "spell_id": 319294,
+      "type": "SPELL_GO",
+      "events": 4
+    },
+    {
+      "spell_id": 319294,
+      "type": "SPELL_START",
+      "events": 5
+    },
+    {
+      "spell_id": 319310,
+      "type": "AURA_SLOT_UPDATE",
+      "events": 2
+    },
+    {
+      "spell_id": 319310,
+      "type": "SPELL_GO",
+      "events": 2
+    },
+    {
+      "spell_id": 319310,
+      "type": "SPELL_START",
+      "events": 2
+    },
+    {
+      "spell_id": 322352,
+      "type": "AURA_SLOT_UPDATE",
+      "events": 9
+    },
+    {
+      "spell_id": 322352,
+      "type": "SPELL_GO",
+      "events": 9
+    },
+    {
+      "spell_id": 322352,
+      "type": "SPELL_START",
+      "events": 10
+    }
+  ],
+  "timing_observations": [
+    {
+      "capture_id": 77,
+      "hrun_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "first_incoming_spell_go": {
+        "packet_number": 13468,
+        "elapsed_ms": 135950,
+        "spell_id": 589
+      },
+      "observed_combat_markers": [],
+      "casts": [
+        {
+          "spell_id": 319294,
+          "packet_number": 13661,
+          "elapsed_ms": 141403,
+          "since_first_incoming_spell_go_ms": 5453,
+          "since_first_observed_attack_start_ms": null,
+          "since_first_observed_hrun_attack_start_ms": null
+        },
+        {
+          "spell_id": 322352,
+          "packet_number": 14116,
+          "elapsed_ms": 147140,
+          "since_first_incoming_spell_go_ms": 11190,
+          "since_first_observed_attack_start_ms": null,
+          "since_first_observed_hrun_attack_start_ms": null
+        }
+      ]
+    },
+    {
+      "capture_id": 77,
+      "hrun_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "first_incoming_spell_go": {
+        "packet_number": 16856,
+        "elapsed_ms": 251279,
+        "spell_id": 315585
+      },
+      "observed_combat_markers": [],
+      "casts": [
+        {
+          "spell_id": 319294,
+          "packet_number": 16944,
+          "elapsed_ms": 254282,
+          "since_first_incoming_spell_go_ms": 3003,
+          "since_first_observed_attack_start_ms": null,
+          "since_first_observed_hrun_attack_start_ms": null
+        },
+        {
+          "spell_id": 319310,
+          "packet_number": 17037,
+          "elapsed_ms": 257191,
+          "since_first_incoming_spell_go_ms": 5912,
+          "since_first_observed_attack_start_ms": null,
+          "since_first_observed_hrun_attack_start_ms": null
+        },
+        {
+          "spell_id": 322352,
+          "packet_number": 17057,
+          "elapsed_ms": 257582,
+          "since_first_incoming_spell_go_ms": 6303,
+          "since_first_observed_attack_start_ms": null,
+          "since_first_observed_hrun_attack_start_ms": null
+        }
+      ]
+    },
+    {
+      "capture_id": 81,
+      "hrun_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "first_incoming_spell_go": {
+        "packet_number": 14223,
+        "elapsed_ms": 194516,
+        "spell_id": 188389
+      },
+      "observed_combat_markers": [
+        {
+          "packet_number": 14226,
+          "elapsed_ms": 194516,
+          "type": "ATTACK_START",
+          "actor_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+          "target_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0"
+        },
+        {
+          "packet_number": 14325,
+          "elapsed_ms": 197347,
+          "type": "ATTACK_START",
+          "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+          "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0"
+        }
+      ],
+      "casts": [
+        {
+          "spell_id": 319294,
+          "packet_number": 14366,
+          "elapsed_ms": 198644,
+          "since_first_incoming_spell_go_ms": 4128,
+          "since_first_observed_attack_start_ms": 4128,
+          "since_first_observed_hrun_attack_start_ms": 1297
+        },
+        {
+          "spell_id": 319310,
+          "packet_number": 14494,
+          "elapsed_ms": 205873,
+          "since_first_incoming_spell_go_ms": 11357,
+          "since_first_observed_attack_start_ms": 11357,
+          "since_first_observed_hrun_attack_start_ms": 8526
+        }
+      ]
+    },
+    {
+      "capture_id": 93,
+      "hrun_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "first_incoming_spell_go": {
+        "packet_number": 15280,
+        "elapsed_ms": 206743,
+        "spell_id": 35395
+      },
+      "observed_combat_markers": [
+        {
+          "packet_number": 15255,
+          "elapsed_ms": 205913,
+          "type": "AI_REACTION",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": null
+        },
+        {
+          "packet_number": 15282,
+          "elapsed_ms": 206743,
+          "type": "ATTACK_START",
+          "actor_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+          "target_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec"
+        },
+        {
+          "packet_number": 15292,
+          "elapsed_ms": 207119,
+          "type": "ATTACK_START",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30"
+        },
+        {
+          "packet_number": 15368,
+          "elapsed_ms": 210969,
+          "type": "HIGHEST_THREAT_UPDATE",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30"
+        },
+        {
+          "packet_number": 15372,
+          "elapsed_ms": 210969,
+          "type": "HIGHEST_THREAT_UPDATE",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e"
+        },
+        {
+          "packet_number": 15408,
+          "elapsed_ms": 211905,
+          "type": "THREAT_UPDATE",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": null
+        },
+        {
+          "packet_number": 15442,
+          "elapsed_ms": 213156,
+          "type": "THREAT_UPDATE",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": null
+        },
+        {
+          "packet_number": 15477,
+          "elapsed_ms": 214333,
+          "type": "THREAT_UPDATE",
+          "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+          "target_key": null
+        },
+        {
+          "packet_number": 15493,
+          "elapsed_ms": 214734,
+          "type": "ATTACK_START",
+          "actor_key": "0b273e5b80794401747d492d9332d1b64c13b2d6d90c4a8c7d545da8003d4691",
+          "target_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec"
+        }
+      ],
+      "casts": [
+        {
+          "spell_id": 319294,
+          "packet_number": 15410,
+          "elapsed_ms": 211905,
+          "since_first_incoming_spell_go_ms": 5162,
+          "since_first_observed_attack_start_ms": 5162,
+          "since_first_observed_hrun_attack_start_ms": 4786
+        },
+        {
+          "spell_id": 322352,
+          "packet_number": 15501,
+          "elapsed_ms": 214931,
+          "since_first_incoming_spell_go_ms": 8188,
+          "since_first_observed_attack_start_ms": 8188,
+          "since_first_observed_hrun_attack_start_ms": 7812
+        }
+      ]
+    },
+    {
+      "capture_id": 94,
+      "hrun_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "first_incoming_spell_go": {
+        "packet_number": 46781,
+        "elapsed_ms": 1056541,
+        "spell_id": 116
+      },
+      "observed_combat_markers": [
+        {
+          "packet_number": 46810,
+          "elapsed_ms": 1057698,
+          "type": "AI_REACTION",
+          "actor_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+          "target_key": null
+        },
+        {
+          "packet_number": 47030,
+          "elapsed_ms": 1067441,
+          "type": "ATTACK_START",
+          "actor_key": "f2f5364327b30f3f719aa2ff0a7f508be285a883295890d1d0b8d0c3356be0d3",
+          "target_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f"
+        }
+      ],
+      "casts": [
+        {
+          "spell_id": 319294,
+          "packet_number": 46942,
+          "elapsed_ms": 1063881,
+          "since_first_incoming_spell_go_ms": 7340,
+          "since_first_observed_attack_start_ms": -3560,
+          "since_first_observed_hrun_attack_start_ms": null
+        },
+        {
+          "spell_id": 322352,
+          "packet_number": 46949,
+          "elapsed_ms": 1064137,
+          "since_first_incoming_spell_go_ms": 7596,
+          "since_first_observed_attack_start_ms": -3304,
+          "since_first_observed_hrun_attack_start_ms": null
+        }
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "claim": "Spirit Bolt 319294 is cast by 156900 toward player targets.",
+      "evidence": "5 SPELL_START messages across 5 Hrun keys in captures 77 (2), 81, 93, 94; cast_time_raw 1500 ms; 4 matching GO, observed START to GO 1420–1539 ms. In 94, Last Sacrifice begins 256 ms after Bolt START and no matching Bolt GO is observed.",
+      "confidence": "direct_packet_observation"
+    },
+    {
+      "claim": "Drain Spirit 319310 is cast by 156900 toward a player.",
+      "evidence": "Capture 77 #17037 START + #17038 GO at 257191 ms, aura #17041; capture 81 #14494 START + #14495 GO at 205873 ms, aura #14501. START cast_time_raw 0; targeted player aura duration 5000 ms.",
+      "confidence": "direct_packet_observation"
+    },
+    {
+      "claim": "Last Sacrifice 322352 can supersede regular ability activity.",
+      "evidence": "Capture 77 same Hrun: Drain GO 257191 to Sacrifice START 257582 = 391 ms; capture 94: Bolt START 1063881 to Sacrifice START 1064137 = 256 ms, with no matching Bolt GO observed. Nine Sacrifice GO messages hit Hrun itself; observed START cast time 4500 ms.",
+      "confidence": "direct_packet_observation; native channel status not established by packets alone"
+    },
+    {
+      "claim": "Faction scope is asymmetric.",
+      "evidence": "Direct Bolt/Drain observations occur in Alliance quest 55639 context in captures 77/81/93/94. Horde quest 59949 appears in 78/85; 78 contains Sacrifice START/GO, no direct Bolt/Drain observed there. Entry 156900 is shared; using the same abilities for Horde is extrapolation.",
+      "confidence": "direct_packet_observation and explicitly labeled extrapolation"
+    },
+    {
+      "claim": "Exact initial delays, repeat interval, target selection and health triggers are not established.",
+      "evidence": "Each observed Hrun key has at most one Bolt START and one Drain START. Combat markers/incoming SPELL_GO are not necessarily engagement/damage, and packet GO is not an explicit damage log. Unit health/current victim are not fully decoded. Do not infer ability absence from short fights or visibility gaps.",
+      "confidence": "limitation"
+    }
+  ],
+  "proposed_behavior": {
+    "confirmed_mechanics": [
+      "Use native 319294 with 1500 ms cast time, targeted at a player; use native 319310 so DB2 controls its cast/channel/aura effects.",
+      "Preserve the Last Sacrifice lethal-hit path and allow it to interrupt/supersede regular abilities."
+    ],
+    "implementation_policy_not_retail_proof": [
+      "Scheduling both abilities once per engagement is a conservative coverage policy; initial delays are approximate and cannot be advertised as recovered retail timers.",
+      "Do not add an unobserved repeat loop or claim direct proof for both factions. Cancel regular ability events when Last Sacrifice begins; retain existing Sacrifice/death/credit logic."
+    ],
+    "native_metadata_resolution": "See native-metadata.json: runtime 70961 DB2 confirms Drain is a 5 s channel with periodic leech; Bolt has 1500 ms native cast time and Sacrifice 4500 ms. This is separate supporting metadata, not exact 71263 table provenance.",
+    "unresolved": [
+      "Current victim versus random player selection and any health threshold for regular spells remain unproved.",
+      "Client cooldown metadata does not establish a server AI repeat policy."
+    ]
+  },
+  "captures": [
+    {
+      "id": 77,
+      "sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358",
+      "build": 71263,
+      "byte_size": 4315704,
+      "packet_count": 31912,
+      "raw_packet_count_verified": 31912,
+      "verified_raw_sha256": "6569af47d6cb1910a0fc7e840c3806560c91c6d9578f6e51a51d41c4d992e358"
+    },
+    {
+      "id": 78,
+      "sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa",
+      "build": 71263,
+      "byte_size": 2001284,
+      "packet_count": 8992,
+      "raw_packet_count_verified": 8992,
+      "verified_raw_sha256": "938326ebd6c28b7521ef26c9faa92a3db4bff712b98d68cb0f9b703b252f16aa"
+    },
+    {
+      "id": 79,
+      "sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265",
+      "build": 71263,
+      "byte_size": 3066364,
+      "packet_count": 18782,
+      "raw_packet_count_verified": 18782,
+      "verified_raw_sha256": "c61fcb3e56415a7426baab204a2ca887082bc86d8d6273fc759fdab9690f2265"
+    },
+    {
+      "id": 80,
+      "sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166",
+      "build": 71263,
+      "byte_size": 1282925,
+      "packet_count": 5620,
+      "raw_packet_count_verified": 5620,
+      "verified_raw_sha256": "74fca1529d350a1749f5b313b83fabd748cb9b928f9c9f4fef24d1568ca87166"
+    },
+    {
+      "id": 81,
+      "sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6",
+      "build": 71263,
+      "byte_size": 3059439,
+      "packet_count": 18860,
+      "raw_packet_count_verified": 18860,
+      "verified_raw_sha256": "4919de2666e21b3839914d8f502675e8d80c875cacaa072312d6af90def3d8a6"
+    },
+    {
+      "id": 93,
+      "sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226",
+      "build": 71263,
+      "byte_size": 11587799,
+      "packet_count": 55287,
+      "raw_packet_count_verified": 55287,
+      "verified_raw_sha256": "a7c9a0c4cbc9d4f560ccf9725a08117e5d2ea7bb917507250df6349987f39226"
+    },
+    {
+      "id": 94,
+      "sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911",
+      "build": 71263,
+      "byte_size": 12650320,
+      "packet_count": 68455,
+      "raw_packet_count_verified": 68455,
+      "verified_raw_sha256": "4c93753cf98bd52dd3a301b655810287c95062e6a4a04cb54fb418dd4974f911"
+    }
+  ],
+  "spell_events": [
+    {
+      "capture_id": 77,
+      "packet_number": 13661,
+      "sequence": 0,
+      "elapsed_ms": 141403,
+      "type": "SPELL_START",
+      "actor_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "target_key": "3a37cde42342d255d2791214d2eef52b675e48dd08b5f308536387c1414ae069",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1510895,
+        "elapsed_ms": 141403,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 133,
+        "payload_sha256": "60e948544f3c8dad7f57e2746beaf5e7c701aa61fb87ac9b04130a21fbfbd7b7",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 13980,
+      "sequence": 0,
+      "elapsed_ms": 142834,
+      "type": "SPELL_GO",
+      "actor_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "target_key": "3a37cde42342d255d2791214d2eef52b675e48dd08b5f308536387c1414ae069",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1669503,
+        "elapsed_ms": 142834,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "70521217616c4eff96e0256be5f3212f5d446787d6a219eef6d2595967ec3fcf",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 14116,
+      "sequence": 0,
+      "elapsed_ms": 147140,
+      "type": "SPELL_START",
+      "actor_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1684072,
+        "elapsed_ms": 147140,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 126,
+        "payload_sha256": "b869652253749fd749b3a494db7d68de9fbd629275afb1dfcbe91ce80639ad47",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 14266,
+      "sequence": 1,
+      "elapsed_ms": 151715,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "entity_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1699377,
+        "elapsed_ms": 151715,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 76,
+        "payload_sha256": "13a34b492163db255c48a1326019cf2547e6ddc2b0514cc340c1ced9b503252e",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 14267,
+      "sequence": 0,
+      "elapsed_ms": 151715,
+      "type": "SPELL_GO",
+      "actor_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1699477,
+        "elapsed_ms": 151715,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 180,
+        "payload_sha256": "a60d81a8310b55dbd2a127d377cd422e2dcdbae3b26196ab73094401a56549d6",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 16944,
+      "sequence": 0,
+      "elapsed_ms": 254282,
+      "type": "SPELL_START",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "target_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2118653,
+        "elapsed_ms": 254282,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 133,
+        "payload_sha256": "03fdb6806155d88e08909569d1db9b1d1bde7a65e12c51e36def9e5503886bcd",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 16993,
+      "sequence": 0,
+      "elapsed_ms": 255821,
+      "type": "SPELL_GO",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "target_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2123996,
+        "elapsed_ms": 255821,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "44ee2ba2df3e2f7c8b7694387a5f5384d3f0a063a6ecd40ad451d64214161416",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17037,
+      "sequence": 0,
+      "elapsed_ms": 257191,
+      "type": "SPELL_START",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "target_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2128452,
+        "elapsed_ms": 257191,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 133,
+        "payload_sha256": "dddf9d901828ec9476cfc7340daa938cb428fc3b0f9ddc33ddaa0aa6027a4f01",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17038,
+      "sequence": 0,
+      "elapsed_ms": 257191,
+      "type": "SPELL_GO",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "target_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2128609,
+        "elapsed_ms": 257191,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "9ec2dcc1436debe7744f331747b7b1edc16c428969fb1e12944fb6e11d7a34a3",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17041,
+      "sequence": 1,
+      "elapsed_ms": 257191,
+      "type": "AURA_SLOT_UPDATE",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "target_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "entity_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2128997,
+        "elapsed_ms": 257191,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 93,
+        "payload_sha256": "8db726e80fa0eecfa2b8870a88b8bbebdc064c7a79460c600f889da4c78d99be",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17057,
+      "sequence": 0,
+      "elapsed_ms": 257582,
+      "type": "SPELL_START",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2130669,
+        "elapsed_ms": 257582,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 125,
+        "payload_sha256": "520adf1abd9aa19b4ff4393991216a945b2b59f754defe1ff7b5a71986989072",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17374,
+      "sequence": 1,
+      "elapsed_ms": 262112,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "entity_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2302405,
+        "elapsed_ms": 262112,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 75,
+        "payload_sha256": "ea8bc73480af3d745fda242904081f221b291baa5c673c69e2da8b67202f3449",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 17375,
+      "sequence": 0,
+      "elapsed_ms": 262112,
+      "type": "SPELL_GO",
+      "actor_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2302504,
+        "elapsed_ms": 262112,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 179,
+        "payload_sha256": "13549b432e8242f858ef407dcf9b1936e54e56ccdd979ab779a21fbad5f8194b",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 28226,
+      "sequence": 0,
+      "elapsed_ms": 351238,
+      "type": "SPELL_START",
+      "actor_key": "765940aebf5fa921b62cb30598ff8a21b4c758151e3a8dc5515376785d425dc6",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 3446008,
+        "elapsed_ms": 351238,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 126,
+        "payload_sha256": "f7bfe8d939b761e850a3853a290c88cba43318f3ceb1e5d078f036b569e85e82",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 28293,
+      "sequence": 1,
+      "elapsed_ms": 355615,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "765940aebf5fa921b62cb30598ff8a21b4c758151e3a8dc5515376785d425dc6",
+      "entity_key": "765940aebf5fa921b62cb30598ff8a21b4c758151e3a8dc5515376785d425dc6",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 3452601,
+        "elapsed_ms": 355615,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 76,
+        "payload_sha256": "7504a721bd96429d4903d906bd3ba80e20caf0cb637c9b1c6429065034f33646",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 28294,
+      "sequence": 0,
+      "elapsed_ms": 355615,
+      "type": "SPELL_GO",
+      "actor_key": "765940aebf5fa921b62cb30598ff8a21b4c758151e3a8dc5515376785d425dc6",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 3452701,
+        "elapsed_ms": 355615,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 180,
+        "payload_sha256": "af9f8b5dcbdafc64a7f35cfb28fd4bfc133f7a8848ac7281f833372d2617ebb2",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 78,
+      "packet_number": 6039,
+      "sequence": 0,
+      "elapsed_ms": 239585,
+      "type": "SPELL_START",
+      "actor_key": "710561299b8a7ee74947f5aafdd0fee714104207318ccdf13551778c6b6d2b0e",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1244333,
+        "elapsed_ms": 239585,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 125,
+        "payload_sha256": "b18b0761b48ff9dcebb1126b5975b2949bda8cbb32b4fc982c6323cde329d515",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 78,
+      "packet_number": 6102,
+      "sequence": 1,
+      "elapsed_ms": 244011,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "710561299b8a7ee74947f5aafdd0fee714104207318ccdf13551778c6b6d2b0e",
+      "entity_key": "710561299b8a7ee74947f5aafdd0fee714104207318ccdf13551778c6b6d2b0e",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1251432,
+        "elapsed_ms": 244011,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 75,
+        "payload_sha256": "d7c6cdc65896acbad757e85a03780251f0c1fc5d8196afbfb23874ae3812d4a8",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 78,
+      "packet_number": 6103,
+      "sequence": 0,
+      "elapsed_ms": 244011,
+      "type": "SPELL_GO",
+      "actor_key": "710561299b8a7ee74947f5aafdd0fee714104207318ccdf13551778c6b6d2b0e",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1251531,
+        "elapsed_ms": 244011,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 179,
+        "payload_sha256": "4af6c1e5968cc17856130ecf1e884a34f9e557a6976b9736689da306505b3778",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 79,
+      "packet_number": 16111,
+      "sequence": 0,
+      "elapsed_ms": 256346,
+      "type": "SPELL_START",
+      "actor_key": "33fcad5c600e91a67b8e2f54be1d6d136708503c07167735d56dfd1ea5f7be54",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2321427,
+        "elapsed_ms": 256346,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 125,
+        "payload_sha256": "f3c5ebafc622e353156f45e718c3f6fafc50e95e78ec56ba0a39c50ea3c05a3a",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 79,
+      "packet_number": 16161,
+      "sequence": 1,
+      "elapsed_ms": 260922,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "33fcad5c600e91a67b8e2f54be1d6d136708503c07167735d56dfd1ea5f7be54",
+      "entity_key": "33fcad5c600e91a67b8e2f54be1d6d136708503c07167735d56dfd1ea5f7be54",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2326773,
+        "elapsed_ms": 260922,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 75,
+        "payload_sha256": "1d93d0400abb917556c70795cd11f78a49d056ab0c5f3e50a6310625870f268f",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 79,
+      "packet_number": 16162,
+      "sequence": 0,
+      "elapsed_ms": 260922,
+      "type": "SPELL_GO",
+      "actor_key": "33fcad5c600e91a67b8e2f54be1d6d136708503c07167735d56dfd1ea5f7be54",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2326872,
+        "elapsed_ms": 260922,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 179,
+        "payload_sha256": "82db8e23da896dba6569e47b588b37fec29087b3b6b2399a028121e5a85c7352",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 80,
+      "packet_number": 3987,
+      "sequence": 0,
+      "elapsed_ms": 134257,
+      "type": "SPELL_START",
+      "actor_key": "19204f463c6b0c808e5f1cfd19667a58733fa930828220a6f9b34f7a4f4e3aad",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 897755,
+        "elapsed_ms": 134257,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 126,
+        "payload_sha256": "faaf65c7f5a46152fe287930598e270fef273f9ae411e8626af8484a79a41aed",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 80,
+      "packet_number": 4048,
+      "sequence": 1,
+      "elapsed_ms": 138753,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "19204f463c6b0c808e5f1cfd19667a58733fa930828220a6f9b34f7a4f4e3aad",
+      "entity_key": "19204f463c6b0c808e5f1cfd19667a58733fa930828220a6f9b34f7a4f4e3aad",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 903384,
+        "elapsed_ms": 138753,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 76,
+        "payload_sha256": "b936cc9da4386d6921ad5426f657377fd670b1234537c4075618e009c929d340",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 80,
+      "packet_number": 4049,
+      "sequence": 0,
+      "elapsed_ms": 138753,
+      "type": "SPELL_GO",
+      "actor_key": "19204f463c6b0c808e5f1cfd19667a58733fa930828220a6f9b34f7a4f4e3aad",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 903484,
+        "elapsed_ms": 138753,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 180,
+        "payload_sha256": "2a972f16b2af34a2a6bad7b05c7fd01f60f14de8754c770b52fc0a35278b16d6",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14366,
+      "sequence": 0,
+      "elapsed_ms": 198644,
+      "type": "SPELL_START",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1937485,
+        "elapsed_ms": 198644,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 132,
+        "payload_sha256": "00a93e005addc6b698b5541dafd00d470702311f5e049e71916691d0007a1837",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14383,
+      "sequence": 0,
+      "elapsed_ms": 200064,
+      "type": "SPELL_GO",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1939056,
+        "elapsed_ms": 200064,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 182,
+        "payload_sha256": "755b28ee8ad77f42a6a75e0aba9d711217f3f426e270a5befdbe7927e9b2189c",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14494,
+      "sequence": 0,
+      "elapsed_ms": 205873,
+      "type": "SPELL_START",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1953053,
+        "elapsed_ms": 205873,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 133,
+        "payload_sha256": "5113db332a58116aa51f7cbc6d020703d439b7353dd613c2cf508907728cc5dc",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14495,
+      "sequence": 0,
+      "elapsed_ms": 205873,
+      "type": "SPELL_GO",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1953210,
+        "elapsed_ms": 205873,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "b811dee44dab6d3fde8a8a1a1c08816775c4f9bd9c8f723fd533f50a020e4cd4",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14501,
+      "sequence": 1,
+      "elapsed_ms": 205873,
+      "type": "AURA_SLOT_UPDATE",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "entity_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 319310,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1954080,
+        "elapsed_ms": 205873,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 93,
+        "payload_sha256": "be0703c304bd5847ae25dccabadb62c286dfb44cc0d572ad5d3c6fbbb8a47aed",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 16435,
+      "sequence": 0,
+      "elapsed_ms": 299837,
+      "type": "SPELL_START",
+      "actor_key": "450dcff8b73895fad82636f3ac584ef505f28a1c9252c4b69a94bd7f2a78b84c",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2393207,
+        "elapsed_ms": 299837,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 126,
+        "payload_sha256": "60fc8352b4d9c130356f1e734f79dd9c3036a7d3bbaeef7b09e9639b6f05ec3a",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 16498,
+      "sequence": 1,
+      "elapsed_ms": 304395,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "450dcff8b73895fad82636f3ac584ef505f28a1c9252c4b69a94bd7f2a78b84c",
+      "entity_key": "450dcff8b73895fad82636f3ac584ef505f28a1c9252c4b69a94bd7f2a78b84c",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2400628,
+        "elapsed_ms": 304395,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 76,
+        "payload_sha256": "e0f2a15f64d93ea7730e65eeb8bcde59a2b8e57281717c5f08e7c4f71baae587",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 16499,
+      "sequence": 0,
+      "elapsed_ms": 304395,
+      "type": "SPELL_GO",
+      "actor_key": "450dcff8b73895fad82636f3ac584ef505f28a1c9252c4b69a94bd7f2a78b84c",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2400728,
+        "elapsed_ms": 304395,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 180,
+        "payload_sha256": "060b972c8099f02981fffa464f62a87fdc544a3dae2da5718ceb61c6ef96b286",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15410,
+      "sequence": 0,
+      "elapsed_ms": 211905,
+      "type": "SPELL_START",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "target_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1870273,
+        "elapsed_ms": 211905,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 135,
+        "payload_sha256": "3c46be4eb9f3ce261aab42d7564f6b9b9443dda0423557abb086e6e8340f1f4b",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15453,
+      "sequence": 0,
+      "elapsed_ms": 213409,
+      "type": "SPELL_GO",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "target_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1877116,
+        "elapsed_ms": 213409,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 185,
+        "payload_sha256": "1d13c47ee4c53b5cd0e56c9f3f66acffb8312f94e8896f98e4e988d89f57b198",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15501,
+      "sequence": 0,
+      "elapsed_ms": 214931,
+      "type": "SPELL_START",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1882527,
+        "elapsed_ms": 214931,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 129,
+        "payload_sha256": "e388fc83507501d37613f04c463ec907df691bfd4a90b3936c06ae47fa7af671",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 46942,
+      "sequence": 0,
+      "elapsed_ms": 1063881,
+      "type": "SPELL_START",
+      "actor_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "target_key": "f2f5364327b30f3f719aa2ff0a7f508be285a883295890d1d0b8d0c3356be0d3",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 319294,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7770969,
+        "elapsed_ms": 1063881,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 136,
+        "payload_sha256": "5606dbb93f703af187d014a0de335661189ac1d42d6ccac4f2033102084a8a29",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 46949,
+      "sequence": 0,
+      "elapsed_ms": 1064137,
+      "type": "SPELL_START",
+      "actor_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7771755,
+        "elapsed_ms": 1064137,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 128,
+        "payload_sha256": "c0e3282b3b04d6d46f7258cab00c7259bf0aed601582d5a9108aebbcda7e0f5e",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 47044,
+      "sequence": 1,
+      "elapsed_ms": 1068604,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "entity_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7782750,
+        "elapsed_ms": 1068604,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 77,
+        "payload_sha256": "9439e700cd7ccd66f93c719c224f8237829ddfaadd1518ee24474a2cf055c963",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 47045,
+      "sequence": 0,
+      "elapsed_ms": 1068604,
+      "type": "SPELL_GO",
+      "actor_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7782851,
+        "elapsed_ms": 1068604,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "6362d456a617738371ab254158e3904ecbfe5b8f6a1abafb32be1ea49f2268c9",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 48389,
+      "sequence": 0,
+      "elapsed_ms": 1137497,
+      "type": "SPELL_START",
+      "actor_key": "2df4203085d7d3476516be22c3e37c176e5a8e3b39068eb0f47feb72e5cee5cc",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 8050262,
+        "elapsed_ms": 1137497,
+        "direction": "SMSG",
+        "opcode": "0x69002d",
+        "payload_bytes": 129,
+        "payload_sha256": "3824f50aff61bd71eb02a17f2c9973e8cba82425bce23b62e84bf6b5e6e918c8",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 48443,
+      "sequence": 1,
+      "elapsed_ms": 1141965,
+      "type": "AURA_SLOT_UPDATE",
+      "target_key": "2df4203085d7d3476516be22c3e37c176e5a8e3b39068eb0f47feb72e5cee5cc",
+      "entity_key": "2df4203085d7d3476516be22c3e37c176e5a8e3b39068eb0f47feb72e5cee5cc",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 8055849,
+        "elapsed_ms": 1141965,
+        "direction": "SMSG",
+        "opcode": "0x690011",
+        "payload_bytes": 78,
+        "payload_sha256": "a607239b071e53240f5e67c85a2424dfb33480a9f304b8b8ebb2279545d94d5f",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 48444,
+      "sequence": 0,
+      "elapsed_ms": 1141965,
+      "type": "SPELL_GO",
+      "actor_key": "2df4203085d7d3476516be22c3e37c176e5a8e3b39068eb0f47feb72e5cee5cc",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 322352,
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 8055951,
+        "elapsed_ms": 1141965,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 184,
+        "payload_sha256": "d134fb12999ef833a77de7a788d738e9e1dde5eb131c1725b0ca0f2f3873dba0",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    }
+  ],
+  "supporting_events": [
+    {
+      "capture_id": 77,
+      "packet_number": 11083,
+      "sequence": 0,
+      "elapsed_ms": 54322,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "2da83447f4110596a9b4dfda7fa6d3bae98dd1427bcd9b901283ca9e28eae01b",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1050110,
+        "elapsed_ms": 54322,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 20,
+        "payload_sha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 13468,
+      "sequence": 0,
+      "elapsed_ms": 135950,
+      "type": "SPELL_GO",
+      "actor_key": "04df6004b44450c3c38470c557c7da731d67e0a3300590835724be6160f43fa6",
+      "target_key": "5fd6b4e14e74db202ea823a6f561307502c9db1291f9b01ccf66725ac7eff114",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 589,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1486640,
+        "elapsed_ms": 135950,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 197,
+        "payload_sha256": "b9a37ab7d42c4bd5d027b17e2ecfd07111c4c60d69bff80053938450912bc77e",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 77,
+      "packet_number": 16856,
+      "sequence": 0,
+      "elapsed_ms": 251279,
+      "type": "SPELL_GO",
+      "actor_key": "3723d350b677d65e7e48f92b0f26f83d8e3a5d89cce10bcaabaef9d95c947b80",
+      "target_key": "ab564e5035f4670faa533d32a851406de54a34b77fdbcc2626013fa52f22715f",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 315585,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 2109536,
+        "elapsed_ms": 251279,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 183,
+        "payload_sha256": "bf701034afe2f0905eab157341ca128752c58f9316dfc6a1617658e890616eb7",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 78,
+      "packet_number": 2108,
+      "sequence": 0,
+      "elapsed_ms": 74395,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "c6be96cab45a72ee51c0eca226dacdbe88bdd7576e7081bbe3ec31990557698c",
+      "quest_id": 59949,
+      "entry_id": 167225,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 378623,
+        "elapsed_ms": 74395,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 19,
+        "payload_sha256": "95d8e563e0672b20882fdf7dd6120d94011e67d0ce47614a3f62a784e69d546e",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 79,
+      "packet_number": 10501,
+      "sequence": 0,
+      "elapsed_ms": 55749,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "2da83447f4110596a9b4dfda7fa6d3bae98dd1427bcd9b901283ca9e28eae01b",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1090794,
+        "elapsed_ms": 55749,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 20,
+        "payload_sha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 80,
+      "packet_number": 606,
+      "sequence": 0,
+      "elapsed_ms": 16005,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "2da83447f4110596a9b4dfda7fa6d3bae98dd1427bcd9b901283ca9e28eae01b",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 209345,
+        "elapsed_ms": 16005,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 20,
+        "payload_sha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 10259,
+      "sequence": 0,
+      "elapsed_ms": 50867,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "2da83447f4110596a9b4dfda7fa6d3bae98dd1427bcd9b901283ca9e28eae01b",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1056077,
+        "elapsed_ms": 50867,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 20,
+        "payload_sha256": "2f7f7c4a490d76e9a305a3444bdcba4cdd356ad125937573faac1b78348bf8b2",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14223,
+      "sequence": 0,
+      "elapsed_ms": 194516,
+      "type": "SPELL_GO",
+      "actor_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "target_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "spell_id": 188389,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1923505,
+        "elapsed_ms": 194516,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 209,
+        "payload_sha256": "e0336307afef7d01c86d40cb1e26349e8ffcf5132cc8cabaa80ea284a0e0dfaa",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14226,
+      "sequence": 0,
+      "elapsed_ms": 194516,
+      "type": "ATTACK_START",
+      "actor_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "target_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "entity_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1924096,
+        "elapsed_ms": 194516,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 22,
+        "payload_sha256": "69030428189e09057425c4e78f759681b4b772e3aa584a2ae0edb54f1808ada6",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 81,
+      "packet_number": 14325,
+      "sequence": 0,
+      "elapsed_ms": 197347,
+      "type": "ATTACK_START",
+      "actor_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "target_key": "851f032d9011ca5d63bf4da913f2a1bcf740d7804485ad59210a7ebed13cf8c0",
+      "entity_key": "acbd25b3f1b4662b5ccadcd041ecceb251e9680ad80372af929301190a043eb0",
+      "subject_key": "4aef27c788528377e5f927ccbbe10d4c1a42755e36ec7234f95ec44d31025b59",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1932868,
+        "elapsed_ms": 197347,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 22,
+        "payload_sha256": "db6d5d289bdbb672b213f6740bafaec0aee536e7b1c48bc3890632a678ecdd35",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 9810,
+      "sequence": 0,
+      "elapsed_ms": 34526,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "94a0dacc8b0bb80e1b858fada175018745f4ec967a3b44052a2b7165a64e2fa2",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 835672,
+        "elapsed_ms": 34526,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 21,
+        "payload_sha256": "f1e4ee309efafcf1c8406c1ea2a97e4882403f39ef50318912bb76d7674f1743",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15255,
+      "sequence": 0,
+      "elapsed_ms": 205913,
+      "type": "AI_REACTION",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1851986,
+        "elapsed_ms": 205913,
+        "direction": "SMSG",
+        "opcode": "0x470165",
+        "payload_bytes": 18,
+        "payload_sha256": "fc1115db675db98c9e4a13bcfae209a41680bdc63cad222a26a5ecdcdc95e83c",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15280,
+      "sequence": 0,
+      "elapsed_ms": 206743,
+      "type": "SPELL_GO",
+      "actor_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+      "target_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "spell_id": 35395,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1854198,
+        "elapsed_ms": 206743,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 200,
+        "payload_sha256": "305cd98ae09c3bfc93b5daf2d7bc42eaf0d860a8df0e3f62326b325424bea3af",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15282,
+      "sequence": 0,
+      "elapsed_ms": 206743,
+      "type": "ATTACK_START",
+      "actor_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+      "target_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1854601,
+        "elapsed_ms": 206743,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 23,
+        "payload_sha256": "14436765562face318f276b7bf07a6980efb3ed8358aad4399c01bd4cfab6293",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15292,
+      "sequence": 0,
+      "elapsed_ms": 207119,
+      "type": "ATTACK_START",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "target_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1855757,
+        "elapsed_ms": 207119,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 23,
+        "payload_sha256": "e136400bde456e872e3138926a716d4d1a186acdbb0eca814625d2f6b83cf271",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15368,
+      "sequence": 0,
+      "elapsed_ms": 210969,
+      "type": "HIGHEST_THREAT_UPDATE",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "target_key": "0394786dc2c868ab55067ad356467fd4bf3691245f70bd4c3a37b31c7e5b6c30",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1863813,
+        "elapsed_ms": 210969,
+        "direction": "SMSG",
+        "opcode": "0x470188",
+        "payload_bytes": 44,
+        "payload_sha256": "334843dfbed1944ec7e083d5fff6cdeafef7e6dff1ad9d41686bdee396379959",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15372,
+      "sequence": 0,
+      "elapsed_ms": 210969,
+      "type": "HIGHEST_THREAT_UPDATE",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "target_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1864214,
+        "elapsed_ms": 210969,
+        "direction": "SMSG",
+        "opcode": "0x470188",
+        "payload_bytes": 44,
+        "payload_sha256": "9df38c70685dd2ccd52c9ee1c2b915e47e52c74a7242d7816613f86a973e8fd8",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15408,
+      "sequence": 0,
+      "elapsed_ms": 211905,
+      "type": "THREAT_UPDATE",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1870112,
+        "elapsed_ms": 211905,
+        "direction": "SMSG",
+        "opcode": "0x470189",
+        "payload_bytes": 52,
+        "payload_sha256": "69ea1b2f2353907284f1e0fcd42e10e8f33ec0f6e3de350a57604b6c6850272c",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15442,
+      "sequence": 0,
+      "elapsed_ms": 213156,
+      "type": "THREAT_UPDATE",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1874648,
+        "elapsed_ms": 213156,
+        "direction": "SMSG",
+        "opcode": "0x470189",
+        "payload_bytes": 52,
+        "payload_sha256": "c1721b6f399678db009f5de48876262f964124c75d8746d3a9b9c73513933a32",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15477,
+      "sequence": 0,
+      "elapsed_ms": 214333,
+      "type": "THREAT_UPDATE",
+      "actor_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1879458,
+        "elapsed_ms": 214333,
+        "direction": "SMSG",
+        "opcode": "0x470189",
+        "payload_bytes": 52,
+        "payload_sha256": "e796aaa9ce2a01252f4de44cbf13c9800a7e40b41ae32ade7fa37ca564e8b95d",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 93,
+      "packet_number": 15493,
+      "sequence": 0,
+      "elapsed_ms": 214734,
+      "type": "ATTACK_START",
+      "actor_key": "0b273e5b80794401747d492d9332d1b64c13b2d6d90c4a8c7d545da8003d4691",
+      "target_key": "ddf3f568a3c766590e30fa474dc08fd0ec5d649da828bab6d48b88fb540694ec",
+      "entity_key": "0b273e5b80794401747d492d9332d1b64c13b2d6d90c4a8c7d545da8003d4691",
+      "subject_key": "dc27551c955751b10e3424a5e538ee5725b3aa06da36a5c6194c538a31ac568e",
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 1881608,
+        "elapsed_ms": 214734,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 31,
+        "payload_sha256": "ff93ae0750adb3ce450ef34d5db709bf3e5e3c5727bdd15e19159dc517d0ce06",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 45520,
+      "sequence": 0,
+      "elapsed_ms": 1016943,
+      "type": "QUEST_ACCEPT",
+      "actor_key": "60d6928b6647bbd7e65f23a8301a25cca6382d642b5439b4a8922042bd3b8463",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "quest_id": 55639,
+      "entry_id": 156803,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7462663,
+        "elapsed_ms": 1016943,
+        "direction": "CMSG",
+        "opcode": "0x3f002f",
+        "payload_bytes": 21,
+        "payload_sha256": "42bea07344821d3ddee9a31309fb3a1fe3432d345c557491e744bf64e0ea33f0",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 46781,
+      "sequence": 0,
+      "elapsed_ms": 1056541,
+      "type": "SPELL_GO",
+      "actor_key": "f2f5364327b30f3f719aa2ff0a7f508be285a883295890d1d0b8d0c3356be0d3",
+      "target_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "spell_id": 116,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7749200,
+        "elapsed_ms": 1056541,
+        "direction": "SMSG",
+        "opcode": "0x69002c",
+        "payload_bytes": 190,
+        "payload_sha256": "57e2b73c9489648cd5b6e1e5d8a1330e07a797c3a23eb36201da509e66653567",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 46810,
+      "sequence": 0,
+      "elapsed_ms": 1057698,
+      "type": "AI_REACTION",
+      "actor_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "entity_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "entry_id": 156900,
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7752178,
+        "elapsed_ms": 1057698,
+        "direction": "SMSG",
+        "opcode": "0x470165",
+        "payload_bytes": 18,
+        "payload_sha256": "32c0f8b94aa00c9112bce685e49141300f5837988ac051eac39695ead6704405",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    },
+    {
+      "capture_id": 94,
+      "packet_number": 47030,
+      "sequence": 0,
+      "elapsed_ms": 1067441,
+      "type": "ATTACK_START",
+      "actor_key": "f2f5364327b30f3f719aa2ff0a7f508be285a883295890d1d0b8d0c3356be0d3",
+      "target_key": "448af0b922a7c50b093662ed7568a6a600817aabe5fa5a81cdccd1cdead66d1f",
+      "entity_key": "f2f5364327b30f3f719aa2ff0a7f508be285a883295890d1d0b8d0c3356be0d3",
+      "subject_key": "3381da8328eb69158a5de3f61708d2899057c0332541f1ac269e161f09d98110",
+      "confidence": "decoded",
+      "packet": {
+        "record_offset": 7780764,
+        "elapsed_ms": 1067441,
+        "direction": "SMSG",
+        "opcode": "0x4d0017",
+        "payload_bytes": 23,
+        "payload_sha256": "03bf129930ac99988c3c140548a221086c3fa4215fbaa9f056d2650ad2ef035a",
+        "index_status": "decoded",
+        "raw_redecode_status": "decoded",
+        "raw_redecode_fully_consumed": true,
+        "selected_events_match": true
+      }
+    }
+  ],
+  "verification": {
+    "raw_capture_hashes_verified": 7,
+    "selected_packets_redecoded": 68,
+    "payload_hashes_offsets_timing_and_selected_identities_match": true,
+    "raw_captures_published": false,
+    "index_and_runtime_not_modified": true,
+    "limits": "Selected evidence in indexed captures; not every fight or the closed server scheduler."
+  }
+}

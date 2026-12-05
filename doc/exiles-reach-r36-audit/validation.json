@@ -1,0 +1,629 @@
+{
+  "schema_version": 1,
+  "base": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+  "prs": [
+    {
+      "number": 32185,
+      "sha": "b8d0213412957942c151f3bcb95b0ce95ba9389e",
+      "parent": "7a2e5e499fe51df90e5ae589927e6f1863e42b99",
+      "tree": "5137c9497789a4e645554a722ba9ff94b543f1d9"
+    },
+    {
+      "number": 32194,
+      "sha": "db5bbbde334196b84906da83298239100e0f3caa",
+      "parent": "9032bec8b1a836a5dececd09895abad50382aea4",
+      "tree": "82f31ed4d30dbfa26cec7da7f9f23cb05ab03145"
+    }
+  ],
+  "source_files": {
+    "32185": {
+      "src/server/scripts/ExilesReach/zone_exiles_reach.cpp": "b2f291c61eacc5670ccbe73e96ab80a5c84ef0478d2518a84a0a7f887668dd43",
+      "sql/updates/world/master/9999_99_99_00_world.sql": "0d1ced00b33d9cc45604262aa01e0edb6414963497df707c94e279b2686e7ee4"
+    },
+    "32194": {
+      "src/server/scripts/ExilesReach/zone_exiles_reach.cpp": "3265aa07dc375fb65ab5848429d8f4dd5b59d63650be55af9e9048856cf0b070",
+      "sql/updates/world/master/9999_99_99_00_world.sql": "58d4c3cddf558c01c33901c15bcd611657616796f7a5524adb694fa1a00e4937"
+    }
+  },
+  "syntax": {
+    "status": "passed",
+    "base_archive_proof": {
+      "scope": [
+        "src",
+        "dep"
+      ],
+      "source_worktree_or_index_used": false,
+      "required_blob_count": 3183,
+      "all_required_blobs_present": true,
+      "all_materialized_blob_hashes_verified": true,
+      "archive_stderr_empty": true,
+      "archive_kind": "tar materialized directly from selected pinned Git blobs; Git archive not used",
+      "object_view": "fresh bare repository with read-only alternates",
+      "base_source_index_sha256": "b7088f010e85ed12cb7a3ec8f296da1f44be7cec83aaada2909896fd0f1c5ab4"
+    },
+    "scope": "Exact updated PR zone with its own changed headers over hash-verified pinned base src/dep; fresh forced headers, no binary PCH"
+  },
+  "native_links": [
+    {
+      "status": "passed",
+      "number": 32185,
+      "zone_sha256": "b2f291c61eacc5670ccbe73e96ab80a5c84ef0478d2518a84a0a7f887668dd43",
+      "scope": "Exact candidate zone compiled and linked into worldserver using cached integrated builder core; separate syntax check uses fresh pinned PR headers",
+      "runtime_deployed": false,
+      "server_started": false,
+      "binary_sha256": "b0643e68fef3cddb201d81dff7af9c84e63a8a66667a19d563fad98dee986c70",
+      "binary_bytes": 51600696,
+      "elapsed_seconds": 5.64
+    },
+    {
+      "status": "passed",
+      "number": 32194,
+      "zone_sha256": "3265aa07dc375fb65ab5848429d8f4dd5b59d63650be55af9e9048856cf0b070",
+      "scope": "Exact candidate zone compiled and linked into worldserver using cached integrated builder core; separate syntax check uses fresh pinned PR headers",
+      "runtime_deployed": false,
+      "server_started": false,
+      "binary_sha256": "047d3feb97702fb0986b69935eaf41ea5ce4cef0d478365a410a10e3f70d5723",
+      "binary_bytes": 51664672,
+      "elapsed_seconds": 5.72
+    }
+  ],
+  "regressions": {
+    "pit": {
+      "cases": 18,
+      "sanitizers": [
+        "ASan",
+        "UBSan"
+      ],
+      "scope": "Actual receipt, event, return-companion and Hrun method bodies; world/engine boundaries modeled"
+    },
+    "harpy": {
+      "passed": true,
+      "source_sha256": "3265aa07dc375fb65ab5848429d8f4dd5b59d63650be55af9e9048856cf0b070",
+      "actual_fragments_sha256": "1f43f1158f6477bc21b3c3ec84fc1d9d9b7cd22ad56a2e0c55e2165acdedfffd",
+      "native_eventmap_sha256": "943a412a89c53b86d6cdb9ba98cfd928cf4ec2dd4d1a5e5a03932c6de30152de",
+      "compiler": [
+        "clang++",
+        "-std=c++20",
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+        "-Wno-unused-parameter",
+        "-fsanitize=address,undefined",
+        "-fno-omit-frame-pointer",
+        "-g",
+        "-I",
+        "native",
+        "regression.cpp",
+        "EventMap.cpp",
+        "-o",
+        "regression"
+      ],
+      "sanitizers": [
+        "address",
+        "undefined"
+      ],
+      "scope": "Actual complete controller, personal speech helper, approach callback, return-recovery callback and login/quest callbacks. Native EventMap. World, Player, spawn, text/conversation dispatch boundaries modeled; no live client/server.",
+      "output": "Passed 11 actual-code cases, 60 checks\n",
+      "mutations": {
+        "public_intro_broadcast": {
+          "compiled": true,
+          "regression_detected": true,
+          "failure": "Speech:161 Deliveries.size()==2"
+        },
+        "drop_failed_approach": {
+          "compiled": true,
+          "regression_detected": true,
+          "failure": "ApproachRetry:167 p.m_Events.events.size()==1&&Conversation::created==0"
+        },
+        "missing_completed_receipt": {
+          "compiled": true,
+          "regression_detected": true,
+          "failure": "RelogAndReceipt:178 HarpyReturnCompleted(1)&&Living(1)==0&&!ritual.active"
+        }
+      }
+    }
+  },
+  "mysql": {
+    "pit": {
+      "status": "passed",
+      "production_SQL_writes": false,
+      "scope": "Full public 32185 SQL 00 -> 41, applied twice; current native MySQL schema and bounded stage data plus synthetic spawn/preservation fixtures; not pristine TDB",
+      "files": {
+        "9999_99_99_00_world.sql": "0d1ced00b33d9cc45604262aa01e0edb6414963497df707c94e279b2686e7ee4",
+        "9999_99_99_41_world.sql": "bf4bf23a2a0872bde64ec652692bd4a5f88b708527d348f52046f867235e0e26"
+      },
+      "native_tables": [
+        "conditions",
+        "conversation_actors",
+        "conversation_line_template",
+        "conversation_template",
+        "creature",
+        "creature_questender",
+        "creature_queststarter",
+        "creature_template",
+        "creature_text",
+        "creature_text_locale",
+        "gameobject",
+        "gameobject_template",
+        "gameobject_template_addon",
+        "npc_spellclick_spells",
+        "phase_area",
+        "quest_template_addon",
+        "quest_template_locale",
+        "scene_template",
+        "spawn_tracking",
+        "spawn_tracking_quest_objective",
+        "spawn_tracking_state",
+        "spawn_tracking_template",
+        "spell_custom_attr",
+        "spell_script_names"
+      ],
+      "fixtures": [
+        {
+          "name": "default",
+          "passed": true,
+          "bindings": {
+            "76387": 11810001,
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 906,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "alternate",
+          "passed": true,
+          "bindings": {
+            "76387": 429000900,
+            "76389": 429000902,
+            "76388": 429000901
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 909,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "wrongphase",
+          "passed": true,
+          "bindings": {
+            "76387": 11810001,
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 909,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "occupied",
+          "passed": true,
+          "bindings": {
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 907,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "ambiguous",
+          "passed": true,
+          "bindings": {
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 908,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "wronggroup",
+          "passed": true,
+          "bindings": {
+            "76387": 11810001,
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 907,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "wrongflags",
+          "passed": true,
+          "bindings": {
+            "76387": 11810001,
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 907,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        },
+        {
+          "name": "wrongmap",
+          "passed": true,
+          "bindings": {
+            "76387": 11810001,
+            "76389": 11810003,
+            "76388": 11810002
+          },
+          "full_sequence_applied_twice": true,
+          "all_table_checksums_stable": true,
+          "existing_rows_preserved": [
+            "creature",
+            "tracking",
+            "tracking_templates",
+            "tracking_objectives",
+            "tracking_states",
+            "unrelated_text",
+            "unrelated_locale",
+            "unrelated_script",
+            "unrelated_conversation_actors"
+          ],
+          "seed_row_counts": {
+            "conditions": 9424,
+            "conversation_actors": 18,
+            "conversation_line_template": 20,
+            "conversation_template": 8,
+            "creature": 907,
+            "creature_questender": 20,
+            "creature_queststarter": 9,
+            "creature_template": 102,
+            "creature_text": 50,
+            "creature_text_locale": 22,
+            "gameobject": 39,
+            "gameobject_template": 14,
+            "gameobject_template_addon": 13,
+            "npc_spellclick_spells": 3,
+            "phase_area": 30,
+            "quest_template_addon": 39,
+            "quest_template_locale": 608,
+            "scene_template": 8,
+            "spawn_tracking": 15,
+            "spawn_tracking_quest_objective": 88,
+            "spawn_tracking_state": 40,
+            "spawn_tracking_template": 116,
+            "spell_custom_attr": 1,
+            "spell_script_names": 11
+          }
+        }
+      ],
+      "limits": [
+        "No pristine TDB import or full world database replay.",
+        "Runtime SQL source is an already configured local world snapshot.",
+        "MySQL SQL semantics and data preservation are checked; client visibility, script behavior and complete gameplay require separate validation."
+      ],
+      "disposable_schemas_dropped": 8
+    },
+    "harpy": {
+      "status": "passed",
+      "production_SQL_writes": false,
+      "scope": "Full public 32194 SQL sequence; native schema and bounded stage data, synthetic AI fixtures; not pristine TDB",
+      "files": {
+        "9999_99_99_00_world.sql": "58d4c3cddf558c01c33901c15bcd611657616796f7a5524adb694fa1a00e4937",
+        "9999_99_99_40_world.sql": "a9a26262e1535efbaca425c79322fb6f5b77c8363021a93286457f584a9fb9ec"
+      },
+      "fixtures": [
+        {
+          "name": "default",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "blankcaster",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "smartai",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "foreign",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "spawn",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "linked",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        },
+        {
+          "name": "occupied",
+          "passed": true,
+          "full_sequence_applied_twice": true,
+          "existing_SmartAI_rows_and_spells_preserved": true,
+          "all_table_checksums_stable": true
+        }
+      ],
+      "disposable_schemas_dropped": 7
+    }
+  },
+  "baseline_reproductions": {
+    "pit": {
+      "status": "original defect reproduced",
+      "error": "('alternate', 'Actor binding mismatch', {76387: 11810001, 76389: 11810003, 76388: 11810002}, {76387: 429000900, 76388: 429000901, 76389: 429000902})",
+      "disposable_schemas_dropped": 2
+    },
+    "harpy": {
+      "status": "original defect reproduced",
+      "error": "('blankcaster', 'Protected AI converted')",
+      "disposable_schemas_dropped": 2
+    }
+  },
+  "client_playthrough_performed": false,
+  "runtime_deployed": false,
+  "production_SQL_writes": false
+}

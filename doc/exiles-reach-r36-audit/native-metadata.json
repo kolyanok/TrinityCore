@@ -1,0 +1,1279 @@
+{
+  "schema_version": 1,
+  "scope": "Local native DB2 supporting metadata; runtime files copied by parent are build 70961, while raw captures are build 71263. Do not claim exact 71263 DB2 provenance.",
+  "runtime_copy_provenance": {
+    "source_directory": "ruRU",
+    "operation": "Parent performed read-only docker cp of five DB2 files; child did not invoke worldserver or alter runtime."
+  },
+  "tables": {
+    "SpellEffect": {
+      "sha256": "c36d6e59e910e33f08508e8ba9131c4a3607441f381f4aacc62ff059a7e6fe42",
+      "metadata": {
+        "record_count": 632687,
+        "field_count": 29,
+        "record_size": 34,
+        "string_table_size": 2,
+        "table_hash": "0xF04238A5",
+        "layout_hash": "0x5362E3D4",
+        "min_id": 1,
+        "max_id": 1370775,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 29,
+        "packed_data_offset": 2,
+        "parent_lookup_count": 1,
+        "column_meta_size": 696,
+        "common_data_size": 0,
+        "pallet_data_size": 961744,
+        "section_count": 45,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "c36d6e59e910e33f08508e8ba9131c4a3607441f381f4aacc62ff059a7e6fe42",
+        "_input_bytes": 30070128,
+        "copy_record_count": 0,
+        "readable_copy_record_count": 0,
+        "encrypted_record_count": 312,
+        "readable_physical_records": 632375,
+        "compression_counts": {
+          "none": 1,
+          "immediate": 0,
+          "common": 0,
+          "pallet": 21,
+          "pallet_array": 4,
+          "signed_immediate": 3
+        }
+      },
+      "schema": {
+        "fields": [
+          {
+            "names": [
+              "EffectAura"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "DifficultyID"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectIndex"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Effect"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "EffectAmplitude"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectAttributes"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectAuraPeriod"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectBonusCoefficient"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectChainAmplitude"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectChainTargets"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectItemType"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectMechanic"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectPointsPerResource"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectPosFacing"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectRealPointsPerLevel"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectTriggerSpell"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "BonusCoefficientFromAP"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "PvpMultiplier"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Coefficient"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Variance"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ResourceCoefficient"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "GroupSizeBasePointsCoefficient"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectBasePoints"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ScalingClass"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "TargetNodeGraph"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectMiscValue1",
+              "EffectMiscValue2"
+            ],
+            "type": "int",
+            "count": 2,
+            "signed": true
+          },
+          {
+            "names": [
+              "EffectRadiusIndex1",
+              "EffectRadiusIndex2"
+            ],
+            "type": "int",
+            "count": 2,
+            "signed": false
+          },
+          {
+            "names": [
+              "EffectSpellClassMask1",
+              "EffectSpellClassMask2",
+              "EffectSpellClassMask3",
+              "EffectSpellClassMask4"
+            ],
+            "type": "int",
+            "count": 4,
+            "signed": true
+          },
+          {
+            "names": [
+              "ImplicitTarget1",
+              "ImplicitTarget2"
+            ],
+            "type": "short",
+            "count": 2,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ],
+        "file_data_id": 1140088,
+        "file_field_count": 29,
+        "index_field": -1,
+        "layout_hash": 1398989780,
+        "parent_field": 29,
+        "table": "SpellEffect"
+      },
+      "schema_provenance": {
+        "kind": "built_in",
+        "source": "https://github.com/TrinityCore/TrinityCore/tree/2ce3ec2216f642850f1aa6c9a7a93c99f07666e9/src/server/game/DataStores"
+      }
+    },
+    "SpellMisc": {
+      "sha256": "5794d1c375cf4eb9d0015eb91c13c305af1fe0c1950e92f2bc1fb876583e9316",
+      "metadata": {
+        "record_count": 419923,
+        "field_count": 16,
+        "record_size": 88,
+        "string_table_size": 2,
+        "table_hash": "0xC603EE28",
+        "layout_hash": "0x434B3607",
+        "min_id": 1,
+        "max_id": 873077,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 16,
+        "packed_data_offset": 68,
+        "parent_lookup_count": 1,
+        "column_meta_size": 384,
+        "common_data_size": 0,
+        "pallet_data_size": 5588,
+        "section_count": 45,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "5794d1c375cf4eb9d0015eb91c13c305af1fe0c1950e92f2bc1fb876583e9316",
+        "_input_bytes": 42002054,
+        "copy_record_count": 0,
+        "readable_copy_record_count": 0,
+        "encrypted_record_count": 249,
+        "readable_physical_records": 419674,
+        "compression_counts": {
+          "none": 1,
+          "immediate": 4,
+          "common": 0,
+          "pallet": 9,
+          "pallet_array": 0,
+          "signed_immediate": 2
+        }
+      },
+      "schema": {
+        "table": "SpellMisc",
+        "layout_hash": 1129002503,
+        "file_data_id": 1003144,
+        "index_field": -1,
+        "parent_field": 16,
+        "file_field_count": 16,
+        "fields": [
+          {
+            "names": [
+              "Attributes1",
+              "Attributes2",
+              "Attributes3",
+              "Attributes4",
+              "Attributes5",
+              "Attributes6",
+              "Attributes7",
+              "Attributes8",
+              "Attributes9",
+              "Attributes10",
+              "Attributes11",
+              "Attributes12",
+              "Attributes13",
+              "Attributes14",
+              "Attributes15",
+              "Attributes16",
+              "Attributes17"
+            ],
+            "type": "int",
+            "count": 17,
+            "signed": true
+          },
+          {
+            "names": [
+              "DifficultyID"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "CastingTimeIndex"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "DurationIndex"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "PvPDurationIndex"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "RangeIndex"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "SchoolMask"
+            ],
+            "type": "byte",
+            "count": 1,
+            "signed": false
+          },
+          {
+            "names": [
+              "Speed"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "LaunchDelay"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "MinDuration"
+            ],
+            "type": "float",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellIconFileDataID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ActiveIconFileDataID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ContentTuningID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ShowFutureSpellPlayerConditionID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellVisualScript"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ActiveSpellVisualScript"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ]
+      },
+      "schema_provenance": {
+        "kind": "native_headers"
+      }
+    },
+    "SpellCooldowns": {
+      "sha256": "704ad82ca8cca142320fb61233a85020b101066a8bc02f2741a86de304450acf",
+      "metadata": {
+        "record_count": 36484,
+        "field_count": 5,
+        "record_size": 4,
+        "string_table_size": 2,
+        "table_hash": "0xF9F37C57",
+        "layout_hash": "0xDC945B8C",
+        "min_id": 2,
+        "max_id": 101894,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 5,
+        "packed_data_offset": 0,
+        "parent_lookup_count": 1,
+        "column_meta_size": 120,
+        "common_data_size": 0,
+        "pallet_data_size": 1084,
+        "section_count": 13,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "704ad82ca8cca142320fb61233a85020b101066a8bc02f2741a86de304450acf",
+        "_input_bytes": 585990,
+        "copy_record_count": 0,
+        "readable_copy_record_count": 0,
+        "encrypted_record_count": 23,
+        "readable_physical_records": 36461,
+        "compression_counts": {
+          "none": 0,
+          "immediate": 0,
+          "common": 0,
+          "pallet": 5,
+          "pallet_array": 0,
+          "signed_immediate": 0
+        }
+      },
+      "schema": {
+        "table": "SpellCooldowns",
+        "layout_hash": 3700710284,
+        "file_data_id": 1139924,
+        "index_field": -1,
+        "parent_field": 5,
+        "file_field_count": 5,
+        "fields": [
+          {
+            "names": [
+              "DifficultyID"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "CategoryRecoveryTime"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "RecoveryTime"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "StartRecoveryTime"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "AuraSpellID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ]
+      },
+      "schema_provenance": {
+        "kind": "native_headers"
+      }
+    },
+    "SpellCategories": {
+      "sha256": "ea0e401680a18f9963bb4ac0ea1d775c1fdce2ce594c50566ee3503c80973323",
+      "metadata": {
+        "record_count": 93610,
+        "field_count": 9,
+        "record_size": 7,
+        "string_table_size": 2,
+        "table_hash": "0xDBE7F829",
+        "layout_hash": "0x679EF94C",
+        "min_id": 1,
+        "max_id": 190626,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 9,
+        "packed_data_offset": 0,
+        "parent_lookup_count": 1,
+        "column_meta_size": 216,
+        "common_data_size": 0,
+        "pallet_data_size": 4008,
+        "section_count": 22,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "ea0e401680a18f9963bb4ac0ea1d775c1fdce2ce594c50566ee3503c80973323",
+        "_input_bytes": 1784444,
+        "copy_record_count": 0,
+        "readable_copy_record_count": 0,
+        "encrypted_record_count": 40,
+        "readable_physical_records": 93570,
+        "compression_counts": {
+          "none": 0,
+          "immediate": 0,
+          "common": 0,
+          "pallet": 8,
+          "pallet_array": 0,
+          "signed_immediate": 1
+        }
+      },
+      "schema": {
+        "table": "SpellCategories",
+        "layout_hash": 1738471756,
+        "file_data_id": 1139939,
+        "index_field": -1,
+        "parent_field": 9,
+        "file_field_count": 9,
+        "fields": [
+          {
+            "names": [
+              "DifficultyID"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Category"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "DefenseType"
+            ],
+            "type": "byte",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "DiminishType"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "DispelType"
+            ],
+            "type": "byte",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Mechanic"
+            ],
+            "type": "byte",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "PreventionType"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "StartRecoveryCategory"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "ChargeCategory"
+            ],
+            "type": "short",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "SpellID"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ]
+      },
+      "schema_provenance": {
+        "kind": "native_headers"
+      }
+    },
+    "SpellCastTimes": {
+      "sha256": "fd2b31d4d57604dfc8535d9ddaa23b0029c4acd9dc2e2eee2c62eb6f9871ce0c",
+      "metadata": {
+        "record_count": 199,
+        "field_count": 2,
+        "record_size": 6,
+        "string_table_size": 2,
+        "table_hash": "0xFDBA5A66",
+        "layout_hash": "0x75B6BD3A",
+        "min_id": 1,
+        "max_id": 662,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 2,
+        "packed_data_offset": 0,
+        "parent_lookup_count": 0,
+        "column_meta_size": 48,
+        "common_data_size": 0,
+        "pallet_data_size": 0,
+        "section_count": 1,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "fd2b31d4d57604dfc8535d9ddaa23b0029c4acd9dc2e2eee2c62eb6f9871ce0c",
+        "_input_bytes": 2876,
+        "copy_record_count": 73,
+        "readable_copy_record_count": 73,
+        "encrypted_record_count": 0,
+        "readable_physical_records": 199,
+        "compression_counts": {
+          "none": 0,
+          "immediate": 0,
+          "common": 0,
+          "pallet": 0,
+          "pallet_array": 0,
+          "signed_immediate": 2
+        }
+      },
+      "schema": {
+        "table": "SpellCastTimes",
+        "layout_hash": 1974910266,
+        "file_data_id": 1134089,
+        "index_field": -1,
+        "parent_field": -1,
+        "file_field_count": 2,
+        "fields": [
+          {
+            "names": [
+              "Base"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "Minimum"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ]
+      },
+      "schema_provenance": {
+        "kind": "native_headers"
+      }
+    },
+    "SpellDuration": {
+      "sha256": "9aba2d304508b4fa9f802cea37af11513bad38aef9c794f1f78523fc655ded13",
+      "metadata": {
+        "record_count": 385,
+        "field_count": 3,
+        "record_size": 10,
+        "string_table_size": 2,
+        "table_hash": "0xB423FA7A",
+        "layout_hash": "0xA931BD2B",
+        "min_id": 1,
+        "max_id": 1624,
+        "locale_mask": 4294967295,
+        "flags": 4,
+        "index_field_raw": 0,
+        "total_field_count": 3,
+        "packed_data_offset": 0,
+        "parent_lookup_count": 0,
+        "column_meta_size": 72,
+        "common_data_size": 0,
+        "pallet_data_size": 0,
+        "section_count": 1,
+        "format": "WDC5",
+        "version": 5,
+        "schema_label": "WOWSTATIC_12_1_5_70077",
+        "_input_sha256": "9aba2d304508b4fa9f802cea37af11513bad38aef9c794f1f78523fc655ded13",
+        "_input_bytes": 6128,
+        "copy_record_count": 51,
+        "readable_copy_record_count": 51,
+        "encrypted_record_count": 0,
+        "readable_physical_records": 385,
+        "compression_counts": {
+          "none": 0,
+          "immediate": 0,
+          "common": 0,
+          "pallet": 0,
+          "pallet_array": 0,
+          "signed_immediate": 3
+        }
+      },
+      "schema": {
+        "table": "SpellDuration",
+        "layout_hash": 2838609195,
+        "file_data_id": 1137828,
+        "index_field": -1,
+        "parent_field": -1,
+        "file_field_count": 3,
+        "fields": [
+          {
+            "names": [
+              "Duration"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "MaxDuration"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          },
+          {
+            "names": [
+              "DurationPerResource"
+            ],
+            "type": "int",
+            "count": 1,
+            "signed": true
+          }
+        ]
+      },
+      "schema_provenance": {
+        "kind": "native_headers"
+      }
+    }
+  },
+  "spells": [
+    {
+      "spell_id": 319294,
+      "effects": [
+        {
+          "ID": 805671,
+          "EffectAura": 0,
+          "DifficultyID": 0,
+          "EffectIndex": 0,
+          "Effect": 2,
+          "EffectAmplitude": 0.0,
+          "EffectAttributes": 0,
+          "EffectAuraPeriod": 0,
+          "EffectBonusCoefficient": 0.0,
+          "EffectChainAmplitude": 1.0,
+          "EffectChainTargets": 0,
+          "EffectItemType": 0,
+          "EffectMechanic": 0,
+          "EffectPointsPerResource": 0.0,
+          "EffectPosFacing": 0.0,
+          "EffectRealPointsPerLevel": 0.0,
+          "EffectTriggerSpell": 0,
+          "BonusCoefficientFromAP": 0.0,
+          "PvpMultiplier": 1.0,
+          "Coefficient": 0.0,
+          "Variance": 0.0,
+          "ResourceCoefficient": 0.0,
+          "GroupSizeBasePointsCoefficient": 1.0,
+          "EffectBasePoints": 5.0,
+          "ScalingClass": 0,
+          "TargetNodeGraph": 0,
+          "EffectMiscValue1": 0,
+          "EffectMiscValue2": 0,
+          "EffectRadiusIndex1": 0,
+          "EffectRadiusIndex2": 0,
+          "EffectSpellClassMask1": 0,
+          "EffectSpellClassMask2": 0,
+          "EffectSpellClassMask3": 0,
+          "EffectSpellClassMask4": 0,
+          "ImplicitTarget1": 6,
+          "ImplicitTarget2": 0,
+          "SpellID": 319294
+        }
+      ],
+      "SpellMisc": [
+        {
+          "ID": 393897,
+          "Attributes1": 0,
+          "Attributes2": 0,
+          "Attributes3": 0,
+          "Attributes4": 0,
+          "Attributes5": 1073741824,
+          "Attributes6": 0,
+          "Attributes7": 0,
+          "Attributes8": 0,
+          "Attributes9": 0,
+          "Attributes10": 0,
+          "Attributes11": 0,
+          "Attributes12": 0,
+          "Attributes13": 0,
+          "Attributes14": 0,
+          "Attributes15": 0,
+          "Attributes16": 0,
+          "Attributes17": 0,
+          "DifficultyID": 0,
+          "CastingTimeIndex": 16,
+          "DurationIndex": 0,
+          "PvPDurationIndex": 0,
+          "RangeIndex": 5,
+          "SchoolMask": 32,
+          "Speed": 20.0,
+          "LaunchDelay": 0.0,
+          "MinDuration": 0.0,
+          "SpellIconFileDataID": 237567,
+          "ActiveIconFileDataID": 0,
+          "ContentTuningID": 0,
+          "ShowFutureSpellPlayerConditionID": 0,
+          "SpellVisualScript": 0,
+          "ActiveSpellVisualScript": 0,
+          "SpellID": 319294,
+          "SpellAttr1_value": 0,
+          "IsChanneled_by_TC_AttributesEx_mask_0x44": false
+        }
+      ],
+      "SpellCooldowns": [],
+      "SpellCategories": [
+        {
+          "ID": 90323,
+          "DifficultyID": 0,
+          "Category": 0,
+          "DefenseType": 1,
+          "DiminishType": 0,
+          "DispelType": 0,
+          "Mechanic": 0,
+          "PreventionType": 0,
+          "StartRecoveryCategory": 0,
+          "ChargeCategory": 0,
+          "SpellID": 319294
+        }
+      ],
+      "SpellCastTimes": [
+        {
+          "lookup_id": 16,
+          "rows": [
+            {
+              "ID": 16,
+              "Base": 1500,
+              "Minimum": 1500
+            }
+          ]
+        }
+      ],
+      "SpellDuration": [
+        {
+          "lookup_id": 0,
+          "rows": []
+        }
+      ]
+    },
+    {
+      "spell_id": 319310,
+      "effects": [
+        {
+          "ID": 805695,
+          "EffectAura": 53,
+          "DifficultyID": 0,
+          "EffectIndex": 0,
+          "Effect": 6,
+          "EffectAmplitude": 0.5,
+          "EffectAttributes": 0,
+          "EffectAuraPeriod": 1000,
+          "EffectBonusCoefficient": 0.10000000149011612,
+          "EffectChainAmplitude": 1.0,
+          "EffectChainTargets": 0,
+          "EffectItemType": 0,
+          "EffectMechanic": 0,
+          "EffectPointsPerResource": 0.0,
+          "EffectPosFacing": 0.0,
+          "EffectRealPointsPerLevel": 0.0,
+          "EffectTriggerSpell": 0,
+          "BonusCoefficientFromAP": 0.0,
+          "PvpMultiplier": 1.0,
+          "Coefficient": 0.0,
+          "Variance": 0.0,
+          "ResourceCoefficient": 0.0,
+          "GroupSizeBasePointsCoefficient": 1.0,
+          "EffectBasePoints": 1.5,
+          "ScalingClass": 0,
+          "TargetNodeGraph": 0,
+          "EffectMiscValue1": 0,
+          "EffectMiscValue2": 0,
+          "EffectRadiusIndex1": 0,
+          "EffectRadiusIndex2": 0,
+          "EffectSpellClassMask1": 0,
+          "EffectSpellClassMask2": 0,
+          "EffectSpellClassMask3": 0,
+          "EffectSpellClassMask4": 0,
+          "ImplicitTarget1": 6,
+          "ImplicitTarget2": 0,
+          "SpellID": 319310
+        }
+      ],
+      "SpellMisc": [
+        {
+          "ID": 393913,
+          "Attributes1": 65536,
+          "Attributes2": 18436,
+          "Attributes3": 0,
+          "Attributes4": 0,
+          "Attributes5": 0,
+          "Attributes6": 0,
+          "Attributes7": 0,
+          "Attributes8": 0,
+          "Attributes9": 0,
+          "Attributes10": 0,
+          "Attributes11": 0,
+          "Attributes12": 0,
+          "Attributes13": 0,
+          "Attributes14": 0,
+          "Attributes15": 0,
+          "Attributes16": 0,
+          "Attributes17": 0,
+          "DifficultyID": 0,
+          "CastingTimeIndex": 1,
+          "DurationIndex": 28,
+          "PvPDurationIndex": 0,
+          "RangeIndex": 3,
+          "SchoolMask": 32,
+          "Speed": 0.0,
+          "LaunchDelay": 0.0,
+          "MinDuration": 0.0,
+          "SpellIconFileDataID": 2576086,
+          "ActiveIconFileDataID": 0,
+          "ContentTuningID": 0,
+          "ShowFutureSpellPlayerConditionID": 0,
+          "SpellVisualScript": 0,
+          "ActiveSpellVisualScript": 0,
+          "SpellID": 319310,
+          "SpellAttr1_value": 18436,
+          "IsChanneled_by_TC_AttributesEx_mask_0x44": true
+        }
+      ],
+      "SpellCooldowns": [
+        {
+          "ID": 61989,
+          "DifficultyID": 0,
+          "CategoryRecoveryTime": 0,
+          "RecoveryTime": 0,
+          "StartRecoveryTime": 1500,
+          "AuraSpellID": 0,
+          "SpellID": 319310
+        }
+      ],
+      "SpellCategories": [
+        {
+          "ID": 90326,
+          "DifficultyID": 0,
+          "Category": 0,
+          "DefenseType": 1,
+          "DiminishType": 0,
+          "DispelType": 1,
+          "Mechanic": 0,
+          "PreventionType": 1,
+          "StartRecoveryCategory": 133,
+          "ChargeCategory": 0,
+          "SpellID": 319310
+        }
+      ],
+      "SpellCastTimes": [
+        {
+          "lookup_id": 1,
+          "rows": [
+            {
+              "ID": 1,
+              "Base": 0,
+              "Minimum": 0
+            }
+          ]
+        }
+      ],
+      "SpellDuration": [
+        {
+          "lookup_id": 28,
+          "rows": [
+            {
+              "ID": 28,
+              "Duration": 5000,
+              "MaxDuration": 5000,
+              "DurationPerResource": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "spell_id": 322352,
+      "effects": [
+        {
+          "ID": 810634,
+          "EffectAura": 56,
+          "DifficultyID": 0,
+          "EffectIndex": 0,
+          "Effect": 6,
+          "EffectAmplitude": 0.0,
+          "EffectAttributes": 0,
+          "EffectAuraPeriod": 0,
+          "EffectBonusCoefficient": 0.0,
+          "EffectChainAmplitude": 1.0,
+          "EffectChainTargets": 0,
+          "EffectItemType": 0,
+          "EffectMechanic": 0,
+          "EffectPointsPerResource": 0.0,
+          "EffectPosFacing": 0.0,
+          "EffectRealPointsPerLevel": 0.0,
+          "EffectTriggerSpell": 0,
+          "BonusCoefficientFromAP": 0.0,
+          "PvpMultiplier": 1.0,
+          "Coefficient": 0.0,
+          "Variance": 0.0,
+          "ResourceCoefficient": 0.0,
+          "GroupSizeBasePointsCoefficient": 1.0,
+          "EffectBasePoints": 0.0,
+          "ScalingClass": 0,
+          "TargetNodeGraph": 0,
+          "EffectMiscValue1": 41200,
+          "EffectMiscValue2": 1,
+          "EffectRadiusIndex1": 0,
+          "EffectRadiusIndex2": 0,
+          "EffectSpellClassMask1": 0,
+          "EffectSpellClassMask2": 0,
+          "EffectSpellClassMask3": 0,
+          "EffectSpellClassMask4": 0,
+          "ImplicitTarget1": 1,
+          "ImplicitTarget2": 0,
+          "SpellID": 322352
+        }
+      ],
+      "SpellMisc": [
+        {
+          "ID": 396930,
+          "Attributes1": 128,
+          "Attributes2": 0,
+          "Attributes3": 0,
+          "Attributes4": 0,
+          "Attributes5": 0,
+          "Attributes6": 0,
+          "Attributes7": 0,
+          "Attributes8": 0,
+          "Attributes9": 0,
+          "Attributes10": 0,
+          "Attributes11": 0,
+          "Attributes12": 0,
+          "Attributes13": 0,
+          "Attributes14": 0,
+          "Attributes15": 0,
+          "Attributes16": 0,
+          "Attributes17": 0,
+          "DifficultyID": 0,
+          "CastingTimeIndex": 316,
+          "DurationIndex": 21,
+          "PvPDurationIndex": 0,
+          "RangeIndex": 1,
+          "SchoolMask": 1,
+          "Speed": 0.0,
+          "LaunchDelay": 0.0,
+          "MinDuration": 0.0,
+          "SpellIconFileDataID": 136243,
+          "ActiveIconFileDataID": 0,
+          "ContentTuningID": 0,
+          "ShowFutureSpellPlayerConditionID": 0,
+          "SpellVisualScript": 0,
+          "ActiveSpellVisualScript": 0,
+          "SpellID": 322352,
+          "SpellAttr1_value": 0,
+          "IsChanneled_by_TC_AttributesEx_mask_0x44": false
+        }
+      ],
+      "SpellCooldowns": [],
+      "SpellCategories": [],
+      "SpellCastTimes": [
+        {
+          "lookup_id": 316,
+          "rows": [
+            {
+              "ID": 316,
+              "Base": 4500,
+              "Minimum": 4500
+            }
+          ]
+        }
+      ],
+      "SpellDuration": [
+        {
+          "lookup_id": 21,
+          "rows": [
+            {
+              "ID": 21,
+              "Duration": -1,
+              "MaxDuration": -1,
+              "DurationPerResource": 0
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source_semantics": {
+    "IsChanneled": "SpellInfo.cpp:1894-1896 tests SpellAttr1(SPELL_ATTR1_IS_CHANNELLED | SPELL_ATTR1_IS_SELF_CHANNELLED). Values are 0x04/0x40; parsed SpellMisc Attributes2 is C++ Attributes[1].",
+    "effect2": "SPELL_EFFECT_SCHOOL_DAMAGE",
+    "aura53": "SPELL_AURA_PERIODIC_LEECH",
+    "implicit_target6": "TARGET_UNIT_TARGET_ENEMY",
+    "source_root": "TrinityCore",
+    "source_git_head": "2ce3ec2216f642850f1aa6c9a7a93c99f07666e9",
+    "schema_header_sha256": {
+      "DB2LoadInfo.h": "25268c9ffab118e2123d690e2f204abd2d8a6413b9b08a68513d081acd8a075b",
+      "DB2Metadata.h": "8ab473bb9d6a2ad15f79321a6b2a22dda28bcf882549351194b9b23dadcc35b7"
+    }
+  },
+  "limits": [
+    "Missing rows in encrypted or unreadable sections are not absence proofs.",
+    "Client cooldown metadata does not recover the server AI scheduler initial delay or repeat policy.",
+    "SpellEffect schema label WOWSTATIC_12_1_5_70077 alone is not proof of exact client build.",
+    "No live worldserver invocation, runtime mutation, DB write, publication or PR change was performed."
+  ]
+}
