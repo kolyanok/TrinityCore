@@ -1,0 +1,79 @@
+{
+  "status": "passed",
+  "production_SQL_writes": false,
+  "SQL_generator": "actual WoWQuest sql wowhead CLI bundle",
+  "sql_sha256": "c6eb93e645611c9bd2e15987e9f434bbda78c02b276cb3d089b4eaadd5179ce1",
+  "sql_bytes": 775,
+  "manifest_sha256": "dfce181eb1883a2a64a55d4cf0e0cea810f4d88a36dd5f6388a345e1622723d1",
+  "source_world": "world",
+  "schemas": [
+    "wq_whgen_badc2a3677d0_baseline",
+    "wq_whgen_badc2a3677d0_chance",
+    "wq_whgen_badc2a3677d0_condition"
+  ],
+  "checks": [
+    {
+      "fixture": "baseline",
+      "check": "all selected state identical after repeat application",
+      "passed": true
+    },
+    {
+      "fixture": "baseline",
+      "check": "exact chance-only transition",
+      "passed": true,
+      "before_chance": 10.0,
+      "after_chance": 4.940000057220459
+    },
+    {
+      "fixture": "baseline",
+      "check": "all native bindings, item semantics, comments and conditions preserved",
+      "passed": true
+    },
+    {
+      "fixture": "chance",
+      "check": "all selected state identical after repeat application",
+      "passed": true
+    },
+    {
+      "fixture": "chance",
+      "check": "post-export foreign state prevents the proposal",
+      "passed": true,
+      "before_chance": 37.5,
+      "after_chance": 37.5
+    },
+    {
+      "fixture": "chance",
+      "check": "all native bindings, item semantics, comments and conditions preserved",
+      "passed": true
+    },
+    {
+      "fixture": "condition",
+      "check": "all selected state identical after repeat application",
+      "passed": true
+    },
+    {
+      "fixture": "condition",
+      "check": "post-export foreign state prevents the proposal",
+      "passed": true,
+      "before_chance": 10.0,
+      "after_chance": 10.0
+    },
+    {
+      "fixture": "condition",
+      "check": "all native bindings, item semantics, comments and conditions preserved",
+      "passed": true
+    },
+    {
+      "fixture": "source",
+      "check": "source-world state and frozen export bytes unchanged",
+      "passed": true
+    }
+  ],
+  "source_selected_state_sha256": "909ede515c9955866e655d3f196651d0063eb43ee9ff9fe7cdd1ae5feb39033a",
+  "isolated_schemas_dropped": [
+    "wq_whgen_badc2a3677d0_baseline",
+    "wq_whgen_badc2a3677d0_chance",
+    "wq_whgen_badc2a3677d0_condition"
+  ],
+  "checks_count": 10
+}

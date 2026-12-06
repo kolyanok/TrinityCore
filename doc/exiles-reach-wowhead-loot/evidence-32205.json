@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "pr": 32205,
+  "issue": 32187,
+  "expected_head": "c58899e93867101d826dcffac7fc5da197c44077",
+  "migration": "9999_99_99_45_world.sql",
+  "migration_sha256": "8d3a40e767390e7f2f6869075306d6795e435f8a10c8724bb2467c11b2a32502",
+  "retrieval_method": "ordinary HTTPS GET; no challenge bypass; bounded JSON Listview parsing without JavaScript execution",
+  "source_branch": "Retail URL namespace; sample collection build unknown",
+  "records": [
+    {
+      "npc_id": 160394,
+      "item_id": 3167,
+      "count": 20610,
+      "out_of": 31082,
+      "aggregate_percent": 66.30847435814941,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 0
+      },
+      "url": "https://www.wowhead.com/npc=160394/barrow-spider",
+      "retrieved_at": "2026-12-06T01:50:33.248353+00:00",
+      "raw_sha256": "f2c306881db38744fe0ebeb530bfb74710eec3d6aa59dcfc92bfc22553c90f46",
+      "raw_byte_count": 76830,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 0,
+      "new_server_proposal": 66.31,
+      "GroupId": 1,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": false,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    },
+    {
+      "npc_id": 160394,
+      "item_id": 3931,
+      "count": 10407,
+      "out_of": 31082,
+      "aggregate_percent": 33.48240138987195,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 1
+      },
+      "url": "https://www.wowhead.com/npc=160394/barrow-spider",
+      "retrieved_at": "2026-12-06T01:50:33.248353+00:00",
+      "raw_sha256": "f2c306881db38744fe0ebeb530bfb74710eec3d6aa59dcfc92bfc22553c90f46",
+      "raw_byte_count": 76830,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 0,
+      "new_server_proposal": 33.48,
+      "GroupId": 1,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": false,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    },
+    {
+      "npc_id": 160394,
+      "item_id": 175244,
+      "count": 1537,
+      "out_of": 31082,
+      "aggregate_percent": 4.944984235248697,
+      "eligibility": "unknown",
+      "specificDrop": true,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 2
+      },
+      "url": "https://www.wowhead.com/npc=160394/barrow-spider",
+      "retrieved_at": "2026-12-06T01:50:33.248353+00:00",
+      "raw_sha256": "f2c306881db38744fe0ebeb530bfb74710eec3d6aa59dcfc92bfc22553c90f46",
+      "raw_byte_count": 76830,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 10,
+      "new_server_proposal": 4.94,
+      "GroupId": 0,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": true,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    }
+  ],
+  "retained_or_pending": [
+    {
+      "npc_id": 160433,
+      "item_id": 3167,
+      "count": 44871,
+      "out_of": 44917,
+      "aggregate_percent": 99.89758888616782,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 0
+      },
+      "url": "https://www.wowhead.com/npc=160433/barrow-spiderling",
+      "retrieved_at": "2026-12-06T01:50:35.204432+00:00",
+      "raw_sha256": "0483eb14cfeab185687e89ac5e1824d3b7cefb4162eef34015a376bbc17189d7",
+      "raw_byte_count": 72295,
+      "content_build": null,
+      "game_version": "retail",
+      "server_chance_retained": 100,
+      "decision": "Near-100% aggregate is compatible with the existing proposed guarantee; no0.1% failure mechanic inferred."
+    }
+  ],
+  "captured_native_facts": "Retail build71263 source/item/count pairs, native bindings and existing grouped/independent server proposals are documented in the original PR evidence.",
+  "policies": [
+    "Retain already proposed joint grouping; aggregate rows do not establish independence/exclusivity.",
+    "Grouped siblings are compare-and-set together, including exact comments and absence of extra group rows.",
+    "Do not infer class/quest/once-only eligibility from specificDrop/specs or comments.",
+    "Near-100% Worg/Spiderling proposals and special/class-dependent rows are retained, with observed aggregates documented separately."
+  ],
+  "limitations": [
+    "Ratios are Wowhead population observations, not identified per-eligible-kill probabilities.",
+    "SpecificDrop/specs/comment fields are review clues; no class/quest/first-kill/repeatability rules are inferred.",
+    "The existing group model is retained as an explicit server proposal; marginal percentages alone do not prove joint-drop behavior.",
+    "The older search-index ring count1525/30891 is not the fresh snapshot used for this migration.",
+    "No in-client loot-distribution validation is claimed."
+  ],
+  "ring_cross_check": {
+    "count": 1537,
+    "out_of": 31082,
+    "source": {
+      "kind": "normalized_from_raw",
+      "url": "https://www.wowhead.com/item=175244/spider-eye-ring",
+      "retrieved_at": "2026-12-06T01:50:43.499082+00:00",
+      "game_version": "retail",
+      "content_build": null,
+      "raw_sha256": "a2f46fb0bda42bb3dc41dcf87f0eae5ef3c989fd95b929cf412f6a14928d3302",
+      "raw_byte_count": 633666,
+      "provenance": {
+        "provider": "ordinary_https_get",
+        "raw_file": "raw/item-175244.html",
+        "manifest": "retrieval-manifest.json",
+        "listview_total_count": null,
+        "build_uncertainty": "URL namespace does not establish server build or sample collection build."
+      }
+    },
+    "row_ref": {
+      "view_id": "dropped-by",
+      "index": 0
+    }
+  },
+  "native_validation": {
+    "status": "passed",
+    "checks": 40,
+    "scratch_schemas_created_and_dropped": 13,
+    "production_SQL_writes": false,
+    "pristine_changes": 6,
+    "current_source_targets_preserved": 6,
+    "native_result_sha256": "cde75e795be1fabeb8e3963ed4b9f6b259e79bd0dc9aac7133fafe54a355b11d",
+    "files": [
+      {
+        "pr": 32208,
+        "file": "9999_99_99_44_world.sql",
+        "sha256": "b380963dd4918189dd2997f94a048d04ce679c1b90d3b352bd57b00c5650f01b"
+      },
+      {
+        "pr": 32205,
+        "file": "9999_99_99_45_world.sql",
+        "sha256": "8d3a40e767390e7f2f6869075306d6795e435f8a10c8724bb2467c11b2a32502"
+      }
+    ]
+  }
+}

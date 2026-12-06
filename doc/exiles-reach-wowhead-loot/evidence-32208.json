@@ -1,0 +1,240 @@
+{
+  "schema_version": 1,
+  "pr": 32208,
+  "issue": 32190,
+  "expected_head": "befec4f64ce2115547e47ab37fb803ee26d0e021",
+  "migration": "9999_99_99_44_world.sql",
+  "migration_sha256": "b380963dd4918189dd2997f94a048d04ce679c1b90d3b352bd57b00c5650f01b",
+  "retrieval_method": "ordinary HTTPS GET; no challenge bypass; bounded JSON Listview parsing without JavaScript execution",
+  "source_branch": "Retail URL namespace; sample collection build unknown",
+  "records": [
+    {
+      "npc_id": 152571,
+      "item_id": 4775,
+      "count": 2845,
+      "out_of": 6258,
+      "aggregate_percent": 45.46180888462768,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 0
+      },
+      "url": "https://www.wowhead.com/npc=152571/harpy-snatcher",
+      "retrieved_at": "2026-12-06T01:49:29.564388+00:00",
+      "raw_sha256": "607a5003719edf627c2ccd17cec2814b1bde0fa92380e3f89c7805c8fd893457",
+      "raw_byte_count": 85013,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 25,
+      "new_server_proposal": 45.46,
+      "GroupId": 1,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": false,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    },
+    {
+      "npc_id": 152571,
+      "item_id": 4776,
+      "count": 875,
+      "out_of": 6258,
+      "aggregate_percent": 13.982102908277405,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 1
+      },
+      "url": "https://www.wowhead.com/npc=152571/harpy-snatcher",
+      "retrieved_at": "2026-12-06T01:49:29.564388+00:00",
+      "raw_sha256": "607a5003719edf627c2ccd17cec2814b1bde0fa92380e3f89c7805c8fd893457",
+      "raw_byte_count": 85013,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 25,
+      "new_server_proposal": 13.98,
+      "GroupId": 1,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": false,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    },
+    {
+      "npc_id": 152843,
+      "item_id": 4775,
+      "count": 2696,
+      "out_of": 6067,
+      "aggregate_percent": 44.4371188396242,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 0
+      },
+      "url": "https://www.wowhead.com/npc=152843/harpy-boltcaller",
+      "retrieved_at": "2026-12-06T01:50:26.966602+00:00",
+      "raw_sha256": "e791cbf62daff970487da34288d82be0b1b7b62cb748f7ddf8f379fb81e859fb",
+      "raw_byte_count": 83783,
+      "content_build": null,
+      "game_version": "retail",
+      "old_server_proposal": 25,
+      "new_server_proposal": 44.44,
+      "GroupId": 1,
+      "change_policy": {
+        "decision": "manual_aggregate_approximation",
+        "eligibility": "unknown",
+        "meaning": "Use rounded population aggregate as reviewable server tuning; not a claim of Retail per-eligible-kill probability.",
+        "specificDrop_reviewed": false,
+        "group_model": "Preserve the already proposed native group; do not infer a new joint distribution."
+      }
+    }
+  ],
+  "retained_or_pending": [
+    {
+      "npc_id": 152843,
+      "item_id": 174817,
+      "count": 171,
+      "out_of": 6067,
+      "aggregate_percent": 2.818526454590407,
+      "eligibility": "unknown",
+      "specificDrop": true,
+      "specs": [
+        262,
+        253,
+        1448,
+        1465,
+        254,
+        1444,
+        264,
+        255,
+        263,
+        1467,
+        1468,
+        1473
+      ],
+      "row_ref": {
+        "view_id": "drops",
+        "index": 4
+      },
+      "url": "https://www.wowhead.com/npc=152843/harpy-boltcaller",
+      "retrieved_at": "2026-12-06T01:50:26.966602+00:00",
+      "raw_sha256": "e791cbf62daff970487da34288d82be0b1b7b62cb748f7ddf8f379fb81e859fb",
+      "raw_byte_count": 83783,
+      "content_build": null,
+      "game_version": "retail",
+      "server_chance_retained": 25,
+      "decision": "Class/spec-dependent aggregate; do not derive an eligible-class rate from the pooled percentage."
+    },
+    {
+      "npc_id": 156986,
+      "item_id": 175240,
+      "count": 4188,
+      "out_of": 4327,
+      "aggregate_percent": 96.78761266466374,
+      "eligibility": "unknown",
+      "specificDrop": true,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 21
+      },
+      "url": "https://www.wowhead.com/npc=156986/ogre-taskmaster",
+      "retrieved_at": "2026-12-06T01:50:31.127332+00:00",
+      "raw_sha256": "90e790fa03ce1849cd161a7207e85094e2e7e0db8a528a13a69fe1834bd4fbb4",
+      "raw_byte_count": 103228,
+      "content_build": null,
+      "game_version": "retail",
+      "server_chance_retained": 100,
+      "decision": "specificDrop flagged and eligibility unknown; retain explicit existing proposal pending review."
+    },
+    {
+      "npc_id": 152998,
+      "item_id": 3299,
+      "count": 33059,
+      "out_of": 33091,
+      "aggregate_percent": 99.90329696896437,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 0
+      },
+      "url": "https://www.wowhead.com/npc=152998/hunting-worg",
+      "retrieved_at": "2026-12-06T01:50:28.912937+00:00",
+      "raw_sha256": "88911c10e9b81d08689a398f49cb3967ec893b922f2bf1ebf7ab74860b50cb9d",
+      "raw_byte_count": 88419,
+      "content_build": null,
+      "game_version": "retail",
+      "server_chance_retained": 100,
+      "decision": "Near-100% aggregate is compatible with the existing proposed guarantee; no0.1% failure mechanic inferred."
+    },
+    {
+      "npc_id": 152843,
+      "item_id": 4776,
+      "count": 928,
+      "out_of": 6067,
+      "aggregate_percent": 15.295862864677765,
+      "eligibility": "unknown",
+      "specificDrop": false,
+      "specs": null,
+      "row_ref": {
+        "view_id": "drops",
+        "index": 1
+      },
+      "url": "https://www.wowhead.com/npc=152843/harpy-boltcaller",
+      "retrieved_at": "2026-12-06T01:50:26.966602+00:00",
+      "raw_sha256": "e791cbf62daff970487da34288d82be0b1b7b62cb748f7ddf8f379fb81e859fb",
+      "raw_byte_count": 83783,
+      "content_build": null,
+      "game_version": "retail",
+      "server_chance_retained": null,
+      "decision": "Additional Wowhead source/item pair recorded; no new row or joint-drop model in this minimal follow-up."
+    }
+  ],
+  "captured_native_facts": "Retail build71263 source/item/count pairs, native bindings and existing grouped/independent server proposals are documented in the original PR evidence.",
+  "policies": [
+    "Retain already proposed joint grouping; aggregate rows do not establish independence/exclusivity.",
+    "Grouped siblings are compare-and-set together, including exact comments and absence of extra group rows.",
+    "Do not infer class/quest/once-only eligibility from specificDrop/specs or comments.",
+    "Near-100% Worg/Spiderling proposals and special/class-dependent rows are retained, with observed aggregates documented separately."
+  ],
+  "limitations": [
+    "Ratios are Wowhead population observations, not identified per-eligible-kill probabilities.",
+    "SpecificDrop/specs/comment fields are review clues; no class/quest/first-kill/repeatability rules are inferred.",
+    "The existing group model is retained as an explicit server proposal; marginal percentages alone do not prove joint-drop behavior.",
+    "The older search-index ring count1525/30891 is not the fresh snapshot used for this migration.",
+    "No in-client loot-distribution validation is claimed."
+  ],
+  "native_validation": {
+    "status": "passed",
+    "checks": 40,
+    "scratch_schemas_created_and_dropped": 13,
+    "production_SQL_writes": false,
+    "pristine_changes": 6,
+    "current_source_targets_preserved": 6,
+    "native_result_sha256": "cde75e795be1fabeb8e3963ed4b9f6b259e79bd0dc9aac7133fafe54a355b11d",
+    "files": [
+      {
+        "pr": 32208,
+        "file": "9999_99_99_44_world.sql",
+        "sha256": "b380963dd4918189dd2997f94a048d04ce679c1b90d3b352bd57b00c5650f01b"
+      },
+      {
+        "pr": 32205,
+        "file": "9999_99_99_45_world.sql",
+        "sha256": "8d3a40e767390e7f2f6869075306d6795e435f8a10c8724bb2467c11b2a32502"
+      }
+    ]
+  }
+}

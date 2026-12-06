@@ -1,0 +1,983 @@
+{
+  "status": "passed",
+  "source_world": "world",
+  "production_SQL_writes": false,
+  "prs": [
+    32208,
+    32205
+  ],
+  "column_reference_snapshot_sha256": "a46ab2a7d1524058d4c79180796341a016dafae9c185db083368c0431c376bdc",
+  "current_fixture": "Verbatim selected source-world rows; original PR SQL and canonical fixture seeding are not applied.",
+  "controlled_fixtures": "Pristine uses exact original PR SQL; foreign variants intentionally seed the declared canonical rows in scratch only before changing one policy field.",
+  "schema_names": [
+    "wq_wh_1652e8cae565_pristine",
+    "wq_wh_1652e8cae565_current",
+    "wq_wh_1652e8cae565_chance",
+    "wq_wh_1652e8cae565_count",
+    "wq_wh_1652e8cae565_group",
+    "wq_wh_1652e8cae565_quest",
+    "wq_wh_1652e8cae565_lootmode",
+    "wq_wh_1652e8cae565_comment",
+    "wq_wh_1652e8cae565_foreignbinding",
+    "wq_wh_1652e8cae565_condition",
+    "wq_wh_1652e8cae565_extragroup",
+    "wq_wh_1652e8cae565_partialsibling",
+    "wq_wh_1652e8cae565_alreadyapplied"
+  ],
+  "files": [
+    {
+      "pr": 32208,
+      "file": "9999_99_99_44_world.sql",
+      "sha256": "b380963dd4918189dd2997f94a048d04ce679c1b90d3b352bd57b00c5650f01b"
+    },
+    {
+      "pr": 32205,
+      "file": "9999_99_99_45_world.sql",
+      "sha256": "8d3a40e767390e7f2f6869075306d6795e435f8a10c8724bb2467c11b2a32502"
+    }
+  ],
+  "checks": [
+    {
+      "fixture": "pristine",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "pristine",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [
+        {
+          "Entry": 152571,
+          "Item": 4775,
+          "old": 25.0,
+          "new": 45.459999084472656
+        },
+        {
+          "Entry": 152571,
+          "Item": 4776,
+          "old": 25.0,
+          "new": 13.979999542236328
+        },
+        {
+          "Entry": 152843,
+          "Item": 4775,
+          "old": 25.0,
+          "new": 44.439998626708984
+        },
+        {
+          "Entry": 160394,
+          "Item": 3167,
+          "old": 0.0,
+          "new": 66.30999755859375
+        },
+        {
+          "Entry": 160394,
+          "Item": 3931,
+          "old": 0.0,
+          "new": 33.47999954223633
+        },
+        {
+          "Entry": 160394,
+          "Item": 175244,
+          "old": 10.0,
+          "new": 4.940000057220459
+        }
+      ],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        }
+      ],
+      "unchanged_target_rows": 0
+    },
+    {
+      "fixture": "pristine",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "current",
+      "check": "verbatim selected live data copied without original SQL or normalization",
+      "passed": true
+    },
+    {
+      "fixture": "current",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "current",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:4775",
+            "noncanonical_comment:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:3167",
+            "noncanonical_comment:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "current",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "chance",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "chance",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:4775",
+            "noncanonical_chance:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:3167",
+            "noncanonical_chance:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "chance",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "count",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "count",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_MinCount:4775",
+            "custom_MaxCount:4775",
+            "custom_MinCount:4776",
+            "custom_MaxCount:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_MinCount:4775",
+            "custom_MaxCount:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_MinCount:3167",
+            "custom_MaxCount:3167",
+            "custom_MinCount:3931",
+            "custom_MaxCount:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_MinCount:175244",
+            "custom_MaxCount:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "count",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "group",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "group",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members",
+            "missing_or_duplicate_item:4775",
+            "missing_or_duplicate_item:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members",
+            "missing_or_duplicate_item:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members",
+            "missing_or_duplicate_item:3167",
+            "missing_or_duplicate_item:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members",
+            "missing_or_duplicate_item:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "group",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "quest",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "quest",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_QuestRequired:4775",
+            "custom_QuestRequired:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_QuestRequired:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_QuestRequired:3167",
+            "custom_QuestRequired:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_QuestRequired:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "quest",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "lootmode",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "lootmode",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_LootMode:4775",
+            "custom_LootMode:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_LootMode:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_LootMode:3167",
+            "custom_LootMode:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "custom_LootMode:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "lootmode",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "comment",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "comment",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:4775",
+            "noncanonical_comment:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:3167",
+            "noncanonical_comment:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_comment:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "comment",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "foreignbinding",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "foreignbinding",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_foreign_native_binding"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_foreign_native_binding"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_foreign_native_binding"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_foreign_native_binding"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "foreignbinding",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "condition",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "condition",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "existing_item_eligibility_condition"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "existing_item_eligibility_condition"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "existing_item_eligibility_condition"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "existing_item_eligibility_condition"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "condition",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "extragroup",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "extragroup",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [
+        {
+          "Entry": 160394,
+          "Item": 175244,
+          "old": 10.0,
+          "new": 4.940000057220459
+        }
+      ],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "missing_or_extra_group_members"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        }
+      ],
+      "unchanged_target_rows": 5
+    },
+    {
+      "fixture": "extragroup",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "partialsibling",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "partialsibling",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [
+        {
+          "Entry": 152843,
+          "Item": 4775,
+          "old": 25.0,
+          "new": 44.439998626708984
+        },
+        {
+          "Entry": 160394,
+          "Item": 175244,
+          "old": 10.0,
+          "new": 4.940000057220459
+        }
+      ],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:4775"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:3167"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": true,
+          "skip_reasons": []
+        }
+      ],
+      "unchanged_target_rows": 4
+    },
+    {
+      "fixture": "partialsibling",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    },
+    {
+      "fixture": "alreadyapplied",
+      "check": "all selected table state identical on repeat",
+      "passed": true
+    },
+    {
+      "fixture": "alreadyapplied",
+      "check": "exact expected CAS transitions; no other row or field changes",
+      "passed": true,
+      "changes": [],
+      "input_eligibility": [
+        {
+          "Entry": 152571,
+          "GroupId": 1,
+          "items": [
+            4775,
+            4776
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:4775",
+            "noncanonical_comment:4775",
+            "noncanonical_chance:4776",
+            "noncanonical_comment:4776"
+          ]
+        },
+        {
+          "Entry": 152843,
+          "GroupId": 1,
+          "items": [
+            4775
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:4775",
+            "noncanonical_comment:4775"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 1,
+          "items": [
+            3167,
+            3931
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:3167",
+            "noncanonical_comment:3167",
+            "noncanonical_chance:3931",
+            "noncanonical_comment:3931"
+          ]
+        },
+        {
+          "Entry": 160394,
+          "GroupId": 0,
+          "items": [
+            175244
+          ],
+          "eligible": false,
+          "skip_reasons": [
+            "noncanonical_chance:175244",
+            "noncanonical_comment:175244"
+          ]
+        }
+      ],
+      "unchanged_target_rows": 6
+    },
+    {
+      "fixture": "alreadyapplied",
+      "check": "native/custom source bindings, counts, conditions and excluded rates preserved",
+      "passed": true
+    }
+  ],
+  "source_selected_state_sha256": "71266fe3e8022178e37f6ffdb94524321ac1282b38fdad9faca1bb75dc5076ee",
+  "isolated_schemas_dropped": [
+    "wq_wh_1652e8cae565_pristine",
+    "wq_wh_1652e8cae565_current",
+    "wq_wh_1652e8cae565_chance",
+    "wq_wh_1652e8cae565_count",
+    "wq_wh_1652e8cae565_group",
+    "wq_wh_1652e8cae565_quest",
+    "wq_wh_1652e8cae565_lootmode",
+    "wq_wh_1652e8cae565_comment",
+    "wq_wh_1652e8cae565_foreignbinding",
+    "wq_wh_1652e8cae565_condition",
+    "wq_wh_1652e8cae565_extragroup",
+    "wq_wh_1652e8cae565_partialsibling",
+    "wq_wh_1652e8cae565_alreadyapplied"
+  ],
+  "checks_count": 40
+}

@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "package_version": "0.10.0",
+  "unit_tests": {
+    "run": 455,
+    "status": "passed",
+    "skipped": 1
+  },
+  "independent_review_checks": 73,
+  "raw_pages": 20,
+  "CLI_raw_imports": 20,
+  "live_product_fetch": {
+    "status": "passed",
+    "url": "https://www.wowhead.com/item=175244",
+    "record_count": 1
+  },
+  "native_PR_SQL": {
+    "checks": 40,
+    "scratch_schemas": 13,
+    "status": "passed"
+  },
+  "native_generated_SQL": {
+    "checks": 10,
+    "scratch_schemas": 3,
+    "status": "passed"
+  },
+  "production_SQL_writes": false,
+  "module_sha256": "daaeba0cfc810e44ea93acd276da9bb88088c0bc97a6317522703fe043246c50",
+  "limitations": [
+    "Aggregate estimates remain review proposals; sample eligibility/collection build unknown.",
+    "Grouped rows remain manual review in the generic generator.",
+    "No new in-client loot-distribution replay."
+  ]
+}
