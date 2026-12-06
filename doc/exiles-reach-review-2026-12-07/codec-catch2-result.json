@@ -1,0 +1,17 @@
+{
+  "base_commit": "633af188abd846473abe08ed4180aa2dde964d3e",
+  "candidate_commit": "d08201f0425c4b9675c4b475aeeeaf886e325673",
+  "status": "passed",
+  "test_cases": 4,
+  "assertions": 43,
+  "framework": "Catch2 v3.15.2 pinned by upstream",
+  "scope": "Committed tests/game/QuestPackets.cpp linked to production QuestPackets, Packet, PacketUtilities, ByteBuffer and ObjectGuid. Existing common library provides normal support. This is not a full worldserver test or gameplay predicate validation.",
+  "source_sha256": {
+    "ByteBuffer.cpp": "00cf7f16c6133fe8bccdf7fcd5059650c8f20b229c169175a2efb10eee106f71",
+    "Packet.cpp": "f7f24ca5fcb02cf96c6879d7fad668d49e0c4c36f41c51444388b77e570f7bd7",
+    "ObjectGuid.cpp": "c3dd52d3a5f064b6f1ca6bca737067078c81340eea3230aafbf4678ee8eb4d3f",
+    "PacketUtilities.cpp": "5d27ad911b9d1df163c7692e8b287796afbedd5479455502aa3d82621183c878",
+    "QuestPackets.cpp": "899c396c27399eab5fab45d732fb198794859b20cda650146c34bdac731686ce",
+    "QuestPackets.h": "06233b1c04b4422c890251e04fe3d5d501c64981a223d9e26d46bd336725b5b7"
+  }
+}
