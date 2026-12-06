@@ -1,0 +1,548 @@
+{
+  "schema_version": 1,
+  "scope": {
+    "open_PRs_checked": 21,
+    "SQL_update_files_checked": 27,
+    "base_DDL_added_lines_checked": {
+      "32196_auth": 63,
+      "32196_hotfixes": 26
+    },
+    "changed_PRs": [
+      32185,
+      32194,
+      32199,
+      32201,
+      32205,
+      32208
+    ],
+    "changed_SQL_files": 6,
+    "converted_text_expressions": 135,
+    "binary_payloads_converted": 0
+  },
+  "files": [
+    {
+      "pr": 32208,
+      "before_head": "0fa70ef400cd0aaa7aae01840c329f65c65b9df2",
+      "path": "sql/updates/world/master/9999_99_99_44_world.sql",
+      "before_blob": "d16d7f331695c0c9d708696a548a320b7eb9e142",
+      "before_sha256": "b380963dd4918189dd2997f94a048d04ce679c1b90d3b352bd57b00c5650f01b",
+      "after_sha256": "fe1f683d4948448c50f85dc39e6f2724bb721f63bf4baa6819191577953d8885",
+      "text_replacements": 6,
+      "comment_annotations_updated": 0
+    },
+    {
+      "pr": 32205,
+      "before_head": "66a4b990d42e2aac04ffc9fa5143c882aee06422",
+      "path": "sql/updates/world/master/9999_99_99_45_world.sql",
+      "before_blob": "4ec8bbf239a17ec3d155f53526cbb299c357038c",
+      "before_sha256": "8d3a40e767390e7f2f6869075306d6795e435f8a10c8724bb2467c11b2a32502",
+      "after_sha256": "679c1a121ab6fa7d18391d8968b3844624c75ef40f8ee338f80556ba38801fd0",
+      "text_replacements": 6,
+      "comment_annotations_updated": 0
+    },
+    {
+      "pr": 32201,
+      "before_head": "e4dab0400c165d1c0e6eab6eeaa4f0e2b61a698b",
+      "path": "sql/updates/world/master/9999_99_99_43_world.sql",
+      "before_blob": "45537c6f419edfaaab3ccc7d7c39cc0d90b45bca",
+      "before_sha256": "4e84e6d4bcbecda0a37fbac585a2f3420ee25120a0235b00963f94efebb2cb82",
+      "after_sha256": "81ba0183ca577a0abfd58009b9f249faa213ccb88c959347c2a281f44670b262",
+      "text_replacements": 40,
+      "comment_annotations_updated": 1
+    },
+    {
+      "pr": 32199,
+      "before_head": "5db2925785103222e18017767a3c25cd3c7cf26b",
+      "path": "sql/updates/world/master/9999_99_99_42_world.sql",
+      "before_blob": "e5ed0cbc9f857c6528f7f10f01da95fa56b2b588",
+      "before_sha256": "4ad816e4db07318b79c3be751ff1a4296add708842b3fe82e4dada8e0ccfa92e",
+      "after_sha256": "6c32de9f506046f4991ad53a845ccceb109329f752cd78c83d9711113f81f2bf",
+      "text_replacements": 7,
+      "comment_annotations_updated": 1
+    },
+    {
+      "pr": 32194,
+      "before_head": "db5bbbde334196b84906da83298239100e0f3caa",
+      "path": "sql/updates/world/master/9999_99_99_40_world.sql",
+      "before_blob": "97ff77d850e41aa583925deb971ad7616d6a2fcf",
+      "before_sha256": "a9a26262e1535efbaca425c79322fb6f5b77c8363021a93286457f584a9fb9ec",
+      "after_sha256": "2484ce08378f397507616b9bba13ed23a9a0119298042366ec0ea4fd2412e0a8",
+      "text_replacements": 22,
+      "comment_annotations_updated": 1
+    },
+    {
+      "pr": 32185,
+      "before_head": "b8d0213412957942c151f3bcb95b0ce95ba9389e",
+      "path": "sql/updates/world/master/9999_99_99_41_world.sql",
+      "before_blob": "52ad3fb88a0f10c97b8c84efcecb747d988b4b13",
+      "before_sha256": "bf4bf23a2a0872bde64ec652692bd4a5f88b708527d348f52046f867235e0e26",
+      "after_sha256": "4ffe956018acf9437ffd838eb745da6439c947dd2343a9d47e18099027f3a062",
+      "text_replacements": 54,
+      "comment_annotations_updated": 1
+    }
+  ],
+  "literal_matrix": {
+    "status": "passed",
+    "checks": 1056,
+    "vectors": 66,
+    "charsets": [
+      "utf8mb4",
+      "latin1"
+    ],
+    "sql_modes": [
+      "STRICT_TRANS_TABLES",
+      "STRICT_TRANS_TABLES,NO_BACKSLASH_ESCAPES",
+      "STRICT_TRANS_TABLES,ANSI_QUOTES",
+      "STRICT_TRANS_TABLES,ANSI_QUOTES,NO_BACKSLASH_ESCAPES"
+    ],
+    "same_fields": [
+      "UTF8 bytes",
+      "OCTET_LENGTH",
+      "CHAR_LENGTH",
+      "CHARSET",
+      "COLLATION",
+      "COERCIBILITY"
+    ],
+    "input_hashes": {
+      "renderer": "5dea21ae497e292bcab35be523ea82659ef02e8bd085381bc22d717750f285c7",
+      "transformer": "0bebc6df0331bbfa9e0dbbf1cbe9dfbea52af2c4c41e9fb075010d3e43b7606e"
+    }
+  },
+  "migration_equivalence": {
+    "status": "passed",
+    "checks": 57,
+    "scratch_schemas_removed": 24,
+    "fixture_scope": "Controlled predecessor/current/foreign native table copies; not a full pristine TDB restoration.",
+    "source_world_unchanged": true,
+    "checks_detail": [
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "b2149978ba0017bf9902dfc8b9ec71406ef63d0436a29647b698455012bf31a6"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "5de7e21e6a78da2b73e76a93450b4a2f28bb695b36fc5368d742b6dd105f6530"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "all speech, gestures, locales, request/gossip and six rate proposals activate",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "bbe354098a7ad58bd2422e1f804d139510d72587b1542b0207776a6385ea1037"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "foreign keys, comments, translations, chances and conditions preserved",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "b2149978ba0017bf9902dfc8b9ec71406ef63d0436a29647b698455012bf31a6"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "5de7e21e6a78da2b73e76a93450b4a2f28bb695b36fc5368d742b6dd105f6530"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "all speech, gestures, locales, request/gossip and six rate proposals activate",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "bbe354098a7ad58bd2422e1f804d139510d72587b1542b0207776a6385ea1037"
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "utf8mb4",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "foreign keys, comments, translations, chances and conditions preserved",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "b2149978ba0017bf9902dfc8b9ec71406ef63d0436a29647b698455012bf31a6"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "current",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "5de7e21e6a78da2b73e76a93450b4a2f28bb695b36fc5368d742b6dd105f6530"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "pristine",
+        "check": "all speech, gestures, locales, request/gossip and six rate proposals activate",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "bbe354098a7ad58bd2422e1f804d139510d72587b1542b0207776a6385ea1037"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION",
+        "fixture": "foreign",
+        "check": "foreign keys, comments, translations, chances and conditions preserved",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "b2149978ba0017bf9902dfc8b9ec71406ef63d0436a29647b698455012bf31a6"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "current",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "5de7e21e6a78da2b73e76a93450b4a2f28bb695b36fc5368d742b6dd105f6530"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "pristine",
+        "check": "all speech, gestures, locales, request/gossip and six rate proposals activate",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "identical initial native fixture state",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "complete original/formatted selected-table values identical",
+        "passed": true,
+        "state_sha256": "bbe354098a7ad58bd2422e1f804d139510d72587b1542b0207776a6385ea1037"
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "original repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "formatted repeat application identical",
+        "passed": true
+      },
+      {
+        "charset": "latin1",
+        "sql_mode": "ONLY_FULL_GROUP_BY,STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,NO_ZERO_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION,NO_BACKSLASH_ESCAPES",
+        "fixture": "foreign",
+        "check": "foreign keys, comments, translations, chances and conditions preserved",
+        "passed": true
+      },
+      {
+        "check": "source-world selected state and migration bytes unchanged",
+        "passed": true
+      }
+    ]
+  },
+  "package": {
+    "version": "0.10.1",
+    "tests_run": 459,
+    "skipped": 1,
+    "status": "passed",
+    "renderer_sha256": "5dea21ae497e292bcab35be523ea82659ef02e8bd085381bc22d717750f285c7"
+  },
+  "production_SQL_writes": false,
+  "preserved": [
+    "Original text and client tokens",
+    "BINARY byte comparisons",
+    "Explicit collations",
+    "IDs, chances, counts, conditions and binding predicates",
+    "Existing binary/numeric values"
+  ],
+  "limits": [
+    "Fixture equivalence is not a full pristine TDB restoration.",
+    "No new gameplay or client distribution test is claimed.",
+    "Original immutable evidence links remain historical; this record maps the readable representations to the preceding SQL hashes."
+  ]
+}
