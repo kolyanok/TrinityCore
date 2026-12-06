@@ -1,0 +1,221 @@
+{
+  "base_commit": "633af188abd846473abe08ed4180aa2dde964d3e",
+  "native_cpp": {
+    "method": "Clang C++23, actual current upstream src/dep headers, no forced or binary PCH; syntax only, not full worldserver link",
+    "checks": [
+      {
+        "id": "query-core",
+        "path": "src/server/game/Conditions/ConditionMgr.cpp",
+        "sha256": "f523b859d9e54477d1addebda02ef6d8d7531a9170b5f3c9d7499f8d9f1ed43b",
+        "exit_code": 0
+      },
+      {
+        "id": "query-core",
+        "path": "src/server/game/Handlers/QuestHandler.cpp",
+        "sha256": "b2ea17e384f174cda3b277bdba5208808b607dc9ae92adb0e628524837a6b043",
+        "exit_code": 0
+      },
+      {
+        "id": "query-core",
+        "path": "src/server/game/Server/Packets/QuestPackets.cpp",
+        "sha256": "899c396c27399eab5fab45d732fb198794859b20cda650146c34bdac731686ce",
+        "exit_code": 0
+      },
+      {
+        "id": "query-core",
+        "path": "src/server/game/Server/Protocol/Opcodes.cpp",
+        "sha256": "bd7a4bc1dc4a2c8ac97f5c2a497b4765d63a639cf3e3071b5358e78c044895fc",
+        "exit_code": 0
+      },
+      {
+        "id": "query-core",
+        "path": "tests/game/QuestPackets.cpp",
+        "sha256": "e0a2a89f643009e9d29424a8f6a78e3d196100e2b02ba3451913c8510379f048",
+        "exit_code": 0
+      },
+      {
+        "id": "go-use-hooks",
+        "path": "src/server/game/Entities/GameObject/GameObject.cpp",
+        "sha256": "b22b5079914b745bc4fe4e22f098502eeb8e898623f2d7c3141c4175a3b397cf",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-cocoons",
+        "path": "src/server/game/Entities/GameObject/GameObject.cpp",
+        "sha256": "b22b5079914b745bc4fe4e22f098502eeb8e898623f2d7c3141c4175a3b397cf",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-cocoons",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_cocoons.cpp",
+        "sha256": "203d43f92180fa1acc16c9d2644dde1562ca6d35bedb4341a66b9c1508d6fc9f",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-cocoons",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "4ad305c2caa3bac209a651cb44976c979e59ed9898f3957f7259b0783da58d55",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-totems",
+        "path": "src/server/game/Entities/GameObject/GameObject.cpp",
+        "sha256": "b22b5079914b745bc4fe4e22f098502eeb8e898623f2d7c3141c4175a3b397cf",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-totems",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_totems.cpp",
+        "sha256": "df454d7a417768c8bc6f0f84b960cada76a78b68532d2e30b569f2c15dbef925",
+        "exit_code": 0
+      },
+      {
+        "id": "alliance-totems",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "c2d12099741199cd238f3e68fad3ce03239946f38a5623c3086ea25c87f3afa0",
+        "exit_code": 0
+      },
+      {
+        "id": "repair-yourself",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_repair.cpp",
+        "sha256": "64eefdcb2d9d46df8cefdfe09de013bb6d156fd3287272697d02ac045d3c33a9",
+        "exit_code": 0
+      },
+      {
+        "id": "repair-yourself",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "f1feee5d82c4d619aa95d8a388b275248363561fd52e8eb2f7052a0cdbdff804",
+        "exit_code": 0
+      },
+      {
+        "id": "mechanical-pets",
+        "path": "src/server/game/Entities/Pet/Pet.cpp",
+        "sha256": "e440273764a69b7a11040e20f6841968d56c241c952c83225ccc1be861e98e97",
+        "exit_code": 0
+      },
+      {
+        "id": "mechanical-pets",
+        "path": "src/server/game/Entities/Player/Player.cpp",
+        "sha256": "30181dac4e23bc6e235e5d160a3c98f3a82c0679e94afed4c948a3cb8dbd4e8a",
+        "exit_code": 0
+      },
+      {
+        "id": "mechanical-pets",
+        "path": "src/server/game/Spells/Spell.cpp",
+        "sha256": "dc06b666d9dd960dda73381e54702ac809e74726a6050972554d8e71d851d915",
+        "exit_code": 0
+      },
+      {
+        "id": "mechanical-pets",
+        "path": "src/server/scripts/Commands/cs_npc.cpp",
+        "sha256": "b2a0cc45c4144dab361dfd20661c62e494967f4159a1d633ea9355b6bfc29b4b",
+        "exit_code": 0
+      },
+      {
+        "id": "mechanical-pets",
+        "path": "src/server/scripts/Spells/spell_hunter.cpp",
+        "sha256": "5a0c72fefb1c0c68645d1001dabaf7fe6cc69bd00db390a68d7746726020e576",
+        "exit_code": 0
+      },
+      {
+        "id": "visible-template",
+        "path": "src/server/game/Entities/Creature/TemporarySummon.cpp",
+        "sha256": "fb6e5d001ed17eac607e62b1997c9e1241787787a5b459c4982be9d7ccce37e2",
+        "exit_code": 0
+      },
+      {
+        "id": "meredy-59355",
+        "path": "src/server/scripts/ExilesReach/quest_hunters_trap.cpp",
+        "sha256": "60c1e0a107ab96126cb24ab32d6cf71b1fe8eca9a39822e1d6a5cb3484292ae0",
+        "exit_code": 0
+      },
+      {
+        "id": "meredy-59355",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "5a819a6a8b581b0ef7b699e7e4175762c249a75fa68fe4c14c7f9cceb7a7d604",
+        "exit_code": 0
+      },
+      {
+        "id": "stalker-59356",
+        "path": "src/server/game/Entities/Creature/TemporarySummon.cpp",
+        "sha256": "fb6e5d001ed17eac607e62b1997c9e1241787787a5b459c4982be9d7ccce37e2",
+        "exit_code": 0
+      },
+      {
+        "id": "stalker-59356",
+        "path": "src/server/scripts/ExilesReach/quest_hunting_the_stalker.cpp",
+        "sha256": "775430e9ce281e394c192438d1e7c21e7707919369226d9d0f6f5e5e5de22f4a",
+        "exit_code": 0
+      },
+      {
+        "id": "stalker-59356",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "afe8d55d6d73f5a87797ed1fa37c52d70d41a54c7f6767c3148d636d9ac83158",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/game/Entities/Pet/Pet.cpp",
+        "sha256": "e440273764a69b7a11040e20f6841968d56c241c952c83225ccc1be861e98e97",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/game/Entities/Player/Player.cpp",
+        "sha256": "30181dac4e23bc6e235e5d160a3c98f3a82c0679e94afed4c948a3cb8dbd4e8a",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/game/Spells/Spell.cpp",
+        "sha256": "dc06b666d9dd960dda73381e54702ac809e74726a6050972554d8e71d851d915",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/scripts/Commands/cs_npc.cpp",
+        "sha256": "b2a0cc45c4144dab361dfd20661c62e494967f4159a1d633ea9355b6bfc29b4b",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/scripts/Spells/spell_hunter.cpp",
+        "sha256": "5a0c72fefb1c0c68645d1001dabaf7fe6cc69bd00db390a68d7746726020e576",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/scripts/ExilesReach/quest_art_of_taming.cpp",
+        "sha256": "6cd1390d7c0ee9300fcd130ba4f963c998a1bc13e150335c3ae231a40ad3d0a2",
+        "exit_code": 0
+      },
+      {
+        "id": "taming-60168",
+        "path": "src/server/scripts/ExilesReach/exiles_reach_script_loader.cpp",
+        "sha256": "623b7de90380e7df0caede98e8906f44eb5dbee4cae72695d92c63bfbf5f6e27",
+        "exit_code": 0
+      },
+      {
+        "id": "lindie-departure",
+        "path": "src/server/scripts/ExilesReach/zone_exiles_reach.cpp",
+        "sha256": "86ac4abf457d62eb045ba19c81fbc1200f6777dda656ad5915043370cd7aafeb",
+        "exit_code": 0
+      }
+    ]
+  },
+  "native_mysql": {
+    "migration_checks": 30,
+    "component_checks": 57,
+    "temporary_schemas_removed": true,
+    "production_mutations": false
+  },
+  "codec": {
+    "production_methods": true,
+    "sanitized_retail_pairs": 133,
+    "synthetic_packing_cases": 9,
+    "malformed_rejections": 21,
+    "committed_catch2_tests": "compiled; runtime CI pending"
+  },
+  "client": "No new isolated client playthrough in this restructuring; incomplete flows remain draft.",
+  "authorship": "Prepared with Codex."
+}
